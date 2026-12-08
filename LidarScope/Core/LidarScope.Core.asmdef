@@ -1,0 +1,11 @@
+{
+  "name": "LidarScope.Core",
+  "rootNamespace": "LidarScope",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "autoReferenced": true,
+  "noEngineReferences": true
+}
