@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 using LidarScope.Horizon;
 using LidarScope.Labels;
+using LidarScope.Synthetic;
 using LidarScope.Terrain;
 using UnityEngine;
 
@@ -30,6 +31,11 @@ namespace LidarScope.UnityApp
         public int maxLabels = 25;
         public float labelSeparationDeg = 2.5f;
 
+        [Header("Démo sans données")]
+        [Tooltip("Sans zone téléchargée, affiche un relief de synthèse « façon Jura » vu depuis son point culminant.")]
+        public bool demoIfNoZone = true;
+        public bool DemoMode { get; private set; }
+
         public MultiResolutionTerrain Terrain { get; private set; }
         public HorizonProfile Profile { get; private set; }
         public List<VisibleLabel> Labels { get; private set; }
@@ -46,7 +52,11 @@ namespace LidarScope.UnityApp
         List<PlaceName> _places = new List<PlaceName>();
         Task<Result> _job;
 
-        struct Result { public HorizonProfile profile; public List<VisibleLabel> labels; public double x, y, ground; }
+        struct Result
+        {
+            public HorizonProfile profile; public List<VisibleLabel> labels; public double x, y, ground;
+            public MultiResolutionTerrain demoTerrain; public List<PlaceName> demoPlaces; // mode démo seulement
+        }
 
         void Awake() { Terrain = new MultiResolutionTerrain(); Labels = new List<VisibleLabel>(); }
 
@@ -58,12 +68,21 @@ namespace LidarScope.UnityApp
                 else Apply(_job.Result);
                 _job = null; Busy = false;
             }
-            if (!location.HasFix || Busy) return;
+            if (Busy || DemoMode) return;
+            if (!location.HasFix)
+            {
+                if (demoIfNoZone && Time.realtimeSinceStartup > 3f) StartDemo();
+                return;
+            }
 
             string zid = ZoneRepository.ZoneIdFor(location.X, location.Y);
             if (zid != ZoneId)
             {
-                if (!zones.IsInstalled(zid)) return; // l'UI propose le téléchargement
+                if (!zones.IsInstalled(zid))
+                {
+                    if (demoIfNoZone) StartDemo(); // sinon l'UI proposera le téléchargement
+                    return;
+                }
                 _places = zones.LoadZone(zid, Terrain);
                 ZoneId = zid;
                 OriginX = double.NaN;
@@ -73,6 +92,30 @@ namespace LidarScope.UnityApp
 
             zones.StreamNearTiles(ZoneId, Terrain, location.X, location.Y);
             StartCompute(location.X, location.Y);
+        }
+
+        /// <summary>
+        /// Mode démo : le relief de synthèse est fabriqué en tâche de fond (quelques secondes),
+        /// puis l'horizon et les étiquettes sont calculés depuis le point culminant.
+        /// </summary>
+        public void StartDemo()
+        {
+            Busy = true; DemoMode = true; ZoneId = "demo";
+            int n = azimuthCount; float maxD = Mathf.Min(maxDistance, 48000), eye = eyeHeight, sep = labelSeparationDeg; int maxL = maxLabels;
+            Debug.Log("LidarScope : pas de zone téléchargée, mode démo sur relief de synthèse.");
+            _job = Task.Run(() =>
+            {
+                double x = SyntheticTerrain.SummitX, y = SyntheticTerrain.SummitY;
+                var t = new MultiResolutionTerrain();
+                t.Add(1, SyntheticTerrain.Grid(x, y, 3000, 10));
+                t.Add(2, SyntheticTerrain.Grid(SyntheticTerrain.CenterX, SyntheticTerrain.CenterY, 50000, 100));
+                var places = SyntheticTerrain.Places();
+                float g = t.Height(x, y, 0);
+                double ground = float.IsNaN(g) ? 0 : g;
+                var profile = new HorizonComputer(t) { MaxDistance = maxD, EyeHeight = eye }.Compute(x, y, n, true, ground + eye);
+                var labels = LabelDeclutter.Declutter(new LabelSolver(t) { MaxDistance = maxD }.Solve(x, y, ground + eye, places), sep, maxL);
+                return new Result { profile = profile, labels = labels, x = x, y = y, ground = ground, demoTerrain = t, demoPlaces = places };
+            });
         }
 
         public void StartCompute(double x, double y)
@@ -96,6 +139,7 @@ namespace LidarScope.UnityApp
 
         void Apply(Result r)
         {
+            if (r.demoTerrain != null) { Terrain = r.demoTerrain; _places = r.demoPlaces; }
             Profile = r.profile; Labels = r.labels; OriginX = r.x; OriginY = r.y; GroundZ = r.ground;
             if (Updated != null) Updated();
         }

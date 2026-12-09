@@ -3,12 +3,12 @@ using System.Collections.Generic;
 using LidarScope.Labels;
 using LidarScope.Terrain;
 
-namespace LidarScope.Testing
+namespace LidarScope.Synthetic
 {
     /// <summary>
     /// Relief de synthèse « façon Jura » : plis orientés SO-NE, quelques sommets, du bruit
     /// fractal, et des micro-reliefs (charbonnières, chemin creux) pour le mode rayons X.
-    /// Il sert aux tests et à la démo, sans aucun téléchargement.
+    /// Il sert aux tests, à la démo en ligne de commande et au mode démo de l'appli (sans aucun téléchargement).
     /// </summary>
     public static class SyntheticTerrain
     {

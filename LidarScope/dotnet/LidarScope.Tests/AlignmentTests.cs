@@ -2,6 +2,7 @@ using System;
 using LidarScope.Alignment;
 using LidarScope.Horizon;
 using LidarScope.Terrain;
+using LidarScope.Synthetic;
 using LidarScope.Testing;
 using Xunit;
 using Xunit.Abstractions;
