@@ -1,6 +1,9 @@
 {
   "dependencies": {
     "com.unity.ugui": "2.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.androidjni": "1.0.0",
     "fr.lidarscope.core": "file:../../Core"
   }
 }
