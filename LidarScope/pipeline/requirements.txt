@@ -1,0 +1,5 @@
+numpy>=1.24
+# Optionnels :
+rasterio>=1.3      # lecture des GeoTIFF LiDAR HD (sinon : uniquement .asc)
+pyproj>=3.5        # vérification de la projection dans les tests
+pytest>=7

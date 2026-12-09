@@ -1,0 +1,7 @@
+{
+  "name": "fr.lidarscope.core",
+  "version": "0.1.0",
+  "displayName": "LidarScope Core",
+  "description": "Moteur sans dépendance Unity : géodésie Lambert-93, tuiles LiDAR HD, horizon, étiquettes, calage sur l'horizon, rayons X.",
+  "unity": "2022.3"
+}

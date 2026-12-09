@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+demo-output/
+# Unity
+Unity/Library/
+Unity/Temp/
+Unity/Obj/
+Unity/Build/
+Unity/Builds/
+Unity/Logs/
+Unity/UserSettings/
+Unity/*.csproj
+Unity/*.sln
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+# Données (volumineuses, jamais dans git)
+data/
+zones/
