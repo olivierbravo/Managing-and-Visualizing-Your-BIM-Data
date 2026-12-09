@@ -1,3 +1,5 @@
+// Compilé seulement quand AR Foundation est installé (symbole défini dans LidarScope.Unity.asmdef).
+#if LIDARSCOPE_AR
 using System;
 using System.Threading.Tasks;
 using LidarScope.Alignment;
@@ -152,3 +154,4 @@ namespace LidarScope.UnityApp
         static float Roll(Transform t) { return Mathf.Atan2(-t.right.y, t.up.y) * Mathf.Rad2Deg; }
     }
 }
+#endif

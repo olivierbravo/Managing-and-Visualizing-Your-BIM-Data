@@ -3,12 +3,19 @@
   "rootNamespace": "LidarScope.UnityApp",
   "references": [
     "LidarScope.Core",
+    "Unity.TextMeshPro",
     "Unity.XR.ARFoundation",
-    "Unity.XR.ARSubsystems",
-    "Unity.TextMeshPro"
+    "Unity.XR.ARSubsystems"
   ],
   "includePlatforms": [],
   "excludePlatforms": [],
   "allowUnsafeCode": true,
-  "autoReferenced": true
+  "autoReferenced": true,
+  "versionDefines": [
+    {
+      "name": "com.unity.xr.arfoundation",
+      "expression": "5.0.0",
+      "define": "LIDARSCOPE_AR"
+    }
+  ]
 }
