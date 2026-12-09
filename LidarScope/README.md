@@ -160,17 +160,24 @@ transparent et ajoute un ombrage à la volée. L'overlay est drapé sur le MNT 5
 
 ## Mise en place Unity
 
-1. Unity 2022.3 LTS, nouveau projet 3D (URP ou Built-in) dans `LidarScope/Unity`.
-   Le `Packages/manifest.json` référence AR Foundation 5.1, ARCore, ARKit, TextMeshPro et
-   le moteur (`fr.lidarscope.core` → `file:../../Core`).
-2. Scène **Panorama** (étape 1) : `GeoLocationService`, `ZoneRepository`, `LandscapeSession`
+1. **Unity 6** (6.3 LTS ou plus récent) avec le module **Android Build Support**
+   (OpenJDK, Android SDK & NDK), et **iOS Build Support** si l'on a un Mac.
+2. Unity Hub → **Projects** → **Add** → **Add project from disk** → dossier `LidarScope/Unity`.
+   Le `Packages/manifest.json` ne demande que uGUI, qui contient TextMeshPro, et le moteur
+   (`fr.lidarscope.core` → `file:../../Core`). Le projet s'ouvre donc sans erreur, même sans
+   les paquets AR.
+3. Les scripts utilisent l'ancien système d'entrée (`Input`). S'il le faut, régler
+   **Project Settings → Player → Active Input Handling** sur **Both**.
+4. Scène **Panorama** (étape 1) : `GeoLocationService`, `ZoneRepository`, `LandscapeSession`
    et un objet vide `GeoRoot`. Y ajouter un objet avec `TerrainMeshBuilder` (matériau à
    couleurs de sommets), `LabelPresenter` (préfabriqué TextMeshPro) et `PanoramaView` sur
    la caméra.
-3. Scène **AR** (étapes 2 et 3) : remplacer `PanoramaView` par `ARSession`,
-   `XR Origin` et `ArHorizonCalibrator`. Ajouter `XRayGroundOverlay` avec le shader
-   `LidarScope/XRayGround`.
-4. Lecteur Android : ARCore requis, IL2CPP, ARM64, permission de localisation.
+5. Pour l'AR (étapes 2 et 3) : **Window → Package Manager → Unity Registry**, puis installer
+   **AR Foundation**, **Google ARCore XR Plugin** et **Apple ARKit XR Plugin** dans la
+   version proposée. Le symbole `LIDARSCOPE_AR` s'active alors tout seul et
+   `ArHorizonCalibrator` est compilé. Ajouter ensuite `ARSession`, `XR Origin`,
+   `ArHorizonCalibrator` et `XRayGroundOverlay` (shader `LidarScope/XRayGround`).
+6. Lecteur Android : ARCore requis, IL2CPP, ARM64, permission de localisation.
    Lecteur iOS : `NSCameraUsageDescription` et `NSLocationWhenInUseUsageDescription`.
 
 ## Données, licences, stockage
