@@ -183,3 +183,29 @@ def test_overpass_query_bbox():
     assert "natural" in q and "out center" in q
     s, w, n, e = geo.l93_bbox_to_wgs84(920000, 6590000, 930000, 6600000)
     assert 46.2 < s < n < 46.6 and 5.7 < w < e < 6.1
+
+
+def test_bil_wms_lu_nord_en_haut(tmp_path):
+    """Image BIL de la Géoplateforme : float32 petit-boutiste, première ligne = nord."""
+    import json
+    from pipeline import rasters
+    v = np.array([[3, 4], [1, 2]], dtype="<f4")  # nord : 3 4 ; sud : 1 2
+    v[0, 1] = -99999  # pas de donnée
+    v.tofile(tmp_path / "a.bil")
+    (tmp_path / "a.json").write_text(json.dumps({"origin_x": 100.0, "origin_y": 200.0, "cell": 1.0,
+                                                 "cols": 2, "rows": 2, "order": "north_first", "dtype": "<f4"}))
+    r = rasters.read_any(str(tmp_path / "a.bil"))
+    assert r.values[0].tolist() == [1, 2] and r.values[1, 0] == 3 and np.isnan(r.values[1, 1])
+    assert rasters.read_bounds(str(tmp_path / "a.bil")) == (100.0, 200.0, 102.0, 202.0, 1.0)
+    w = rasters.Mosaic([str(tmp_path / "a.bil")]).window(100, 200, 1.0, 2, 2)
+    assert w[0, 0] == 1 and w[1, 0] == 3
+
+
+def test_point_representatif_d_un_lac():
+    from pipeline.fetch_ign import _anchor
+    carre = {"type": "MultiPolygon", "coordinates": [
+        [[[0, 0], [10, 0], [10, 10], [0, 10], [0, 0]]],
+        [[[100, 100], [101, 100], [101, 101], [100, 101], [100, 100]]]]}
+    x, y, z, aire = _anchor(carre)
+    assert abs(x - 5) < 1e-9 and abs(y - 5) < 1e-9 and z is None and abs(aire - 100) < 1e-9
+    assert _anchor({"type": "Point", "coordinates": [1, 2, 3]})[:3] == (1, 2, 3)

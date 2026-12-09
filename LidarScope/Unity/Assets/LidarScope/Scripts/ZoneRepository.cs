@@ -25,6 +25,18 @@ namespace LidarScope.UnityApp
         public float nearTileRadius = 1600f; // m : dalles 1 m gardées en mémoire (≈ 16 dalles, 64 Mo)
 
         public string Root { get { return Path.Combine(Application.persistentDataPath, "zones"); } }
+        /// <summary>Zones livrées avec le projet (Assets/StreamingAssets/Zones), lues directement sur PC.
+        /// Sur Android, StreamingAssets est dans l'APK : il faudra les copier dans Root au premier lancement.</summary>
+        public string BundledRoot { get { return Path.Combine(Application.streamingAssetsPath, "Zones"); } }
+
+        /// <summary>Dossier d'une zone installée : téléchargée en priorité, sinon livrée avec le projet.</summary>
+        public string ZoneDir(string zoneId)
+        {
+            string d = Path.Combine(Root, zoneId);
+            if (File.Exists(Path.Combine(d, "manifest.json"))) return d;
+            string b = Path.Combine(BundledRoot, zoneId);
+            return File.Exists(Path.Combine(b, "manifest.json")) ? b : d;
+        }
         public float DownloadProgress { get; private set; }
 
         readonly Dictionary<string, HeightGrid> _loadedNear = new Dictionary<string, HeightGrid>();
@@ -36,7 +48,7 @@ namespace LidarScope.UnityApp
             return string.Format("zone_{0:0000}_{1:0000}", zx, zy);
         }
 
-        public bool IsInstalled(string zoneId) { return File.Exists(Path.Combine(Root, zoneId, "manifest.json")); }
+        public bool IsInstalled(string zoneId) { return File.Exists(Path.Combine(ZoneDir(zoneId), "manifest.json")); }
 
         public IEnumerator Download(string zoneId, Action<bool, string> done)
         {
@@ -87,7 +99,8 @@ namespace LidarScope.UnityApp
         /// <summary>Charge les niveaux 5 m et 25 m et les toponymes d'une zone.</summary>
         public List<PlaceName> LoadZone(string zoneId, MultiResolutionTerrain terrain)
         {
-            string dir = Path.Combine(Root, zoneId);
+            string dir = ZoneDir(zoneId);
+            Debug.Log("LidarScope : zone " + zoneId + " chargée depuis " + dir);
             terrain.Clear(1); terrain.Clear(2); terrain.Clear(0);
             _loadedNear.Clear(); _loadedXRay.Clear();
             string f5 = Path.Combine(dir, "mnt_5m", "zone.ltile"), f25 = Path.Combine(dir, "mnt_25m", "region.ltile");
@@ -124,7 +137,7 @@ namespace LidarScope.UnityApp
             {
                 // Une dalle peut appartenir à la zone voisine si elle est installée
                 string z = ZoneIdFor(tx + 1, ty + 1);
-                string file = Path.Combine(Root, z, layer, string.Format("{0:0000}_{1:0000}.ltile", tx / 1000, ty / 1000));
+                string file = Path.Combine(ZoneDir(z), layer, string.Format("{0:0000}_{1:0000}.ltile", tx / 1000, ty / 1000));
                 wanted.Add(file);
                 if (cache.ContainsKey(file) || !File.Exists(file)) continue;
                 var g = TileFile.Read(file);

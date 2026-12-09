@@ -80,6 +80,26 @@ Calage horizon (compas faux de +9°) : lacet -9.01° tangage +0.11° rms 0.055°
 
 ## Avec de vraies données (Jura / Doubs)
 
+### En une commande, directement depuis l'IGN
+
+`pipeline/fetch_ign.py` interroge les services en ligne de la Géoplateforme (WMS BIL pour
+le LiDAR HD et le RGE ALTI, WFS pour la BD TOPO) et fabrique le paquet de zone, sans aucun
+téléchargement manuel ni rasterio :
+
+```bash
+python -m pipeline.fetch_ign --lieu "Montigny-sur-l'Ain" --lidar-radius 1500 \
+    --vue 910350 6628350 --out zones --cache data/ign_cache
+```
+
+`--lidar-radius` limite le 1 m aux abords des points de vue (sinon 190 Mo pour 10 × 10 km).
+La zone `zone_0910_6620` (Montigny-sur-l'Ain, 68 Mo) est livrée dans
+`Unity/Assets/StreamingAssets/Zones/` : le projet Unity l'ouvre sans serveur. La position
+simulée par défaut est un belvédère dégagé à 761 m, 3 km à l'ouest du village (environ
+500 toponymes visibles). Depuis le village, en fond de vallée, arbres et maisons masquent
+presque tout.
+
+### À partir de fichiers téléchargés
+
 1. **Télécharger** les dalles de la zone, en Lambert-93 :
    * LiDAR HD : MNT et MNS en dalles de 1 km (GeoTIFF) — <https://geoservices.ign.fr/lidarhd>
    * RGE ALTI® 5 m et 25 m (ASC) — <https://geoservices.ign.fr/rgealti>

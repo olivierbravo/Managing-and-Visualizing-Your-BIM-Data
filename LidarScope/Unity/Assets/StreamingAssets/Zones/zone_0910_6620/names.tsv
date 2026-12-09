@@ -1,0 +1,2336 @@
+kind	name	x	y	z	importance	source
+Peak	le Reculet	925629.1	6577203.6	1710.0	0.984	bdtopo
+Peak	Crêt de la Neige	926327.1	6578776.3	1702.0	0.981	bdtopo
+Peak	Grand Crêt	927372.8	6579773.4	1698.9	0.980	bdtopo
+Peak	Colomby de Gex	930407.1	6584624.3	1679.1	0.972	bdtopo
+Peak	Montoisey	927957.0	6580547.7	1665.3	0.966	bdtopo
+Peak	Massif de la Serre	894646.5	6681043.6		0.950	bdtopo
+Cliff	Reculée de Baume	901679.1	6624363.2	415.9	0.950	bdtopo
+Peak	le Grand Taureau	960935.7	6651717.2	1318.8	0.950	bdtopo
+Peak	Montoiseau	928629.6	6580795.7	1596.7	0.939	bdtopo
+Peak	Montrond	931103.9	6587518.1	1591.1	0.936	bdtopo
+Peak	Petit Montrond	931961.4	6588658.7	1536.7	0.915	bdtopo
+Peak	Crêt de Chalam	920402.5	6576283.4	1535.7	0.914	bdtopo
+Peak	Crêt Pela	932076.1	6594877.4	1489.0	0.896	bdtopo
+Peak	le Mont d'Or	956221.3	6631376.8	1458.0	0.883	bdtopo
+Peak	Mont Chanais	931820.5	6585039.7	1447.3	0.879	bdtopo
+Peak	Crêt au Merle	921672.1	6578443.6	1441.8	0.877	bdtopo
+Peak	le Morond	955938.4	6633340.6	1418.4	0.867	bdtopo
+Peak	Gros Crêt	947810.4	6622959.1	1415.9	0.866	bdtopo
+Peak	le Raveyrot	920922.2	6575942.2	1396.5	0.859	bdtopo
+Peak	Crêt du Nerbier	920789.1	6579289.5	1367.4	0.847	bdtopo
+Peak	Crêt Gellin	947789.3	6626541.4	1312.2	0.825	bdtopo
+Peak	Mont de l'Herba	958993.6	6639202.6	1299.2	0.820	bdtopo
+Peak	Crêt à la Dame	935338.7	6609303.6	1298.5	0.819	bdtopo
+Peak	Gros Crêtet	934141.7	6605124.3	1297.0	0.819	bdtopo
+Peak	Mont Fier	930261.0	6600154.8	1286.3	0.815	bdtopo
+Peak	Crêt Sapeau	948496.0	6626919.0	1282.5	0.813	bdtopo
+Peak	Crêt Mathieu	917853.5	6576271.3	1280.3	0.812	bdtopo
+Peak	les Crottes	925035.1	6585848.5	1272.1	0.809	bdtopo
+Peak	Mont de Barie	938671.1	6593296.9	1254.6	0.802	bdtopo
+Peak	Crêt Charbonnet	949436.3	6624603.7	1253.8	0.802	bdtopo
+Lake	Grand Étang de Pontoux	861781.0	6648834.7		0.800	bdtopo
+Lake	Gravière de Desnes	889777.9	6632084.3	208.1	0.800	bdtopo
+Lake	Gravière du Pont Rouge	953672.7	6655090.6	803.2	0.800	bdtopo
+Lake	Lac de Bonlieu	919905.3	6613602.8	794.0	0.800	bdtopo
+Lake	Lac de Chalain	913411.4	6622678.5	486.3	0.800	bdtopo
+Lake	Lac de Chambly	914091.1	6619999.0	501.6	0.800	bdtopo
+Lake	Lac de Coiselet	901514.0	6584030.5	311.2	0.800	bdtopo
+Lake	Lac de Divonne	942316.1	6588675.2	466.5	0.800	bdtopo
+Lake	Lac de Narlay	922735.4	6619937.5	746.7	0.800	bdtopo
+Lake	Lac de Remoray	949033.7	6635214.3	850.5	0.800	bdtopo
+Lake	Lac de Saint-Point	952589.4	6640462.0	850.6	0.800	bdtopo
+Lake	Lac de Sylans	905628.0	6565922.7		0.800	bdtopo
+Lake	Lac de Vouglans	905831.2	6601167.1	526.3	0.800	bdtopo
+Lake	Lac de l'Abbaye	923128.2	6607603.8	873.7	0.800	bdtopo
+Lake	Lac de la Motte ou d'Ilay	921530.4	6617999.8	773.6	0.800	bdtopo
+Lake	Lac des Rousses	936909.1	6605091.2	1058.3	0.800	bdtopo
+Lake	Lac du Val	915371.6	6617828.4	503.3	0.800	bdtopo
+Lake	Retenue de Charmine-Moux	897293.4	6576141.4	374.6	0.800	bdtopo
+Lake	Retenue de Cize-Bolozon	893491.8	6575633.1	333.6	0.800	bdtopo
+Lake	l'Entonnoir	943919.1	6641591.3	826.7	0.800	bdtopo
+Lake	le Grand Lac	910527.1	6611003.2	526.4	0.800	bdtopo
+Lake	le Grand Maclu	922275.6	6617914.8	774.0	0.800	bdtopo
+Lake	Étang Bolais	890873.6	6648607.3	211.9	0.800	bdtopo
+Lake	Étang Lucien	940648.0	6642618.4	840.0	0.800	bdtopo
+Lake	Étang Seigneur	891312.6	6645046.2	210.1	0.800	bdtopo
+Lake	Étang Servotte	885999.5	6655784.6	202.3	0.800	bdtopo
+Lake	Étang de Frasne	940129.1	6641084.4	841.9	0.800	bdtopo
+Lake	Étang de Mervins	862853.3	6644937.6		0.800	bdtopo
+Lake	Étang de Pierre	870940.8	6643473.7	187.7	0.800	bdtopo
+Lake	Étang de Pontremble	867617.1	6593595.2	203.6	0.800	bdtopo
+Lake	Étang de Villeron	883181.3	6619221.3	199.7	0.800	bdtopo
+Lake	Étang de la Chênaie	867229.1	6645880.8	179.0	0.800	bdtopo
+Lake	Étang des Claies	880628.4	6619574.0	198.7	0.800	bdtopo
+Lake	Étang du Fay	877488.0	6644920.5	192.7	0.800	bdtopo
+Lake	Étang du Meix	878313.5	6646132.9	197.7	0.800	bdtopo
+Lake	Étang du Milieu	877798.1	6669040.6	187.0	0.800	bdtopo
+Lake	Étang du Moutoux	922894.1	6637180.9	586.3	0.800	bdtopo
+Lake	Étang du Vernois	884639.1	6635665.3	199.9	0.799	bdtopo
+Peak	Crêt du Vourbey	959666.3	6641083.3	1245.9	0.798	bdtopo
+Lake	Gravière du Bassin de Décantation N 1	881664.8	6665736.2	221.6	0.794	bdtopo
+Peak	Saint-Sorlin	939681.5	6629758.8	1233.6	0.793	bdtopo
+Lake	Étang Vaillant	882773.6	6633939.6	196.7	0.792	bdtopo
+Lake	Étang des Arbois	873681.4	6634722.5	191.3	0.792	bdtopo
+Peak	Mont Noir	936568.6	6619615.7	1229.5	0.792	bdtopo
+Lake	le Petit Lac	910911.1	6609830.9	527.0	0.791	bdtopo
+Peak	Mauvais Crêt	962143.3	6643861.8	1224.8	0.790	bdtopo
+Lake	Lac de Fort-du-Plasne	929483.2	6617884.9	883.9	0.789	bdtopo
+Peak	le Turchet	941284.6	6630506.3	1221.5	0.789	bdtopo
+Peak	le Croz Mont	934403.9	6625496.6	1210.5	0.784	bdtopo
+Lake	Étang du Charmoy	865551.1	6622684.1	188.4	0.782	bdtopo
+Lake	Étang de Neuillon	876383.6	6640205.8	188.7	0.781	bdtopo
+Lake	Étang des Tartres	888029.8	6625303.4	215.5	0.781	bdtopo
+Lake	Étang Grande Truge	892420.2	6646882.4	211.9	0.776	bdtopo
+Lake	Lac de Bellefontaine	936702.8	6612764.5	1092.9	0.772	bdtopo
+Lake	Étang Rouge	876032.0	6643299.8	189.6	0.771	bdtopo
+Lake	le Grand Lac	914979.0	6604114.4	792.4	0.771	bdtopo
+Lake	Étang de l'Aillon	876744.0	6667230.1	184.9	0.766	bdtopo
+Peak	Crêt de Haute Joux	962071.9	6642648.3	1162.1	0.765	bdtopo
+Lake	Lac à la Dame	930272.2	6619011.5	877.4	0.765	bdtopo
+Peak	En Balegue	928124.3	6598248.7	1159.7	0.764	bdtopo
+Lake	Étang du Milieu	867719.3	6646610.6	182.6	0.760	bdtopo
+Lake	Étang de Chavenne	876052.2	6642452.0	189.2	0.759	bdtopo
+Lake	Étang des Bois	868243.5	6646146.0	182.2	0.757	bdtopo
+Peak	le Flandrin	930246.4	6604150.7	1141.5	0.757	bdtopo
+Peak	Crêt Mathiez Sarrazin	942513.4	6632560.1	1140.2	0.756	bdtopo
+Peak	Crêt Monniot	959040.7	6665170.0	1139.6	0.756	bdtopo
+Lake	Étang Bailly	868306.2	6644403.6	185.5	0.755	bdtopo
+Peak	le Bulay	932538.6	6623541.3	1133.5	0.753	bdtopo
+Lake	Étang Saint-Georges	865192.2	6654987.4	181.5	0.751	bdtopo
+Peak	Mont Burdet	905128.0	6568917.8		0.750	bdtopo
+Peak	Mont Jora	903817.7	6570625.6		0.750	bdtopo
+Peak	Mont Rivel	923324.7	6633158.1	809.2	0.750	bdtopo
+Peak	Mont du Couloir	888645.6	6573323.7		0.750	bdtopo
+Ridge	Monts du Gouilla	882256.4	6592394.8	592.5	0.750	bdtopo
+Peak	le Mont Pelé	954044.1	6661752.8	1044.2	0.750	bdtopo
+Peak	Montezan	956036.9	6641401.4	1103.7	0.741	bdtopo
+Lake	Lac d'Antre	911180.6	6594168.4	796.8	0.739	bdtopo
+Lake	Étang de Chêne-Bernard	889623.1	6649160.2	207.9	0.739	bdtopo
+Lake	Grand Étang	887322.4	6635812.9	207.9	0.738	bdtopo
+Peak	Mont de la Chaux	908727.0	6576948.2	1094.6	0.738	bdtopo
+Lake	Étang de la Chaigne	884598.2	6620902.9	206.1	0.737	bdtopo
+Lake	Étang Chancelier	891144.1	6644045.1	206.7	0.735	bdtopo
+Peak	Mont Ramey	957835.5	6634685.2	1086.6	0.735	bdtopo
+Peak	Molard Rond	908025.6	6576951.2	1084.2	0.734	bdtopo
+Peak	Sur les Grés	922508.5	6589258.5	1083.9	0.734	bdtopo
+Lake	Étang de la Grande Vèvre	870121.2	6643407.0	186.5	0.729	bdtopo
+Lake	Étang de Diombe	864311.2	6633266.7		0.728	bdtopo
+Lake	l'Excavateur	881652.3	6656162.4	188.4	0.727	bdtopo
+Lake	Étang au Roch	885667.7	6636288.3	204.5	0.726	bdtopo
+Lake	Étang de Montarlot	861110.1	6639669.0		0.724	bdtopo
+Lake	Lac du Fioget	922572.1	6622302.5	747.7	0.722	bdtopo
+Lake	Étang Aiguisson	879635.0	6646409.2	193.7	0.721	bdtopo
+Lake	Grand Étang de Saint-Bonnet	863353.7	6641620.9		0.721	bdtopo
+Lake	Étang du Crêt	883075.5	6634340.9	202.0	0.715	bdtopo
+Lake	Étang du Grand Virolot	886620.4	6633534.4	206.3	0.714	bdtopo
+Lake	Étang Guignard	891233.6	6647509.5	211.8	0.714	bdtopo
+Lake	Étang Lapierre	881003.7	6644279.3	199.8	0.713	bdtopo
+Lake	Étang de Layer	874149.2	6629830.6	182.5	0.712	bdtopo
+Lake	Étang du Mois de Jambe	888369.7	6645807.1	207.8	0.711	bdtopo
+Peak	Hauteurs de Saint-André	948880.5	6643364.7	1028.5	0.711	bdtopo
+Peak	Molard de la Lière	915111.9	6601153.4	1023.9	0.710	bdtopo
+Peak	le Rochat	952811.3	6635466.0	1023.5	0.709	bdtopo
+Lake	Étang de Bauche	867330.6	6661051.2	184.1	0.708	bdtopo
+Lake	Grand Étang	874587.2	6611651.7	192.0	0.708	bdtopo
+Peak	Mont d'Écuvet	922388.5	6604576.0	1018.7	0.707	bdtopo
+Lake	Étang de Barbe	878112.4	6647733.8	199.0	0.707	bdtopo
+Lake	Étang de la Bretonnière	859966.9	6622087.5		0.705	bdtopo
+Peak	Pelan	915345.3	6600413.0	1012.5	0.705	bdtopo
+Lake	Étang Neuf	872020.3	6643046.6	192.1	0.704	bdtopo
+Lake	Lac Genin	907932.7	6572507.7		0.704	bdtopo
+Peak	le Cuchet	914305.0	6582602.6	1007.6	0.703	bdtopo
+Lake	Lac du Vernois	920856.1	6620403.1	740.1	0.703	bdtopo
+Lake	Étang de la Motte	880641.6	6642232.1	188.9	0.702	bdtopo
+Lake	Lac des Rouges Truites	930104.8	6616340.3	919.3	0.702	bdtopo
+Lake	Lac d'Onoz	903584.9	6600660.1	566.4	0.701	bdtopo
+Lake	Étang des Filles	895125.6	6650454.4	219.0	0.700	bdtopo
+Lake	Lac des Mortes	937158.9	6613245.8	1092.9	0.698	bdtopo
+Lake	Étang Billedon	889678.2	6654288.4	211.0	0.697	bdtopo
+Peak	Pic de l'Aigle	922103.9	6616891.5	990.6	0.696	bdtopo
+Peak	Massif du Mont de la Croix	950166.4	6633502.3	983.8	0.694	bdtopo
+Lake	Étang du Parc	874238.5	6610543.3	191.3	0.693	bdtopo
+Lake	Étang des Platières	873492.0	6628876.4	189.3	0.693	bdtopo
+Lake	Étang Neuf	859306.5	6631008.0		0.691	bdtopo
+Lake	Étang Rouge	891979.3	6647354.8	216.8	0.691	bdtopo
+Lake	Étang Vieux	896671.8	6650979.4	226.6	0.690	bdtopo
+Peak	Fontenoy	952555.9	6643280.0	969.5	0.688	bdtopo
+Lake	Étang de la Vicheresse	869477.6	6623803.7	189.1	0.688	bdtopo
+Lake	Étang Niat	873292.1	6602234.0	194.9	0.686	bdtopo
+Peak	Massif de la Fuvelle	951999.0	6636524.1	963.1	0.685	bdtopo
+Lake	Lac de Chanon	907287.0	6590392.7	594.7	0.685	bdtopo
+Lake	Étang de la Verne	880287.4	6643430.3	197.3	0.683	bdtopo
+Lake	Étang Jean Guyon	887683.5	6622914.9	220.9	0.682	bdtopo
+Peak	Crêt Pelé	930695.6	6618211.0	954.2	0.682	bdtopo
+Peak	la Séa	914936.6	6602728.6	952.4	0.681	bdtopo
+Peak	la Grelay	914677.9	6600298.8	951.8	0.681	bdtopo
+Lake	Étang de la Loge	884138.7	6611861.8	202.5	0.681	bdtopo
+Peak	Mont Bayard	921390.8	6592207.7	951.2	0.680	bdtopo
+Lake	Étang de l'Heute	913543.8	6634103.0	529.2	0.680	bdtopo
+Peak	les Frettes	932069.6	6627561.1	949.1	0.680	bdtopo
+Peak	Pointe de Biez	907194.8	6576318.9	949.0	0.680	bdtopo
+Peak	le Turu	932552.3	6603769.1	947.6	0.679	bdtopo
+Lake	Étang de la Chanaie	873630.7	6627961.4	185.1	0.677	bdtopo
+Lake	Étang de Pré Henry	862364.5	6641908.3		0.676	bdtopo
+Peak	Monts de Bienne d'Amont	924568.7	6601438.8	939.9	0.676	bdtopo
+Lake	Étang la Cude	889742.9	6645459.9	207.8	0.676	bdtopo
+Lake	Étang de Pitoure	872193.1	6642347.3	191.3	0.676	bdtopo
+Lake	Grand Étang	893521.9	6643483.1	211.7	0.673	bdtopo
+Lake	Gravière du Bassin de Décantation N 2	882012.1	6665603.5	209.6	0.672	bdtopo
+Lake	Étang Monseigneur	892267.0	6635031.3	229.6	0.672	bdtopo
+Peak	Mont la Chèvre	930489.3	6619943.8	928.4	0.671	bdtopo
+Peak	Sur la Couronne	922316.6	6598193.8	925.0	0.670	bdtopo
+Lake	Étang de Corberan	856879.5	6626097.7		0.670	bdtopo
+Peak	Mont de Verlon	910183.2	6578160.7	924.0	0.670	bdtopo
+Peak	Crêt aux Fourmis	913946.2	6598755.4	923.8	0.670	bdtopo
+Lake	Étang de Grange Rosotte	881069.7	6673538.3	187.9	0.669	bdtopo
+Lake	Lac du Petit Maclu	923019.7	6618665.7	774.0	0.669	bdtopo
+Peak	Sur Cotillard	951560.5	6640831.5	919.2	0.668	bdtopo
+Lake	Grand Étang	897746.2	6671812.3	218.3	0.668	bdtopo
+Lake	Étang Antoine	885805.4	6633687.2	203.1	0.666	bdtopo
+Lake	Étang de Chevigny	884766.9	6624297.0	203.3	0.666	bdtopo
+Peak	la Bosse	911166.5	6591897.9	915.0	0.666	bdtopo
+Peak	Mont Séverin	950383.9	6657350.8	914.9	0.666	bdtopo
+Peak	le Cuvet	922809.1	6599212.1	912.9	0.665	bdtopo
+Peak	le Gérot	956557.9	6646434.0	912.0	0.665	bdtopo
+Peak	Monts de Bienne d'Aval	922985.3	6599560.6	910.1	0.664	bdtopo
+Peak	Mont Fanfet	914703.7	6597368.0	909.6	0.664	bdtopo
+Lake	Étang le Guet	891870.2	6646151.0	211.8	0.663	bdtopo
+Lake	Grand Étang	892061.5	6653075.5	216.5	0.662	bdtopo
+Peak	Crêt Blanc	910828.0	6593198.7	903.8	0.662	bdtopo
+Lake	Étang de Villegaudin	859726.0	6635068.5		0.660	bdtopo
+Lake	Étang de la Croix	870297.2	6639361.8	194.7	0.660	bdtopo
+Lake	Étang Chardenet	890501.4	6645384.0	212.1	0.660	bdtopo
+Lake	Lac de Malpas	951005.2	6642356.8	919.0	0.659	bdtopo
+Lake	Étang Chalot	894647.3	6647175.1	227.8	0.658	bdtopo
+Peak	le Rouchaud	938210.8	6652640.5	893.5	0.657	bdtopo
+Lake	Étang Boisson	891779.2	6635979.2	224.7	0.657	bdtopo
+Lake	Étang de la Commune	871122.3	6628584.0	198.2	0.657	bdtopo
+Lake	Étang de Fussey	862121.7	6637898.0		0.657	bdtopo
+Peak	Crêt de Cotaroz	954297.8	6655837.2	891.1	0.656	bdtopo
+Lake	Étang de la Marche	859883.4	6639875.9		0.656	bdtopo
+Lake	Étang de Ramouille	876545.3	6644011.9	188.2	0.655	bdtopo
+Lake	Étang de Chaudenard	874434.3	6635176.9	195.7	0.655	bdtopo
+Peak	Mont de la Bosse	915138.8	6596961.6	884.5	0.654	bdtopo
+Peak	Roussillon	949396.8	6653418.4	884.1	0.654	bdtopo
+Peak	le Mont	949874.1	6651649.6	883.5	0.653	bdtopo
+Peak	le Puy	936675.6	6659682.2	883.3	0.653	bdtopo
+Peak	Mont de la Sourde	915791.3	6597811.9	880.0	0.652	bdtopo
+Lake	Étang des Millots	872964.8	6638925.1	196.9	0.652	bdtopo
+Lake	Étang de Desnes	888194.5	6633029.3	209.3	0.652	bdtopo
+Peak	Mont Martin	940007.4	6645686.4	878.3	0.651	bdtopo
+Lake	le Petit Lac	915224.9	6604845.7	791.5	0.651	bdtopo
+Peak	le Châtelet	923401.9	6621572.6	873.8	0.650	bdtopo
+Peak	Mont Mondon	939196.6	6643655.0	871.2	0.648	bdtopo
+Lake	Étang du Velard	862325.7	6636445.9		0.647	bdtopo
+Peak	Point Bœuf	912182.8	6598303.9	867.0	0.647	bdtopo
+Lake	Étang du Champ	866030.3	6619477.2	185.3	0.647	bdtopo
+Lake	Étang Thevenon	890748.6	6647116.2	211.8	0.646	bdtopo
+Peak	Mont Mouret	939408.1	6642809.8	865.2	0.646	bdtopo
+Peak	Crêt de la Rappe	954907.8	6653689.6	865.0	0.646	bdtopo
+Peak	Mont Chabot	919396.2	6589628.0	862.2	0.645	bdtopo
+Lake	Étang du Château Rouillaud	889520.8	6624509.6	222.9	0.645	bdtopo
+Lake	Étang de Chozat	871283.4	6641508.8	192.6	0.645	bdtopo
+Peak	Mont Diant	933205.4	6638910.4	861.5	0.645	bdtopo
+Lake	Grand Étang	893614.7	6652254.7	220.5	0.645	bdtopo
+Lake	Étang Romette	887836.2	6623799.7	210.5	0.644	bdtopo
+Lake	Étang Bailly	892533.5	6645133.5	211.7	0.643	bdtopo
+Peak	Mont Cléron	932971.8	6646249.6	857.5	0.643	bdtopo
+Peak	la Roche d'Échetteux	909676.6	6581885.0	856.3	0.643	bdtopo
+Lake	Étang de la Gruyère	862660.0	6647386.3		0.642	bdtopo
+Lake	Étang du Moulin Rouge	878897.0	6636095.7	189.1	0.641	bdtopo
+Lake	Étang Neuf	891818.1	6635488.3	226.7	0.641	bdtopo
+Peak	Mont Rochet	946215.7	6662629.7	850.9	0.640	bdtopo
+Peak	le Rondot	942015.7	6650884.0	850.8	0.640	bdtopo
+Peak	Ronchau	948532.9	6654627.9	850.3	0.640	bdtopo
+Peak	Montsergnon	945568.2	6650222.9	848.3	0.639	bdtopo
+Peak	Molard Grelier	911211.3	6598390.2	848.2	0.639	bdtopo
+Peak	le Grand Comber	909521.5	6582668.6	848.1	0.639	bdtopo
+Peak	Mont Grillon	944252.3	6646514.1	845.6	0.638	bdtopo
+Peak	les Rousselets	921634.9	6616990.5	844.4	0.638	bdtopo
+Lake	Étang de Frémoitin	862670.8	6620391.1		0.637	bdtopo
+Peak	Bémont	956054.8	6655412.3	843.0	0.637	bdtopo
+Peak	Mont Paradis	914700.4	6604777.0	842.5	0.637	bdtopo
+Lake	Étang de la Communauté	887022.1	6624368.7	206.1	0.636	bdtopo
+Peak	la Fontaine André	941114.1	6651082.6	838.0	0.635	bdtopo
+Peak	la Mouture	947604.3	6653777.5	837.3	0.635	bdtopo
+Peak	Montagne Ronde	928583.8	6622035.6	833.4	0.633	bdtopo
+Lake	Étang Crozat	891423.7	6637678.9	211.4	0.633	bdtopo
+Lake	Étang du Vieux Chemin	899516.7	6655154.1	225.6	0.633	bdtopo
+Peak	Sur le Crêt	939809.8	6652673.6	830.6	0.632	bdtopo
+Peak	Sur la Baume	914144.1	6603879.5	830.5	0.632	bdtopo
+Peak	Belmont	950433.5	6651389.0	830.4	0.632	bdtopo
+Lake	Étang du Patouillet	907467.5	6678966.6		0.632	bdtopo
+Lake	Étang Berthelot	942663.3	6641650.0	829.8	0.632	bdtopo
+Peak	Mont Calvaire	947910.5	6655107.2	828.6	0.631	bdtopo
+Peak	Beaumont	936156.4	6645095.1	828.4	0.631	bdtopo
+Lake	Lac de Lamoura	929023.5	6592667.3	1150.7	0.631	bdtopo
+Lake	Étang de la Queue du Bois	860846.5	6644226.2		0.630	bdtopo
+Lake	Étang Malvernois	888432.9	6639584.2	201.4	0.630	bdtopo
+Peak	Cenevierge	945878.5	6646916.8	825.6	0.630	bdtopo
+Lake	Étang au Maire	898238.5	6648225.6	230.1	0.629	bdtopo
+Peak	Crêt des Levrettes	951314.8	6647572.4	822.9	0.629	bdtopo
+Lake	Étang de la Cailla	885685.7	6635443.8	202.9	0.629	bdtopo
+Peak	Mont Guidan	945770.7	6647513.2	822.4	0.629	bdtopo
+Peak	Grand Mont	948247.2	6648032.5	821.6	0.629	bdtopo
+Peak	Malmont	950968.5	6650401.1	821.6	0.629	bdtopo
+Lake	Étang Neuf	886480.1	6655071.3	202.1	0.628	bdtopo
+Peak	Mont des Tilles	946343.3	6662140.9	819.5	0.628	bdtopo
+Lake	Étang de Molard	858161.1	6606907.4		0.627	bdtopo
+Peak	les Places	940875.5	6653666.7	816.3	0.627	bdtopo
+Peak	Crêt de l'Île	950464.8	6649227.4	815.0	0.626	bdtopo
+Peak	Chaumont	923299.0	6627156.0	813.0	0.625	bdtopo
+Lake	Étang de la Coudre	889048.4	6650353.3	212.0	0.625	bdtopo
+Lake	Étang de la Fragneuse	888328.8	6652688.6	216.3	0.624	bdtopo
+Lake	Étang Neuf	891564.4	6651163.9	217.6	0.624	bdtopo
+Peak	Montezard	942486.6	6658804.8	809.5	0.624	bdtopo
+Lake	Étang de la Fourche	893793.5	6641430.2	217.1	0.624	bdtopo
+Lake	Étang Vieux	861916.2	6640944.8		0.623	bdtopo
+Peak	Maumont	930234.9	6636721.7	804.2	0.622	bdtopo
+Peak	Mont Serin	932687.4	6657675.2	804.1	0.622	bdtopo
+Peak	Mont Camille	923020.1	6623068.7	802.7	0.621	bdtopo
+Lake	Étang Guichard	862893.1	6611980.9		0.620	bdtopo
+Peak	le Crêt Dulong	911242.1	6582323.1	800.2	0.620	bdtopo
+Peak	Sur les Côtelets	942004.1	6653722.9	800.1	0.620	bdtopo
+Lake	Étang Titard	871593.4	6629940.5	201.5	0.620	bdtopo
+Lake	Étang de la Mare	892372.8	6637798.4	220.4	0.620	bdtopo
+Lake	Étang Barbizet	891321.0	6649025.8	216.9	0.619	bdtopo
+Lake	Étang Villot	867233.1	6637901.5	187.0	0.618	bdtopo
+Lake	Grand Étang Neuf	881949.0	6622017.3	204.7	0.618	bdtopo
+Lake	Étang du Prince	884452.3	6632176.8	201.7	0.617	bdtopo
+Lake	Étang Français	895212.1	6646847.6	227.7	0.617	bdtopo
+Lake	Étang Benjamin	866379.5	6655014.9	185.5	0.616	bdtopo
+Lake	Étang Neuf	889226.0	6645816.5	210.5	0.616	bdtopo
+Lake	Étang du Mont du Chat	862490.6	6609173.6		0.616	bdtopo
+Lake	Étang des Vernes	873393.9	6627366.5	188.8	0.616	bdtopo
+Peak	Tête de Comtois	950112.3	6666992.7	787.8	0.615	bdtopo
+Peak	Varmont	929039.3	6629573.6	786.3	0.615	bdtopo
+Lake	Étang de la Folie	869187.3	6641110.6	188.4	0.614	bdtopo
+Peak	Mont Varet	912555.9	6603125.8	784.4	0.614	bdtopo
+Lake	Étang de la Charme	864021.9	6629995.8		0.613	bdtopo
+Lake	Étang des Rotures	862249.8	6647083.6		0.613	bdtopo
+Lake	Étang Fèvre	864649.9	6620461.5		0.613	bdtopo
+Lake	Lac de Viry	909597.9	6578931.3	775.4	0.612	bdtopo
+Lake	Étang de Lavalle	888047.0	6654893.5	205.7	0.612	bdtopo
+Lake	Étang Vincent	860592.8	6647160.8		0.611	bdtopo
+Lake	Étang des Bois	870281.8	6640344.2	194.9	0.610	bdtopo
+Peak	Châtelard	894318.8	6575408.2	771.9	0.609	bdtopo
+Lake	Étang des Cantons	860082.0	6606221.3		0.608	bdtopo
+Peak	Sur Bioulet	931979.3	6649937.3	770.4	0.608	bdtopo
+Lake	Étang Rouget	885151.1	6622634.5	208.0	0.608	bdtopo
+Lake	Étang du Bois	888970.0	6646846.9	213.0	0.607	bdtopo
+Lake	Étang de Rivet	871794.3	6641377.2	195.6	0.606	bdtopo
+Lake	Étang Guyot	894162.8	6648590.0	222.9	0.606	bdtopo
+Lake	Étang Neuf	887805.7	6632630.2	206.2	0.606	bdtopo
+Lake	Petit Étang de la Chanaie	872759.7	6628037.4	188.0	0.606	bdtopo
+Peak	le Rebot	942383.2	6660029.7	758.8	0.604	bdtopo
+Peak	Molard de Bron	901799.5	6596004.0	758.4	0.603	bdtopo
+Lake	Étang de la Bardière	877382.3	6607487.9	188.0	0.603	bdtopo
+Peak	Mont Crétin	945878.4	6659319.1	756.3	0.603	bdtopo
+Peak	la Forêt	901045.8	6575131.6	756.0	0.602	bdtopo
+Lake	Étang Gros	889798.1	6645012.1	212.6	0.602	bdtopo
+Lake	Étang de Bugnot	883847.8	6638108.8	202.8	0.602	bdtopo
+Peak	Mont de Maissiat	902029.7	6582782.9	754.9	0.602	bdtopo
+Peak	Mont Mourex	938779.2	6587058.1	754.4	0.602	bdtopo
+Lake	Étang de Dombiers	867927.1	6594568.3	206.9	0.601	bdtopo
+Peak	les Rochettes	905169.1	6586501.8	751.7	0.601	bdtopo
+Lake	Étang Nubéra	895524.7	6642314.1	226.6	0.600	bdtopo
+Peak	les Couquettes	944362.4	6659188.3	748.7	0.599	bdtopo
+Lake	Étang de Crépot	877778.6	6620933.7	192.6	0.599	bdtopo
+Lake	Étang de la Choulière	884262.4	6636820.0	202.6	0.599	bdtopo
+Peak	Mont Saint-Christophe	909173.4	6597628.3	747.4	0.599	bdtopo
+Peak	Mont Aullard	946076.1	6661396.8	746.9	0.599	bdtopo
+Peak	Signal de Nivigne	885465.5	6581873.0	744.2	0.598	bdtopo
+Peak	Creuse Roche	904389.4	6587983.3	743.4	0.597	bdtopo
+Peak	la Teppe	894173.7	6575151.7	743.1	0.597	bdtopo
+Lake	Étang Vernet	889569.9	6647687.2	211.6	0.597	bdtopo
+Lake	Étang Puant	890028.8	6650577.1	217.0	0.597	bdtopo
+Lake	Étang du Moulin Augras	870681.4	6627064.6	199.1	0.597	bdtopo
+Lake	Étang Millejay	881069.8	6632290.8	196.3	0.597	bdtopo
+Peak	le Pain de Sucre	920954.6	6593773.1	741.7	0.597	bdtopo
+Peak	Monraboz	946219.3	6660731.1	741.0	0.596	bdtopo
+Lake	Étang Moras	890212.7	6644215.7	211.8	0.596	bdtopo
+Lake	Étang Jaquottin	872380.9	6607216.8	194.3	0.596	bdtopo
+Lake	Étang de la Gonnière	862193.7	6629692.7		0.596	bdtopo
+Lake	Étang de la Protte	892274.2	6648579.5	217.2	0.596	bdtopo
+Lake	Étang Pitoux	858273.6	6615850.0		0.595	bdtopo
+Lake	Étang Gille	893095.0	6648268.0	221.2	0.595	bdtopo
+Peak	Côte Jamey	931289.1	6658561.5	736.2	0.594	bdtopo
+Lake	Étang Salabé	871250.2	6610263.6	197.3	0.594	bdtopo
+Lake	Étang du Bois Chevêvre	862947.1	6624456.9		0.593	bdtopo
+Lake	Étang Patin	856885.4	6636057.3		0.593	bdtopo
+Peak	Mont de Boisy	958383.1	6584045.5	731.1	0.592	bdtopo
+Lake	Étang Perron	892610.0	6642713.3	216.7	0.592	bdtopo
+Lake	Étang de Compaté	870753.2	6629698.9	197.1	0.592	bdtopo
+Lake	Étang Roche	890283.3	6646311.1	211.8	0.592	bdtopo
+Lake	Étang Moiran	867266.2	6614219.4	191.1	0.592	bdtopo
+Peak	Mont Robert	908939.6	6595073.4	729.1	0.592	bdtopo
+Lake	Étang Conrot	889168.1	6653660.2	216.1	0.591	bdtopo
+Lake	Étang Neuf	859911.6	6605536.8		0.591	bdtopo
+Lake	Étang Jacquot	887637.2	6646228.1	207.9	0.591	bdtopo
+Lake	Étang de Champy	857491.6	6621539.3		0.591	bdtopo
+Lake	Gravière du Bassin de Décantation N 3	882162.9	6665225.2	209.3	0.591	bdtopo
+Lake	Étang Neuf	894116.2	6648016.7	226.8	0.590	bdtopo
+Peak	le Petit Mont	949780.2	6665446.7	722.6	0.589	bdtopo
+Peak	Bénédegand	920966.0	6629607.2	719.6	0.588	bdtopo
+Peak	les Hautes Montagnes	919497.0	6625053.5	719.0	0.588	bdtopo
+Lake	Étang Voisin	886294.0	6625557.8	201.7	0.587	bdtopo
+Lake	Étang de la Genévrière	857501.4	6639019.2		0.586	bdtopo
+Lake	Étang Fleurot	888245.1	6643837.6	201.8	0.586	bdtopo
+Peak	Molard de la Justice	899167.0	6584167.3	714.8	0.586	bdtopo
+Lake	Étang de Coran	882396.2	6623148.3	199.7	0.586	bdtopo
+Lake	Étang Renard	863312.2	6609522.6		0.585	bdtopo
+Lake	Étang Saint-Claude	868412.2	6657810.9	189.3	0.585	bdtopo
+Lake	Étang des Grands Travers	855673.2	6628031.6		0.585	bdtopo
+Lake	Étang Traverse	890953.4	6646546.9	216.8	0.584	bdtopo
+Lake	Étang Fortier	859939.5	6631058.0		0.584	bdtopo
+Peak	le Crêt	911424.7	6588925.1	709.1	0.584	bdtopo
+Lake	Étang Roux	889206.4	6642727.0	205.7	0.583	bdtopo
+Lake	Étang de la Dame	868101.9	6635377.6	191.9	0.583	bdtopo
+Lake	Étang de la Madeleine	886970.3	6647428.6	203.1	0.583	bdtopo
+Lake	Étang Renebez	888700.2	6635524.6	207.9	0.582	bdtopo
+Peak	Mont Nivigne	885775.3	6581409.7	705.2	0.582	bdtopo
+Lake	Étang Président	888329.8	6651300.0	208.4	0.582	bdtopo
+Peak	Mont Mussy	939416.6	6587777.7	701.5	0.581	bdtopo
+Lake	Étang Mérillon	871756.3	6634139.8	196.3	0.580	bdtopo
+Lake	Étang Jean	879186.6	6620462.4	196.3	0.579	bdtopo
+Lake	Étang des Grands Graviers	889112.2	6623794.4	224.8	0.579	bdtopo
+Peak	le Montet	922269.8	6648081.5	694.1	0.578	bdtopo
+Lake	Étang Guillemet	882017.4	6646666.3	198.3	0.577	bdtopo
+Lake	Étang du Grand Chagnat	892543.6	6649940.0	221.9	0.577	bdtopo
+Peak	Molard du Chêne	901427.9	6598230.4	692.2	0.577	bdtopo
+Peak	la Barme	905166.8	6587633.9	692.1	0.577	bdtopo
+Lake	Étang Brétain	871888.2	6631909.4	198.9	0.577	bdtopo
+Lake	Étang du Prêtre	888644.4	6635051.6	210.6	0.576	bdtopo
+Peak	la Serra	892971.1	6586499.6	690.4	0.576	bdtopo
+Peak	les Hauts	924871.1	6646138.5	688.0	0.575	bdtopo
+Lake	Étang de Fougemagne	877225.2	6590597.8	207.6	0.575	bdtopo
+Lake	Étang des Pilles	881047.3	6579461.1	260.2	0.575	bdtopo
+Lake	Étang de la Belle Pomme	886191.2	6634398.9	208.3	0.574	bdtopo
+Peak	Sur Grimont	915062.7	6615311.4	685.9	0.574	bdtopo
+Peak	Montpierre	941214.5	6664596.3	685.3	0.574	bdtopo
+Lake	Étang Neuf	892737.3	6645560.9	212.8	0.574	bdtopo
+Peak	le Châtelard	914449.0	6614122.6	682.4	0.573	bdtopo
+Lake	Lac des Bez	921439.7	6606842.8	873.8	0.573	bdtopo
+Peak	Mont Soufflet	927144.8	6651187.0	681.8	0.573	bdtopo
+Lake	Étang de la Charme	886888.0	6654497.3	208.1	0.572	bdtopo
+Peak	le Truffet	915704.9	6590049.4	681.1	0.572	bdtopo
+Lake	Étang Philippe	868198.9	6631558.4	197.1	0.572	bdtopo
+Lake	Étang de Talembois	856526.8	6632866.6		0.571	bdtopo
+Peak	Molard Guillon	910663.1	6603195.0	677.2	0.571	bdtopo
+Lake	Étang de Bessimont	865176.1	6626558.2	205.1	0.570	bdtopo
+Peak	Mont Segrin	927551.8	6649712.7	674.9	0.570	bdtopo
+Lake	Étang de Bouillon	878261.1	6588419.3	206.6	0.570	bdtopo
+Lake	Étang du Creux	856610.8	6631057.5		0.569	bdtopo
+Lake	Étang Grand Bernardier	893095.7	6645683.6	217.4	0.569	bdtopo
+Lake	Étang Maire	863234.2	6640983.5		0.569	bdtopo
+Lake	Étang Ballot	868247.8	6622917.0	190.0	0.569	bdtopo
+Peak	le Châtelet	922716.8	6626031.9	671.2	0.568	bdtopo
+Lake	Étang de la Dame	895736.9	6641614.3	231.6	0.568	bdtopo
+Lake	Étang Bon	890011.9	6650009.0	212.1	0.568	bdtopo
+Peak	Mont Oiseau	922331.1	6654389.0	670.0	0.568	bdtopo
+Lake	Étang Charnaux	863912.2	6641760.3		0.568	bdtopo
+Lake	Étang Neuf	891924.7	6643336.5	207.5	0.567	bdtopo
+Lake	Étang des Bois	894588.1	6651646.7	222.6	0.567	bdtopo
+Peak	Mont Chavet	901195.2	6608603.0	667.5	0.567	bdtopo
+Peak	Mont Clair	916985.3	6622419.2	667.1	0.567	bdtopo
+Peak	le Crêtet	909416.0	6595506.0	665.8	0.566	bdtopo
+Lake	Étang de la Chalonge	885823.4	6647717.5	207.0	0.566	bdtopo
+Lake	Étang de Bois Moisi	871858.1	6641834.9	194.6	0.566	bdtopo
+Lake	Étang des Greubes	866789.7	6654789.6	187.5	0.566	bdtopo
+Lake	Étang du Crot	861732.2	6629852.8		0.565	bdtopo
+Peak	la Roche du Poirier	907580.8	6590191.1	662.6	0.565	bdtopo
+Lake	Étang Jugnot	861945.9	6639201.0		0.564	bdtopo
+Peak	le Planet	906369.1	6592440.7	660.4	0.564	bdtopo
+Lake	Étang Curtil d'Eau	884412.2	6638821.6	203.6	0.564	bdtopo
+Lake	Étang de Frache	885797.5	6638469.8	204.5	0.564	bdtopo
+Peak	Côte Nervaux	920558.6	6639062.2	659.5	0.564	bdtopo
+Peak	Sur Plantani	900369.7	6575634.0	659.2	0.564	bdtopo
+Peak	la Roche	906698.7	6581494.9	658.7	0.563	bdtopo
+Peak	Molard des Aillets	893464.3	6586456.4	658.4	0.563	bdtopo
+Lake	Étang d'Orgevaux	887524.7	6651614.6	213.0	0.563	bdtopo
+Peak	Montenot	927425.2	6650329.3	656.7	0.563	bdtopo
+Peak	le Cugnot	922914.4	6625300.8	656.1	0.562	bdtopo
+Lake	Étang des Bas	869121.0	6626013.8	198.9	0.561	bdtopo
+Lake	Étang Demont	864266.9	6610169.1		0.560	bdtopo
+Peak	Mont Myon	884477.1	6584060.6	649.8	0.560	bdtopo
+Lake	Étang Faty	889305.0	6647978.4	211.0	0.560	bdtopo
+Peak	Sur Chatenaillot Chalain	915426.5	6621368.4	649.6	0.560	bdtopo
+Lake	Étang de Mirebel	870710.1	6638733.6	199.4	0.559	bdtopo
+Lake	Étang l'Huissier	888741.2	6639727.6	203.5	0.559	bdtopo
+Lake	Étang de Louvarel	878145.1	6601965.2	198.9	0.559	bdtopo
+Peak	le Planet	903274.5	6587539.3	642.7	0.557	bdtopo
+Lake	Étang Tétra	865522.1	6613176.8	185.1	0.557	bdtopo
+Peak	Mont Fulet	900160.4	6579775.4	642.1	0.557	bdtopo
+Lake	Étang Neuf	858350.5	6621245.3		0.557	bdtopo
+Peak	Grand Molard	892322.6	6589525.7	640.8	0.556	bdtopo
+Peak	Molard de la Chouette	904376.4	6589495.2	640.0	0.556	bdtopo
+Lake	Étang Oudet	885415.8	6619556.7	206.1	0.556	bdtopo
+Peak	la Montagne	893451.6	6583338.1	639.9	0.556	bdtopo
+Lake	Étang du Fauconnet	862027.3	6645939.4		0.556	bdtopo
+Peak	Sur Mont Martin	926087.2	6652654.0	636.2	0.554	bdtopo
+Lake	Étang Mautemps	888842.3	6648844.2	208.3	0.554	bdtopo
+Lake	Étanchot	868251.3	6646804.9	183.9	0.554	bdtopo
+Peak	le Molard	913232.9	6618418.6	632.6	0.553	bdtopo
+Lake	Étang du Milieu	862845.5	6619630.8		0.553	bdtopo
+Lake	Étang Maître Benoît	890322.5	6648017.1	216.9	0.553	bdtopo
+Peak	Mont Begon	914681.3	6652799.1	632.1	0.553	bdtopo
+Lake	Étang Beau	890977.3	6649244.4	216.9	0.552	bdtopo
+Peak	Gros Molard	901252.1	6577979.5	625.9	0.550	bdtopo
+Peak	le Crêt	903305.0	6594583.2	625.5	0.550	bdtopo
+Cliff	Bloc Erratique de Riant Mont	938128.2	6587951.2	674.9	0.550	bdtopo
+Cliff	Cirque de Ladoye	905492.7	6633046.6	465.8	0.550	bdtopo
+Cliff	Cirque du Fer à Cheval	913781.8	6644934.2	372.9	0.550	bdtopo
+Pass	Col de la Faucille	932015.1	6590000.0	1337.7	0.550	bdtopo
+Pass	Col de la Savine	930158.6	6611413.0	983.8	0.550	bdtopo
+Pass	Col des Justices	884322.3	6577889.1	563.1	0.550	bdtopo
+Cliff	Creux de Revigny	900116.2	6618758.1	434.6	0.550	bdtopo
+Ridge	Crêt Pourri	922957.3	6592903.1	1021.6	0.550	bdtopo
+Ridge	Crêt d'en haut	900178.8	6588791.8	722.0	0.550	bdtopo
+Ridge	Crêt de la Grande Rêche	933216.8	6607137.6	1181.2	0.550	bdtopo
+Ridge	Mont Chanais	932809.0	6585883.5	1167.5	0.550	bdtopo
+Peak	Mont Griset	894027.9	6572942.8		0.550	bdtopo
+Peak	Mont Roland	887263.7	6671564.2	339.4	0.550	bdtopo
+Peak	Mont Verjon	881751.4	6586160.3	489.0	0.550	bdtopo
+Peak	Mont d'Ornans	937415.3	6670852.2	477.4	0.550	bdtopo
+Pass	Pas de l'Échine	930877.3	6585155.8	1586.1	0.550	bdtopo
+Cliff	Reculée de vers Cul	920405.8	6628725.7	528.6	0.550	bdtopo
+Cliff	Roche Franche	924257.2	6576612.9	1347.3	0.550	bdtopo
+Cliff	Roche au Dade	931279.7	6607292.2	906.7	0.550	bdtopo
+Cliff	Roche de Narmont	892126.7	6588942.8	668.3	0.550	bdtopo
+Cliff	Roche des Sarrasins	925571.0	6626434.0	602.4	0.550	bdtopo
+Cliff	Rochers des Arcets	930399.3	6602293.8	1140.5	0.550	bdtopo
+Cliff	Rochers du Capucin	947005.1	6663681.0	857.8	0.550	bdtopo
+Cliff	Roches d'Orvaz	915803.8	6577038.3	1090.7	0.550	bdtopo
+Cliff	Roches de Valempoulières	918044.0	6640511.8	677.7	0.550	bdtopo
+Ridge	Sur la Mure	883081.1	6594769.8	583.0	0.550	bdtopo
+Ridge	Sur le Mont	893786.4	6570412.0		0.550	bdtopo
+Peak	l'Île des Liens	880177.4	6654809.9	187.4	0.550	bdtopo
+Peak	la Côte	896781.6	6569221.2		0.550	bdtopo
+Ridge	la Mouria	882553.7	6586743.9	548.0	0.550	bdtopo
+Cliff	la Redoute	932370.7	6589287.5	1268.0	0.550	bdtopo
+Cliff	la Roche	949061.1	6666180.4	875.5	0.550	bdtopo
+Cliff	la Roche Blanche	922257.0	6587555.1	993.2	0.550	bdtopo
+Cliff	la Roche Fauconnière	915382.2	6574481.1		0.550	bdtopo
+Ridge	la Tête d'Henri IV	909999.9	6595548.5	811.7	0.550	bdtopo
+Cliff	le Becquet	914149.4	6585314.7	872.2	0.550	bdtopo
+Cliff	le Chapeau de Gendarme	923408.0	6588469.4	808.2	0.550	bdtopo
+Ridge	le Haut Crêt	903750.5	6572221.9		0.550	bdtopo
+Cliff	les Avalanches	916489.9	6572117.6		0.550	bdtopo
+Ridge	les Couloirs	917192.1	6579870.0	1190.6	0.550	bdtopo
+Cliff	les Dames des Entreportes	958876.3	6651917.4	901.7	0.550	bdtopo
+Peak	Sur Chatenaillot Chevry	914884.0	6620915.4	624.9	0.550	bdtopo
+Peak	les Monts Ratés	948230.8	6666068.6	624.3	0.550	bdtopo
+Peak	Molard de Monnet	915546.8	6624088.2	622.8	0.549	bdtopo
+Peak	Molard des Frênes	892716.7	6592958.5	621.3	0.549	bdtopo
+Peak	Mont Flamier	924886.5	6640836.6	619.2	0.548	bdtopo
+Peak	le Cuchot	942477.9	6666848.6	619.1	0.548	bdtopo
+Peak	la Pélerine	884299.5	6579071.3	618.9	0.548	bdtopo
+Peak	le Crêt	893039.6	6589946.2	617.9	0.547	bdtopo
+Peak	Sur Vouadet	910483.1	6606556.8	615.4	0.546	bdtopo
+Lake	Étang Copin	862807.0	6617377.0		0.546	bdtopo
+Peak	Ponthoux	884649.7	6578310.9	613.9	0.546	bdtopo
+Peak	Sur le Diévant	897567.2	6603958.9	613.6	0.545	bdtopo
+Peak	le Crêt	892746.0	6592644.5	611.7	0.545	bdtopo
+Peak	Mont Février	884839.3	6600086.4	608.7	0.543	bdtopo
+Peak	Mont Gery	910322.0	6607107.8	608.4	0.543	bdtopo
+Peak	Mont Saint-Pierre	923586.4	6638736.4	607.3	0.543	bdtopo
+Peak	Mont de Fourche	908071.2	6599239.5	604.5	0.542	bdtopo
+Peak	Mont Charvet	885834.2	6599007.7	603.3	0.541	bdtopo
+Peak	les Montanées	902396.1	6576581.9	602.6	0.541	bdtopo
+Peak	Monthiou	911041.3	6608259.6	600.4	0.540	bdtopo
+Peak	Mont Orgier	900711.8	6607587.0	599.5	0.540	bdtopo
+Peak	Molard de Veau	884913.5	6583801.1	599.5	0.540	bdtopo
+Peak	Sur Viépré	910398.6	6605792.2	598.7	0.539	bdtopo
+Peak	Mont Chatel	884455.9	6582752.9	598.3	0.539	bdtopo
+Peak	Sur Monset	910177.4	6607723.5	596.7	0.539	bdtopo
+Peak	Sur le Crêt	888133.5	6602871.8	595.9	0.538	bdtopo
+Peak	Mont Bouson	886392.2	6601394.0	594.6	0.538	bdtopo
+Peak	Molard du Chien	894094.5	6589804.2	591.0	0.536	bdtopo
+Peak	le Molard	892447.1	6591345.1	589.9	0.536	bdtopo
+Peak	Montmoin	889217.2	6610047.7	589.4	0.536	bdtopo
+Peak	Sur Chevenaud	882744.1	6594619.8	587.1	0.535	bdtopo
+Peak	Sur Condamine	909613.0	6609954.6	580.5	0.532	bdtopo
+Peak	Sur Quevy	883192.0	6593483.9	580.2	0.532	bdtopo
+Peak	Côte Ronde	914710.2	6641970.3	579.8	0.532	bdtopo
+Peak	la Rochette	910355.0	6609436.6	578.9	0.532	bdtopo
+Peak	Entre les Deux Combes	895126.2	6610955.3	576.9	0.531	bdtopo
+Peak	Reculot	889967.8	6582797.5	574.8	0.530	bdtopo
+Peak	Montment	891201.6	6587204.2	572.4	0.529	bdtopo
+Peak	Mont d'Or	892534.0	6608350.6	570.2	0.528	bdtopo
+Peak	Mont Foirond	914472.6	6646424.9	569.9	0.528	bdtopo
+Peak	le Crêt	888574.5	6576454.7	567.8	0.527	bdtopo
+Peak	Moragne	895767.1	6575005.1	566.2	0.526	bdtopo
+Peak	le Chou	911208.9	6633241.3	564.4	0.526	bdtopo
+Peak	Mont Marcet	907555.6	6619261.8	564.1	0.526	bdtopo
+Peak	Sur la Côte	883331.9	6595819.8	562.6	0.525	bdtopo
+Peak	le Verna	891082.9	6585831.4	561.0	0.524	bdtopo
+Peak	le Fourtueux	939288.7	6673040.4	559.8	0.524	bdtopo
+Lake	Étang Gruyère	868622.3	6643583.4	188.2	0.524	bdtopo
+Peak	Tartre Briod	908931.7	6629529.8	558.0	0.523	bdtopo
+Peak	Sur le Bornay	893506.7	6613185.4	557.5	0.523	bdtopo
+Peak	Mont Ronfond	888047.6	6577467.4	556.0	0.522	bdtopo
+Peak	Côte Volant	909850.6	6604928.6	555.5	0.522	bdtopo
+Peak	Sur la Croix	910022.6	6609248.6	555.1	0.522	bdtopo
+Peak	le Mont	905105.6	6637887.1	554.6	0.522	bdtopo
+Peak	le Molard	891608.5	6603901.1	553.4	0.521	bdtopo
+Peak	Mont Pelé	894065.0	6593939.1	553.2	0.521	bdtopo
+Peak	le Grand Molard	886441.2	6600113.6	552.7	0.521	bdtopo
+Peak	Sur les Molards	901516.5	6611588.8	552.7	0.521	bdtopo
+Peak	le Moleron	882169.1	6589553.9	552.4	0.521	bdtopo
+Peak	Molard des Joncs	884549.5	6600324.7	552.4	0.521	bdtopo
+Peak	Molard de la Pie	909110.0	6604435.3	552.3	0.521	bdtopo
+Peak	Sur le Torchet	892043.4	6575724.5	551.8	0.521	bdtopo
+Peak	Aiguillon de Brasse	949742.6	6663407.6	551.6	0.521	bdtopo
+Peak	la Vuarde	892650.5	6614947.3	551.5	0.521	bdtopo
+Peak	le Bois Brûle	883490.8	6596057.2	548.3	0.519	bdtopo
+Peak	Sur la Tinne	907149.8	6605445.4	548.1	0.519	bdtopo
+Peak	Combarnaud	888262.5	6575135.5	544.5	0.518	bdtopo
+Peak	En haut de Mont	920162.0	6631170.9	544.3	0.518	bdtopo
+Peak	Sur le Charrin	894866.3	6601505.1	542.6	0.517	bdtopo
+Peak	Montesse	902459.5	6619005.8	541.5	0.517	bdtopo
+Peak	les Cretines	901647.5	6587490.3	541.0	0.516	bdtopo
+Peak	Mont de Burigna	892175.0	6580475.4	539.0	0.516	bdtopo
+Peak	Sur les Crêts	905532.9	6625749.0	536.1	0.514	bdtopo
+Peak	Sur les Molards	893634.8	6604119.6	536.0	0.514	bdtopo
+Peak	Mont de Grillerin	883211.6	6575714.2	536.0	0.514	bdtopo
+Peak	Mont de Cessey	921872.3	6672618.8	535.7	0.514	bdtopo
+Peak	le Rafour	882013.7	6589375.4	535.5	0.514	bdtopo
+Peak	Coteau Canet	901514.7	6621395.0	535.5	0.514	bdtopo
+Peak	la Forêt	882259.4	6586334.8	535.5	0.514	bdtopo
+Peak	le Mont	928611.2	6664136.3	534.2	0.514	bdtopo
+Peak	Molard Rond	905276.4	6595515.5	533.5	0.513	bdtopo
+Peak	Sur la Crochère	908032.7	6605925.4	532.5	0.513	bdtopo
+Peak	Rochefort	890149.0	6607428.8	532.1	0.513	bdtopo
+Peak	le Gros Molard	895008.0	6611843.6	530.4	0.512	bdtopo
+Peak	Mont Bourgeois	886102.0	6604602.9	530.0	0.512	bdtopo
+Peak	Molard de Trélugier	909269.7	6605577.0	529.8	0.512	bdtopo
+Peak	Sur le Mont	906488.4	6607502.4	529.6	0.512	bdtopo
+Peak	Saincé	889654.3	6597634.0	524.3	0.510	bdtopo
+Peak	Grand Mont	929851.7	6672790.9	523.5	0.509	bdtopo
+Peak	Mont Charrue	888321.9	6588128.2	523.2	0.509	bdtopo
+Peak	le Clapay	884047.6	6576498.6	521.8	0.509	bdtopo
+Lake	Étang Daguin	885028.9	6655795.1	199.0	0.508	bdtopo
+Peak	les Molards	900623.9	6602345.0	519.7	0.508	bdtopo
+Peak	Molard de la Croix	894510.0	6585936.8	519.7	0.508	bdtopo
+Peak	Petit Cuqueru	890664.0	6580331.5	518.7	0.507	bdtopo
+Peak	Monthiou	906089.4	6610841.1	516.9	0.507	bdtopo
+Lake	le Bouley	862259.5	6646243.2		0.506	bdtopo
+Peak	Molard aux Porcs	890994.1	6582698.7	513.2	0.505	bdtopo
+Peak	le Petit Diévant	887793.3	6601064.2	512.6	0.505	bdtopo
+Peak	Sur le Molard	891340.6	6605871.9	512.1	0.505	bdtopo
+Peak	Mont Bernier	895225.8	6615568.7	511.4	0.505	bdtopo
+Peak	Molard de l'Isle	897690.0	6584373.8	510.2	0.504	bdtopo
+Peak	Molard des Gouilles	904510.1	6592490.6	509.7	0.504	bdtopo
+Peak	Molard des Mollets	897419.6	6584420.1	509.7	0.504	bdtopo
+Peak	la Guette	885901.9	6607367.4	508.6	0.503	bdtopo
+Peak	Mont de Maux	931384.0	6674116.7	507.9	0.503	bdtopo
+Peak	la Greyere	890416.2	6591163.7	507.8	0.503	bdtopo
+Peak	le Mont d'Or	927656.4	6671280.0	507.1	0.503	bdtopo
+Peak	le Chéperon	891205.2	6590188.7	506.3	0.503	bdtopo
+Peak	Molard de la Croix	890818.8	6584048.1	505.8	0.502	bdtopo
+Peak	le Mouley	895519.8	6606981.1	505.4	0.502	bdtopo
+Peak	le Crêtet	890828.2	6581643.0	503.1	0.501	bdtopo
+Peak	les Moulets	890593.6	6598565.2	503.0	0.501	bdtopo
+Peak	le Crêt	885816.9	6595002.1	502.4	0.501	bdtopo
+Peak	Culée de Monniot	924648.4	6661369.6	501.2	0.500	bdtopo
+Village	Anthy-sur-Léman	963291.9	6589719.6	400.7	0.500	bdtopo
+Village	Arbent	906004.3	6579202.7	536.5	0.500	bdtopo
+Village	Arbois	910850.0	6648947.9	270.3	0.500	bdtopo
+Village	Arc-et-Senans	911053.0	6662985.8	235.5	0.500	bdtopo
+Village	Arinthod	897329.9	6591345.5	454.4	0.500	bdtopo
+Village	Arlay	893214.8	6632252.4	219.4	0.500	bdtopo
+Village	Avanne	924382.7	6682603.3		0.500	bdtopo
+Village	Ballaison	956350.7	6583049.4	618.5	0.500	bdtopo
+Village	Beaufort	886693.0	6611184.8	257.4	0.500	bdtopo
+Village	Bellignat	902656.0	6574869.1		0.500	bdtopo
+Village	Beure	927277.2	6682929.9		0.500	bdtopo
+Village	Bletterans	887333.0	6630410.5	199.5	0.500	bdtopo
+Village	Bois-d'Amont	940082.6	6608538.5	1055.6	0.500	bdtopo
+Village	Boussières	919995.2	6677078.4		0.500	bdtopo
+Village	Branges	866428.1	6618677.7	188.5	0.500	bdtopo
+Village	Cessy	936519.0	6584589.7	531.8	0.500	bdtopo
+Village	Challex	929267.6	6568865.9		0.500	bdtopo
+Village	Champagnole	922128.0	6631442.7	535.9	0.500	bdtopo
+Village	Champvans	884933.4	6670082.6	219.9	0.500	bdtopo
+Village	Chaussin	883158.2	6654524.1	189.0	0.500	bdtopo
+Village	Chemaudin	918976.7	6684418.3		0.500	bdtopo
+Village	Chens-sur-Léman	951541.7	6585732.5	421.0	0.500	bdtopo
+Village	Chevry	933877.8	6580224.6	508.8	0.500	bdtopo
+Village	Choisey	886327.0	6665434.4	216.7	0.500	bdtopo
+Village	Châteaurenaud	870747.4	6617414.8	198.0	0.500	bdtopo
+Village	Clairvaux-les-Lacs	910492.5	6612117.2	540.8	0.500	bdtopo
+Village	Coligny	880368.8	6589736.7	296.0	0.500	bdtopo
+Village	Commune d'Avanne-Aveney	924233.6	6682011.5		0.500	bdtopo
+Village	Commune d'Osselle-Routelle	916723.4	6676659.7		0.500	bdtopo
+Village	Commune de Beaufort-Orbagna	886434.6	6612128.0	218.0	0.500	bdtopo
+Village	Commune de Béard-Géovreissiat	896777.5	6568966.9		0.500	bdtopo
+Village	Commune de Chassal-Molinges	912900.5	6587517.5	413.4	0.500	bdtopo
+Village	Commune de Coteaux du Lizon	915157.6	6593421.4	581.0	0.500	bdtopo
+Village	Commune de Hauts de Bienne	929681.7	6605723.1	978.8	0.500	bdtopo
+Village	Commune de La Cluse-et-Mijoux	957797.0	6646326.4	862.5	0.500	bdtopo
+Village	Commune de Pays-de-Montbenoît	963176.3	6659596.4	943.6	0.500	bdtopo
+Village	Commune de Prévessin-Moëns	936807.9	6577999.4	470.9	0.500	bdtopo
+Village	Commune de Tarcenay-Foucherans	936510.0	6677657.5		0.500	bdtopo
+Village	Commune de Val-Revermont	882098.2	6580419.1	268.2	0.500	bdtopo
+Village	Commune de Val-Sonnette	888980.8	6614460.6	211.8	0.500	bdtopo
+Village	Commune de Veigy-Foncenex	950780.8	6579584.0	432.3	0.500	bdtopo
+Village	Commune des Premiers Sapins	953374.1	6670522.2	730.7	0.500	bdtopo
+Village	Courlaoux	888060.3	6621701.6	225.9	0.500	bdtopo
+Village	Cousance	882919.4	6606331.2	228.8	0.500	bdtopo
+Village	Crozet	932209.9	6580229.1	542.0	0.500	bdtopo
+Village	Cuiseaux	883022.8	6602169.7	274.6	0.500	bdtopo
+Village	Damparis	883187.8	6666261.7	211.0	0.500	bdtopo
+Village	Dampierre	907913.0	6676563.5		0.500	bdtopo
+Village	Dannemarie-sur-Crète	917078.2	6682085.7		0.500	bdtopo
+Village	Divonne-les-Bains	941119.3	6589290.6	496.5	0.500	bdtopo
+Village	Dole	888839.9	6668571.1	222.3	0.500	bdtopo
+Village	Domblans	898099.1	6632545.1	253.2	0.500	bdtopo
+Village	Dortan	904425.4	6583329.3	313.4	0.500	bdtopo
+Village	Doubs	954665.7	6652587.3	811.9	0.500	bdtopo
+Village	Douvaine	954299.8	6583705.4	429.9	0.500	bdtopo
+Village	Excenevex	957746.6	6589114.7	405.9	0.500	bdtopo
+Village	Ferney-Voltaire	939565.5	6577650.0	424.2	0.500	bdtopo
+Village	Foncine-le-Haut	934886.4	6622213.1	863.7	0.500	bdtopo
+Village	Fontain	929073.5	6682147.2		0.500	bdtopo
+Village	Foucherans	886178.5	6667460.9	212.9	0.500	bdtopo
+Village	Fraisans	909334.8	6675609.6		0.500	bdtopo
+Village	Frasne	940573.4	6644101.9	849.6	0.500	bdtopo
+Village	Gex	934971.1	6586462.2	624.9	0.500	bdtopo
+Village	Grandfontaine	919401.2	6681564.8		0.500	bdtopo
+Village	Groissiat	900901.5	6572397.0		0.500	bdtopo
+Village	Izernore	896728.8	6571349.5		0.500	bdtopo
+Village	Jougne	958446.1	6634887.0	1009.2	0.500	bdtopo
+Village	Labergement-Sainte-Marie	950332.3	6635851.0	879.4	0.500	bdtopo
+Village	Lavans-lès-Saint-Claude	913712.5	6591153.9	546.4	0.500	bdtopo
+Village	Le Deschaux	890065.6	6652919.2	221.9	0.500	bdtopo
+Village	Les Fourgs	959873.3	6642789.9	1095.3	0.500	bdtopo
+Village	Les Rousses	934847.6	6602892.7	1118.6	0.500	bdtopo
+Village	Levier	937153.5	6655255.0	720.4	0.500	bdtopo
+Village	Loisin	954708.0	6582132.4	468.2	0.500	bdtopo
+Village	Longchaumois	924928.4	6599702.1	891.0	0.500	bdtopo
+Village	Lons-le-Saunier	895552.6	6622623.1	271.8	0.500	bdtopo
+Village	Louhans-Châteaurenaud	870895.0	6617280.7	202.4	0.500	bdtopo
+Village	Marboz	873621.9	6584935.9	226.2	0.500	bdtopo
+Village	Martignat	900992.6	6570921.7		0.500	bdtopo
+Village	Massongy	956275.6	6585204.8	434.0	0.500	bdtopo
+Village	Mervans	866631.1	6635325.1	190.1	0.500	bdtopo
+Village	Messery	952851.5	6588645.8	421.7	0.500	bdtopo
+Village	Moirans-en-Montagne	908904.4	6596169.9	663.1	0.500	bdtopo
+Village	Mont-sous-Vaudrey	897732.5	6656367.1	220.1	0.500	bdtopo
+Village	Montferrand-le-Château	920549.4	6680010.5		0.500	bdtopo
+Village	Montmorot	893544.1	6622782.3	239.7	0.500	bdtopo
+Village	Montpont-en-Bresse	866010.7	6608480.7	195.8	0.500	bdtopo
+Village	Montréal-la-Cluse	898525.8	6568314.1		0.500	bdtopo
+Village	Morbier	930776.4	6609511.7	902.2	0.500	bdtopo
+Village	Morez	931738.0	6607016.9	735.9	0.500	bdtopo
+Village	Mouchard	912571.7	6656581.7	274.0	0.500	bdtopo
+Village	Mouthe	943845.2	6628366.0	935.1	0.500	bdtopo
+Village	Métabief	955488.6	6635402.7	984.8	0.500	bdtopo
+Village	Orchamps	901468.7	6675420.1		0.500	bdtopo
+Village	Orgelet	899901.0	6605877.2	505.8	0.500	bdtopo
+Village	Ornans	938120.4	6671897.0	327.6	0.500	bdtopo
+Village	Ornex	938685.4	6578985.5	467.7	0.500	bdtopo
+Village	Oyonnax	903640.3	6576731.6	532.0	0.500	bdtopo
+Village	Perrigny	897415.3	6622279.0	302.6	0.500	bdtopo
+Village	Petit-Noir	877547.7	6651285.4	184.6	0.500	bdtopo
+Village	Pierre-de-Bresse	872264.2	6644814.4	203.6	0.500	bdtopo
+Village	Poligny	905853.6	6641252.1	307.9	0.500	bdtopo
+Village	Pontarlier	955001.5	6650496.6	827.1	0.500	bdtopo
+Village	Prémanon	932613.0	6600264.6	1117.3	0.500	bdtopo
+Village	Péron	925524.4	6569813.4		0.500	bdtopo
+Village	Quingey	918572.2	6671011.0	266.8	0.500	bdtopo
+Village	Sagy	876787.4	6613829.6	203.0	0.500	bdtopo
+Village	Saint-Amour	879820.9	6595583.8	251.8	0.500	bdtopo
+Village	Saint-Aubin	876900.8	6661868.6	188.0	0.500	bdtopo
+Village	Saint-Claude	920105.3	6591601.1	442.5	0.500	bdtopo
+Village	Saint-Genis-Pouilly	933438.2	6576629.0	458.5	0.500	bdtopo
+Village	Saint-Germain-du-Bois	871432.0	6630604.1	210.3	0.500	bdtopo
+Village	Saint-Jean-de-Gonville	927655.4	6572184.5		0.500	bdtopo
+Village	Saint-Laurent-en-Grandvaux	926143.2	6612578.4	904.6	0.500	bdtopo
+Village	Saint-Lupicin	914580.5	6592825.3	584.4	0.500	bdtopo
+Village	Saint-Martin-en-Bresse	857163.6	6637083.1		0.500	bdtopo
+Village	Saint-Usuge	872128.9	6622028.6	185.6	0.500	bdtopo
+Village	Saint-Vit	913080.9	6679742.8		0.500	bdtopo
+Village	Saint-Étienne-du-Bois	876876.8	6579112.0	244.5	0.500	bdtopo
+Village	Salins-les-Bains	919093.5	6652863.3	396.0	0.500	bdtopo
+Village	Sampans	886030.7	6672396.6	224.7	0.500	bdtopo
+Village	Sauverny	939465.4	6584076.6	479.9	0.500	bdtopo
+Village	Savigny-en-Revermont	885032.1	6618060.3	215.8	0.500	bdtopo
+Village	Sciez	959822.2	6586966.9	380.9	0.500	bdtopo
+Village	Sergy	931026.0	6577041.2	477.5	0.500	bdtopo
+Village	Simard	866949.9	6626866.3	208.3	0.500	bdtopo
+Village	Sornay	866790.2	6616342.7	182.1	0.500	bdtopo
+Village	Ségny	936484.9	6581927.9	484.8	0.500	bdtopo
+Village	Tarcenay	935618.4	6677594.1		0.500	bdtopo
+Village	Tavaux	883093.0	6663282.3	192.9	0.500	bdtopo
+Village	Thoiry	929430.7	6575351.9	510.8	0.500	bdtopo
+Village	Treffort	882205.1	6577108.8	291.8	0.500	bdtopo
+Village	Varennes-Saint-Sauveur	872095.8	6600227.4	206.5	0.500	bdtopo
+Village	Veigy	951163.6	6579366.4	434.4	0.500	bdtopo
+Village	Versonnex	938479.8	6582376.4	471.1	0.500	bdtopo
+Village	Échenevex	933707.3	6583419.8	579.6	0.500	bdtopo
+Peak	le Gray	882124.3	6596223.8	498.9	0.500	bdtopo
+Peak	les Molards	897272.2	6586690.5	497.3	0.499	bdtopo
+Peak	Montagne d'Écrille	902740.7	6603459.9	496.3	0.499	bdtopo
+Lake	Étang du Moulin	941336.3	6642789.2	837.7	0.498	bdtopo
+Peak	Sur Romont	899029.9	6594632.9	494.7	0.498	bdtopo
+Peak	le Molard	892603.2	6598952.6	491.9	0.497	bdtopo
+Peak	Mont Clara	895650.5	6617793.3	491.9	0.497	bdtopo
+Peak	Molard de Netru	902843.6	6586338.0	491.9	0.497	bdtopo
+Peak	la Petite Côte	904346.6	6611744.4	490.9	0.496	bdtopo
+Peak	Mont de Germagnat	888886.6	6582552.0	490.7	0.496	bdtopo
+Peak	le Cret	894826.6	6585343.6	490.4	0.496	bdtopo
+Peak	le Molard	890171.7	6610081.5	489.5	0.496	bdtopo
+Peak	les Molards	891451.4	6589308.3	488.4	0.495	bdtopo
+Peak	Mont Fourchat	886608.8	6596473.1	485.1	0.494	bdtopo
+Peak	la Roche	890119.1	6612211.3	485.0	0.494	bdtopo
+Peak	Mont d'Épy	884893.6	6590805.5	484.7	0.494	bdtopo
+Peak	Mont Teillet	900396.6	6605316.5	484.4	0.494	bdtopo
+Peak	le Taureau	882867.7	6588995.4	484.0	0.494	bdtopo
+Peak	la Chassagne	881730.0	6586813.9	483.6	0.493	bdtopo
+Peak	Nacon	888007.0	6606880.7	482.4	0.493	bdtopo
+Peak	les Teppes	888370.3	6608109.6	482.0	0.493	bdtopo
+Peak	les Malatières	889936.6	6600603.2	480.7	0.492	bdtopo
+Peak	le Mont Follet	884647.0	6579512.9	479.9	0.492	bdtopo
+Peak	le Châtelet	926427.1	6665448.1	479.8	0.492	bdtopo
+Peak	le Gros Molard	891877.5	6577584.4	477.2	0.491	bdtopo
+Peak	la Motte	901826.4	6603570.6	476.2	0.490	bdtopo
+Peak	le Petit Crêt	889084.4	6605977.2	476.0	0.490	bdtopo
+Peak	le Chapeau de Gendarme	883229.5	6578040.3	475.9	0.490	bdtopo
+Peak	Sur le Mont	900103.0	6635152.2	475.2	0.490	bdtopo
+Peak	le Feu de Joie	889916.4	6601168.9	474.1	0.490	bdtopo
+Peak	Molard des Champs	905848.7	6617019.3	472.4	0.489	bdtopo
+Peak	le Molard	883257.0	6588600.3	471.5	0.489	bdtopo
+Peak	la Roche Ronde	900487.5	6636517.8	470.3	0.488	bdtopo
+Peak	Sur Tuvre	886058.0	6596902.5	469.5	0.488	bdtopo
+Peak	la Retenue	946816.6	6666036.9	469.3	0.488	bdtopo
+Peak	Gravelle	893569.7	6617974.0	468.6	0.487	bdtopo
+Lake	Étang Malatreux	883698.1	6631663.6	198.8	0.487	bdtopo
+Peak	Planet	904246.3	6582368.2	463.8	0.486	bdtopo
+Peak	le Signal	912298.3	6667690.1	463.4	0.485	bdtopo
+Peak	le Châtelard	891036.1	6591906.7	463.4	0.485	bdtopo
+Peak	la Palanche	884177.3	6581486.3	461.0	0.484	bdtopo
+Peak	l'Épaule	915362.6	6652081.8	460.7	0.484	bdtopo
+Peak	Mont Tortier	889354.9	6587973.5	459.7	0.484	bdtopo
+Peak	Grand Molard	889380.1	6588721.6	458.8	0.484	bdtopo
+Peak	Montmoins	884441.7	6593919.8	458.1	0.483	bdtopo
+Peak	Montrochat	884555.7	6591710.6	455.9	0.482	bdtopo
+Peak	le Peu	922914.7	6661834.2	454.4	0.482	bdtopo
+Peak	Mollard de Jonc	896455.4	6575450.8	454.2	0.482	bdtopo
+Peak	Mont Vivier	889247.8	6586111.9	453.2	0.481	bdtopo
+Peak	Mont Petit	887342.7	6582890.0	444.4	0.478	bdtopo
+Peak	Sur Lamure	890026.9	6612417.9	440.4	0.476	bdtopo
+Peak	les Fourches	888838.5	6596726.4	438.0	0.475	bdtopo
+Peak	le Molard	905366.3	6581891.0	437.9	0.475	bdtopo
+Peak	Mont Buclé	891476.4	6596770.0	437.4	0.475	bdtopo
+Peak	Molard de Valière	900930.6	6584645.8	436.5	0.475	bdtopo
+Lake	Étang de Beaumont	885392.7	6630644.6	202.6	0.474	bdtopo
+Peak	le Mont	915697.1	6664028.6	433.2	0.473	bdtopo
+Lake	l'Étang Neuf	895978.1	6643409.2	223.9	0.473	bdtopo
+Peak	les Varennes	883030.7	6590175.0	432.8	0.473	bdtopo
+Peak	les Montelliers	896250.4	6590457.2	432.0	0.473	bdtopo
+Peak	Mont des Tartres	895524.1	6620533.2	431.9	0.473	bdtopo
+Peak	Mont de Cul	887999.5	6589571.8	431.4	0.473	bdtopo
+Peak	Nialet	883812.4	6582052.0	430.9	0.472	bdtopo
+Peak	le Molard	899071.0	6578340.9	429.5	0.472	bdtopo
+Peak	le Châtelard	886727.9	6586588.2	427.3	0.471	bdtopo
+Peak	le Pellan	887528.9	6581998.1	426.4	0.471	bdtopo
+Lake	le Cintre	863168.8	6646242.0		0.470	bdtopo
+Peak	Chaude Grange	912935.2	6653913.2	422.5	0.469	bdtopo
+Peak	Sur Lachat	902276.9	6603202.1	421.8	0.469	bdtopo
+Peak	Mont Bergeret	924689.7	6663729.4	419.6	0.468	bdtopo
+Peak	le Molard	885276.2	6589156.5	417.2	0.467	bdtopo
+Peak	Nurend	885637.2	6585112.8	415.3	0.466	bdtopo
+Peak	Mont Genezet	894526.8	6627385.3	415.2	0.466	bdtopo
+Peak	Mont des Îles	889594.2	6595864.9	413.6	0.465	bdtopo
+Peak	Mont Trellien	895099.0	6618613.4	410.6	0.464	bdtopo
+Peak	le Peloux	884147.5	6580805.2	410.5	0.464	bdtopo
+Peak	Sur le Molard	883724.1	6585737.7	409.8	0.464	bdtopo
+Lake	Étang Neuf	864864.1	6653797.5		0.464	bdtopo
+Peak	Palent	881554.3	6595463.3	408.3	0.463	bdtopo
+Peak	Bordeaux	884007.0	6588780.8	406.1	0.462	bdtopo
+Peak	Mollard de Tacheron	897420.9	6575372.6	405.1	0.462	bdtopo
+Peak	le Gros Molard	883559.3	6576649.7	402.3	0.461	bdtopo
+Peak	le Molard	891147.7	6595723.7	396.8	0.459	bdtopo
+Peak	Châtelard	916604.4	6669023.0	394.6	0.458	bdtopo
+Peak	les Tilleuls	882952.7	6600430.3	392.3	0.457	bdtopo
+Peak	la Roche	883644.8	6581724.7	392.2	0.457	bdtopo
+Peak	Château Gimont	912147.0	6651599.8	391.1	0.456	bdtopo
+Peak	la Crêta	914356.8	6655035.1	389.8	0.456	bdtopo
+Lake	l'Étang	884708.9	6652843.5	202.0	0.455	bdtopo
+Peak	Mont de Révigny	916091.7	6657858.0	388.0	0.455	bdtopo
+Peak	le Molard	886914.0	6582413.1	386.8	0.455	bdtopo
+Peak	Côte de Montmorin	893988.3	6629145.5	385.9	0.454	bdtopo
+Peak	Chassagne	887811.6	6582690.1	385.0	0.454	bdtopo
+Peak	les Grands Monts Chauvrier	893201.8	6618763.5	383.7	0.453	bdtopo
+Lake	Étang du Moulin	867322.0	6642080.3	184.4	0.453	bdtopo
+Peak	Mont du Calvaire	901225.9	6639896.8	381.6	0.453	bdtopo
+Peak	Pymont	894389.4	6624064.1	380.8	0.452	bdtopo
+Lake	l'Étang de Bénicaut	857563.2	6636951.9		0.452	bdtopo
+Peak	le Molard	887009.5	6607077.1	379.5	0.452	bdtopo
+Peak	les Molards	887156.3	6585502.4	377.5	0.451	bdtopo
+Peak	Montepingle	896069.1	6596000.2	376.4	0.451	bdtopo
+Peak	le Mollard	886332.7	6575563.7	374.1	0.450	bdtopo
+Peak	Sur la Côte	892344.3	6618503.1	374.0	0.450	bdtopo
+Peak	Mont Bricod	899951.9	6582953.6	369.4	0.448	bdtopo
+Peak	En Tassenières	909033.0	6647373.9	367.0	0.447	bdtopo
+Peak	Mont Bouchet	883981.8	6602517.8	366.3	0.447	bdtopo
+Lake	Grand Étang	865742.9	6633786.8	196.5	0.446	bdtopo
+Peak	Sur Marcou	886258.2	6575258.6	362.2	0.445	bdtopo
+Peak	le Crêtet	886507.9	6578045.2	357.7	0.443	bdtopo
+Peak	la Couronne	915274.5	6654274.8	357.1	0.443	bdtopo
+Peak	le Petit Mont	881694.6	6585602.2	356.4	0.443	bdtopo
+Peak	Molard de Cœur	888347.5	6586112.7	356.3	0.443	bdtopo
+Peak	la Ruye	883010.0	6583795.4	355.1	0.442	bdtopo
+Peak	le Tartre	892558.1	6621995.5	353.6	0.441	bdtopo
+Peak	Mont Rion	880866.2	6587460.8	353.4	0.441	bdtopo
+Lake	le Cray	862834.7	6646296.1		0.441	bdtopo
+Peak	le Mont	897399.9	6640129.5	345.1	0.438	bdtopo
+Peak	Mont Royal	899621.7	6637278.7	343.8	0.438	bdtopo
+Lake	Étang de Gros Bois	871598.1	6641988.9	193.5	0.437	bdtopo
+Lake	Étang du Fort	883753.5	6634251.5	196.7	0.435	bdtopo
+Peak	Mont Dédon	908471.0	6651735.3	336.9	0.435	bdtopo
+Peak	Molard de Cessey	898197.7	6580544.6	329.6	0.432	bdtopo
+Peak	Grand Mont	888472.4	6671991.5	329.0	0.432	bdtopo
+Lake	Étang de la Muyre	886575.1	6673948.2	203.9	0.431	bdtopo
+Peak	le Montain	899028.3	6580788.1	323.1	0.429	bdtopo
+Peak	Montarbey	893461.0	6625800.7	323.0	0.429	bdtopo
+Peak	Côte Gâteau	893562.4	6629698.7	322.8	0.429	bdtopo
+Peak	les Bruyères	888399.9	6671345.6	318.3	0.427	bdtopo
+Peak	Mont sur le Gyps	898397.3	6629317.5	317.6	0.427	bdtopo
+Peak	Mont Bellard	897622.1	6635630.1	314.3	0.426	bdtopo
+Peak	Monterreaux	892825.4	6627071.1	312.5	0.425	bdtopo
+Peak	Mont de Chaze	894118.6	6633381.0	312.1	0.425	bdtopo
+Lake	Étang devant	859183.3	6605426.0		0.424	bdtopo
+Peak	le Château	887482.3	6611289.6	309.7	0.424	bdtopo
+Peak	Montangy	893016.3	6627884.9	307.8	0.423	bdtopo
+Peak	Montesserin	908443.7	6649258.5	307.3	0.423	bdtopo
+Peak	Molard de Conflans	893516.1	6576653.1	305.4	0.422	bdtopo
+Lake	Étang Chancevau	881768.3	6624131.3	197.5	0.421	bdtopo
+Peak	Curoulet	909432.1	6649160.1	301.6	0.421	bdtopo
+Peak	Séchaux	880339.3	6592314.3	301.6	0.421	bdtopo
+Lake	Étang de la Penne	912043.5	6598675.7	795.2	0.420	bdtopo
+Peak	Monteiller	909183.2	6649498.9	299.4	0.420	bdtopo
+Peak	Perroset	880429.5	6595754.3	299.1	0.420	bdtopo
+Peak	Molard de Lintoye	882464.0	6582335.3	298.5	0.419	bdtopo
+Peak	Rougemont	898238.3	6633962.2	296.7	0.419	bdtopo
+Peak	les Peux	913179.8	6662251.7	295.4	0.418	bdtopo
+Peak	Saint-Martin	906100.6	6647171.2	294.7	0.418	bdtopo
+Peak	Mont Jevaux	892661.9	6626184.3	294.0	0.418	bdtopo
+Peak	Sur Belzins	880046.0	6594119.4	292.7	0.417	bdtopo
+Peak	Mont Joly	886293.5	6671572.5	291.6	0.417	bdtopo
+Peak	Montboutot	892049.7	6622020.8	288.3	0.415	bdtopo
+Peak	Sur Plumont	885928.0	6669855.0	288.2	0.415	bdtopo
+Peak	les Varrons	888783.5	6613072.0	287.6	0.415	bdtopo
+Peak	Chevanet	881065.9	6575535.0	286.1	0.414	bdtopo
+Lake	Étang Voillot	865571.0	6632278.2	196.9	0.414	bdtopo
+Peak	Tanaille	879912.7	6592829.8	283.7	0.413	bdtopo
+Lake	Étang Neuf	868829.5	6641518.7	185.7	0.413	bdtopo
+Peak	la Madeleine	882635.2	6602430.4	282.2	0.413	bdtopo
+Peak	En Beriaud	904225.5	6650243.9	280.5	0.412	bdtopo
+Peak	Sur Bièle	886152.7	6610515.7	277.8	0.411	bdtopo
+Peak	la Côte	880948.0	6597942.5	277.8	0.411	bdtopo
+Peak	les Baguettes	903351.1	6647913.3	277.6	0.411	bdtopo
+Peak	la Grillette	890081.1	6673491.5	277.6	0.411	bdtopo
+Peak	les Rangs	890513.2	6674128.3	276.0	0.410	bdtopo
+Peak	le Molard	880321.9	6586208.5	275.9	0.410	bdtopo
+Peak	la Côte	911310.8	6655928.6	275.7	0.410	bdtopo
+Peak	la Rochette	880187.5	6587889.3	275.4	0.410	bdtopo
+Peak	le Molard	879734.4	6589119.1	275.3	0.410	bdtopo
+Peak	la Rochette	902138.9	6648215.0	275.3	0.410	bdtopo
+Peak	Mont d'Alan	887208.0	6670318.6	268.8	0.408	bdtopo
+Peak	le Grand Pas	879870.4	6592171.5	265.9	0.406	bdtopo
+Peak	les Lards	880159.8	6586527.6	262.4	0.405	bdtopo
+Peak	Mont Frit	887385.6	6674832.6	260.6	0.404	bdtopo
+Peak	Montarlier	890215.5	6623111.7	260.1	0.404	bdtopo
+Peak	Côte du Tartre	897323.9	6637670.1	260.1	0.404	bdtopo
+Peak	En Molabillard	881383.0	6583406.7	259.2	0.404	bdtopo
+Peak	le Sorbier	895676.7	6674171.0	255.8	0.402	bdtopo
+Peak	les Vies de Dole	896018.3	6674861.5	251.9	0.401	bdtopo
+Peak	Camisole	902048.3	6673644.6	248.9	0.400	bdtopo
+Peak	Château le Bois	914643.0	6675307.0		0.400	bdtopo
+Peak	Châtillon	892391.5	6574254.7		0.400	bdtopo
+Cliff	Cirque de Vaucluse	922803.0	6594575.6	694.2	0.400	bdtopo
+Cliff	Cirque de Vogna	899144.5	6592032.0	481.7	0.400	bdtopo
+Cliff	Cirque des Foules	922466.6	6590192.1	637.2	0.400	bdtopo
+Pass	Col de Chalamont	933828.5	6649130.9	871.2	0.400	bdtopo
+Pass	Col de Crillat	914874.4	6613145.1	706.2	0.400	bdtopo
+Pass	Col de Crozet	928303.4	6581475.4	1481.3	0.400	bdtopo
+Pass	Col de Jougne	957916.2	6635467.9	1016.3	0.400	bdtopo
+Pass	Col de Menthières	919826.9	6568486.8		0.400	bdtopo
+Pass	Col de l'Encoche	920530.6	6576535.1	1439.5	0.400	bdtopo
+Pass	Col de la Bucle	931881.2	6609036.2	995.2	0.400	bdtopo
+Pass	Col de la Croix de la Serra	915485.5	6580321.2	1051.4	0.400	bdtopo
+Pass	Col de la République	949540.8	6643548.0	1003.3	0.400	bdtopo
+Pass	Col de la Vermillère	911984.7	6630506.8	632.9	0.400	bdtopo
+Pass	Col de sur la Semine	918366.2	6579358.6	1195.8	0.400	bdtopo
+Pass	Col du Golet Rond	932982.3	6589629.6	1352.6	0.400	bdtopo
+Pass	Col du Gyps	927283.7	6620975.6	804.5	0.400	bdtopo
+Pass	Col du Sac	920773.3	6567565.6		0.400	bdtopo
+Pass	Col du Sentier	905819.2	6569716.2		0.400	bdtopo
+Pass	Combe Blanche	936424.7	6593627.0	1398.8	0.400	bdtopo
+Pass	Combe Saulnier	949037.2	6670249.5	748.6	0.400	bdtopo
+Pass	Couloir Basset	905821.3	6570652.4		0.400	bdtopo
+Cliff	Creux de Praffion	929861.4	6582280.9	1348.9	0.400	bdtopo
+Peak	Crétalête	918423.5	6570858.0		0.400	bdtopo
+Peak	Crêt Catolard	915737.6	6568049.4		0.400	bdtopo
+Peak	Crêt Ganguillon	913146.5	6568483.3		0.400	bdtopo
+Peak	Crêt Martel	899988.0	6680761.9		0.400	bdtopo
+Peak	Crêt Pelé	914783.4	6568754.0		0.400	bdtopo
+Peak	Crêt Torcet	904685.3	6567283.0		0.400	bdtopo
+Ridge	Crêt d'Aval	899583.8	6586055.2	749.4	0.400	bdtopo
+Ridge	Crêt d'en bas	899854.9	6586784.2	732.6	0.400	bdtopo
+Ridge	Crêt de Barnot	943607.8	6644078.6	841.8	0.400	bdtopo
+Peak	Crêt de Molessart	903356.2	6568537.3		0.400	bdtopo
+Ridge	Crêt de Surmontant	917036.3	6587323.2	1036.0	0.400	bdtopo
+Ridge	Crêt de Thuire	889217.1	6580084.2	474.5	0.400	bdtopo
+Peak	Crêt de l'Auger	916032.0	6572783.9		0.400	bdtopo
+Peak	Crêt de l'Éguillon	921031.4	6565980.6		0.400	bdtopo
+Ridge	Crêt des Arêtes	937873.5	6608475.4	1243.1	0.400	bdtopo
+Peak	Crêt des Frasses	920427.0	6566579.3		0.400	bdtopo
+Ridge	Crêt des Sauges	935147.5	6606246.7	1264.1	0.400	bdtopo
+Peak	Crêt du Genou	918849.1	6572480.9		0.400	bdtopo
+Ridge	Crêt à la Mya	919821.7	6577869.1	1335.8	0.400	bdtopo
+Peak	Crêtet	919104.0	6572142.0		0.400	bdtopo
+Cliff	Cul des Forges	913896.9	6644775.1	418.2	0.400	bdtopo
+Cliff	Cul du Bray	914958.9	6647544.8	433.2	0.400	bdtopo
+Ridge	Côte Seneissiat	898919.4	6572786.9		0.400	bdtopo
+Ridge	Côte de Pierre Encise	912679.1	6643292.7	600.2	0.400	bdtopo
+Ridge	Côte des Sapenets	943145.7	6661310.2	811.8	0.400	bdtopo
+Ridge	En Montnard	928885.6	6600088.7	1232.0	0.400	bdtopo
+Cliff	Grande Corniche	906920.8	6641331.8	474.4	0.400	bdtopo
+Ridge	Gros Cuqueru	890616.1	6579862.3	530.5	0.400	bdtopo
+Peak	Haute Crête	918790.9	6573965.2		0.400	bdtopo
+Cliff	Haute Roche	898278.8	6623085.5	482.6	0.400	bdtopo
+Ridge	Molard aux Biches	899382.1	6571507.9		0.400	bdtopo
+Peak	Molard de Tenière	892544.2	6571089.1		0.400	bdtopo
+Peak	Mollard Maison	892491.8	6573133.8		0.400	bdtopo
+Peak	Mollard de Bretonne	897913.6	6569325.4		0.400	bdtopo
+Peak	Mollard des Foilles	900389.9	6569369.1		0.400	bdtopo
+Ridge	Moncel	883031.7	6577929.1	426.4	0.400	bdtopo
+Peak	Mont Chevrier	894863.3	6570161.9		0.400	bdtopo
+Peak	Mont Comtier	901645.3	6679890.3		0.400	bdtopo
+Peak	Mont Crépon	891411.0	6675584.5		0.400	bdtopo
+Peak	Mont Fauvin	892119.7	6570760.0		0.400	bdtopo
+Peak	Mont Fer	893332.6	6572372.2		0.400	bdtopo
+Peak	Mont Jean	886387.0	6674207.7	218.6	0.400	bdtopo
+Ridge	Mont Poncenier	938551.8	6639092.1	857.4	0.400	bdtopo
+Peak	Mont Saint	890390.1	6659193.8	231.4	0.400	bdtopo
+Peak	Mont de Bussy	898357.6	6570305.8		0.400	bdtopo
+Peak	Mont de Charmont	904065.5	6572018.3		0.400	bdtopo
+Peak	Mont de Lune	923483.3	6677051.6		0.400	bdtopo
+Peak	Mont de Marnand	905805.1	6568540.3		0.400	bdtopo
+Peak	Mont de Napt	892805.8	6570249.5		0.400	bdtopo
+Ridge	Mont de Plantaglay	882269.1	6575680.5	416.6	0.400	bdtopo
+Peak	Montagne des Moines	920343.7	6573860.9		0.400	bdtopo
+Peak	Montagne du Crêt	918484.3	6568162.7		0.400	bdtopo
+Cliff	Pas de l'Âne	913214.7	6588927.9	534.9	0.400	bdtopo
+Pass	Passage du Gralet	923373.0	6572670.8		0.400	bdtopo
+Ridge	Petit Crêt des Arcets	930242.3	6601199.0	1006.2	0.400	bdtopo
+Cliff	Pierre Longue	919438.4	6574659.0		0.400	bdtopo
+Cliff	Pierre de l'Étriller	928194.5	6585030.6	1128.2	0.400	bdtopo
+Peak	Pierre de la Lune	923719.7	6573251.3		0.400	bdtopo
+Cliff	Portail de Roche	917514.0	6675210.4		0.400	bdtopo
+Cliff	Portes Sarrazines	933714.4	6587261.7	696.0	0.400	bdtopo
+Cliff	Reculée de Balerne	918246.7	6628865.2	536.1	0.400	bdtopo
+Cliff	Roc à l'Aigle	919542.0	6571375.9		0.400	bdtopo
+Cliff	Roche Bernard	937670.8	6612783.7	1285.7	0.400	bdtopo
+Cliff	Roche Blanche	929934.9	6620428.2	849.7	0.400	bdtopo
+Cliff	Roche Blanche	933983.6	6604235.0	1220.2	0.400	bdtopo
+Cliff	Roche Blanche	918418.0	6595087.9	845.3	0.400	bdtopo
+Cliff	Roche Blanche	937859.4	6623425.5	1047.7	0.400	bdtopo
+Cliff	Roche Champion	939259.2	6614721.4	1330.1	0.400	bdtopo
+Cliff	Roche Fendue	931298.5	6605996.1	972.0	0.400	bdtopo
+Cliff	Roche Moreau	901682.3	6586894.5	495.5	0.400	bdtopo
+Cliff	Roche Percée	921974.3	6588838.4	590.6	0.400	bdtopo
+Cliff	Roche Sarrasine	959365.3	6644991.9	1151.9	0.400	bdtopo
+Cliff	Roche Thiébaut	936609.0	6671333.8	502.8	0.400	bdtopo
+Cliff	Roche au Chien	892117.2	6593074.5	609.8	0.400	bdtopo
+Cliff	Roche d'Antre	911378.3	6594567.9	919.8	0.400	bdtopo
+Cliff	Roche de Tépin	894609.0	6595506.1	440.7	0.400	bdtopo
+Cliff	Roche de la Joux	909987.8	6584727.9	944.7	0.400	bdtopo
+Cliff	Roche du Midi	914407.9	6634586.7	582.2	0.400	bdtopo
+Cliff	Roche du Midi	925525.0	6628283.0	623.3	0.400	bdtopo
+Cliff	Roche du Pénitent	907086.2	6641723.4	467.5	0.400	bdtopo
+Cliff	Rocher Gaillard	926272.7	6631221.2	731.6	0.400	bdtopo
+Cliff	Rocher de Colonne	931955.3	6671183.0	493.0	0.400	bdtopo
+Cliff	Rocher de Gargantua	913082.4	6612531.6	641.2	0.400	bdtopo
+Cliff	Rocher de Guerche	923732.9	6658444.8	539.8	0.400	bdtopo
+Cliff	Rocher de Larce	932158.0	6606134.6	865.1	0.400	bdtopo
+Cliff	Rocher de Ravonnet	934131.1	6651732.3	709.3	0.400	bdtopo
+Cliff	Rocher de la Baume	924003.4	6622963.3	808.2	0.400	bdtopo
+Cliff	Rocher de la Loi	947282.6	6665265.4	422.4	0.400	bdtopo
+Cliff	Rocher des Commères	927076.2	6630541.8	663.1	0.400	bdtopo
+Cliff	Rocher des Curtils	902455.2	6596271.2	790.4	0.400	bdtopo
+Cliff	Rocher des Hirondelles	922845.3	6576143.5	754.6	0.400	bdtopo
+Cliff	Rocher du Béchet	931763.9	6605622.4	926.7	0.400	bdtopo
+Cliff	Rocher du Frênois	922656.8	6593176.6	1005.2	0.400	bdtopo
+Cliff	Rocher du Moine	933724.9	6668164.1	497.7	0.400	bdtopo
+Cliff	Rocher du Tiavy	929503.3	6601280.4	1148.8	0.400	bdtopo
+Cliff	Rochers Longs	917115.8	6575181.6	1058.6	0.400	bdtopo
+Cliff	Rochers de Beloz	913149.1	6567622.0		0.400	bdtopo
+Cliff	Rochers du Larmont	959141.5	6650449.5	1191.9	0.400	bdtopo
+Ridge	Sur Châtillon	890301.3	6571696.9		0.400	bdtopo
+Ridge	Sur Foiland	896635.1	6616792.6	520.1	0.400	bdtopo
+Peak	Sur Jaud	893261.1	6573125.2		0.400	bdtopo
+Ridge	Sur Roches	884236.4	6576834.7	545.5	0.400	bdtopo
+Peak	Sur la Croix	908112.2	6568305.7		0.400	bdtopo
+Ridge	Sur la Côte de Thioles	886204.4	6574814.5		0.400	bdtopo
+Peak	Sur le Château	904612.5	6571253.3		0.400	bdtopo
+Ridge	Sur le Ruty	894583.6	6605589.2	560.6	0.400	bdtopo
+Ridge	Sur les Plans	889930.8	6575217.1	564.2	0.400	bdtopo
+Pass	la Facle	935501.9	6671568.2	472.3	0.400	bdtopo
+Peak	la Fournière	860398.0	6639678.3		0.400	bdtopo
+Cliff	la Grand-Roche	920664.1	6619943.5	843.2	0.400	bdtopo
+Ridge	la Grande Rêche	934141.2	6608672.4	1160.2	0.400	bdtopo
+Peak	la Louvière	892963.1	6674213.2	229.0	0.400	bdtopo
+Peak	la Motte	864085.4	6647869.3		0.400	bdtopo
+Cliff	la Petite Roche	948576.3	6664192.1	603.2	0.400	bdtopo
+Peak	la Roche	895632.2	6673060.2	231.5	0.400	bdtopo
+Peak	la Roche	910117.3	6566075.4		0.400	bdtopo
+Cliff	la Roche Marquée	962970.1	6636145.7	1201.2	0.400	bdtopo
+Cliff	la Roche du Creux	940829.6	6610620.2	1183.7	0.400	bdtopo
+Ridge	la Scia	913058.3	6592986.7	883.1	0.400	bdtopo
+Ridge	la Vigoureuse	929547.2	6591985.6	1331.5	0.400	bdtopo
+Ridge	le Châtelet	884135.0	6599987.5	463.8	0.400	bdtopo
+Peak	le Cruchon	915155.0	6570014.8		0.400	bdtopo
+Ridge	le Crêt	896110.9	6612294.7	590.5	0.400	bdtopo
+Ridge	le Crêt	889838.0	6592838.3	409.8	0.400	bdtopo
+Ridge	le Crêt	884208.2	6578792.3	618.9	0.400	bdtopo
+Peak	le Crêt	884555.8	6574228.1		0.400	bdtopo
+Ridge	le Garachon	881162.2	6595884.3	363.2	0.400	bdtopo
+Ridge	le Grand Cretet	907192.2	6585903.0	418.8	0.400	bdtopo
+Peak	le Mollard	886177.6	6573077.1		0.400	bdtopo
+Ridge	le Mont	885666.1	6597815.1	536.7	0.400	bdtopo
+Pass	le Pas du Bœuf	915468.3	6571377.6		0.400	bdtopo
+Peak	le Plan Rond	908034.7	6568826.0		0.400	bdtopo
+Peak	le Riret	918472.1	6571750.8		0.400	bdtopo
+Cliff	le Saut du Chien	922991.6	6588217.9	605.3	0.400	bdtopo
+Ridge	le Trembley	882248.6	6586001.1	515.4	0.400	bdtopo
+Ridge	le Truchet	924767.9	6581970.1	1177.0	0.400	bdtopo
+Peak	le Truchet	918037.5	6572569.8		0.400	bdtopo
+Cliff	les Avalanches	924094.0	6574016.5		0.400	bdtopo
+Ridge	les Beaux Regards	883815.1	6588188.9	422.3	0.400	bdtopo
+Ridge	les Crêtes	934175.3	6659885.6	803.9	0.400	bdtopo
+Ridge	les Crêts	936065.9	6638304.2	874.9	0.400	bdtopo
+Ridge	les Crêts	907647.0	6621177.5	600.5	0.400	bdtopo
+Ridge	les Foiseux	924649.6	6641762.9	641.1	0.400	bdtopo
+Ridge	les Frattes	927172.2	6661462.8	399.4	0.400	bdtopo
+Ridge	les Gouguettes	891881.0	6672482.8	237.6	0.400	bdtopo
+Cliff	les Griffes	911862.2	6642063.7	605.5	0.400	bdtopo
+Cliff	les Pellas	930725.4	6599374.8	1278.1	0.400	bdtopo
+Ridge	les Plans	884922.7	6607132.0	430.3	0.400	bdtopo
+Cliff	les Roches	908327.7	6592701.6	728.2	0.400	bdtopo
+Cliff	les Roches	943135.9	6626181.8	992.8	0.400	bdtopo
+Peak	les Rougeaux	892264.3	6670918.7	230.7	0.400	bdtopo
+Ridge	les Terres Caussales	883946.5	6577052.0	476.3	0.400	bdtopo
+Cliff	les Trois Commères	932444.6	6609549.4	1046.8	0.400	bdtopo
+Peak	le Palleton	890747.9	6672952.2	244.2	0.398	bdtopo
+Peak	le Genêtre	893039.4	6672283.0	242.2	0.397	bdtopo
+Peak	Chevalet	891871.7	6672907.6	241.8	0.397	bdtopo
+Lake	Étang de Promby	875508.7	6621407.3	192.6	0.396	bdtopo
+Peak	Molard Bourguignon	880040.4	6583315.3	235.1	0.394	bdtopo
+Peak	les Étrepas	870955.6	6587956.3	216.4	0.387	bdtopo
+Peak	Communaux de Saint-Martin	882146.9	6649921.8	215.1	0.386	bdtopo
+Lake	Étang de la Gravière Bonnivard	890074.0	6631483.0	203.5	0.386	bdtopo
+Peak	les Buttes	885293.6	6672658.3	210.9	0.384	bdtopo
+Peak	le Molard	872585.6	6593711.7	208.6	0.383	bdtopo
+Lake	Étang Vernat	867863.3	6641905.9	183.9	0.383	bdtopo
+Peak	Mont Hayer	892485.8	6673433.9	205.9	0.382	bdtopo
+Peak	les Crêts	875987.5	6640569.0	202.4	0.381	bdtopo
+Peak	les Courbes	877744.1	6640564.0	202.1	0.381	bdtopo
+Peak	Champ du Tartre	878783.2	6641829.0	201.5	0.381	bdtopo
+Peak	Ramilley	884047.1	6674592.5	200.8	0.380	bdtopo
+Peak	Champ de la Mare	880800.8	6636605.8	199.7	0.380	bdtopo
+Lake	Étang du Chalam Bief	901138.6	6666649.6	233.6	0.380	bdtopo
+Lake	Étang des Vieilles Baraques	897882.6	6666775.2	226.7	0.377	bdtopo
+Peak	Champ des Pâtis	877729.5	6639554.9	188.1	0.375	bdtopo
+Lake	Lac de Ravilloles	915732.8	6596493.4	633.4	0.373	bdtopo
+Lake	Étang des Étarots	935642.5	6647978.2	801.6	0.360	bdtopo
+Lake	Étang de Bêche	879046.4	6635606.3	190.8	0.353	bdtopo
+Lake	Étang de la Plaine du Clos	900926.8	6668638.7	242.1	0.352	bdtopo
+Lake	Lac de l'Embouteilleux	920569.9	6582072.2	1121.4	0.350	bdtopo
+Lake	Étang Guyot	869889.0	6627080.0	200.3	0.349	bdtopo
+Lake	Étang de la Favière	864094.8	6642641.7		0.343	bdtopo
+Lake	Étang de la Guère	872586.5	6629122.1	194.4	0.343	bdtopo
+Lake	Étang du Château de la Marche	861273.9	6635034.0		0.330	bdtopo
+Lake	Étang Chiffon	860427.7	6642967.7		0.324	bdtopo
+Lake	Marais sur les Ormes	901382.8	6582033.3	651.7	0.323	bdtopo
+Lake	Étang du Grand Rupt	902981.1	6668866.7	246.5	0.323	bdtopo
+Lake	Étang Rubief	878711.3	6619966.1	193.1	0.321	bdtopo
+Lake	Étang du Moulinot	874183.1	6631381.3	185.8	0.319	bdtopo
+Lake	Lac de Cuttura	915030.3	6594517.1	586.7	0.317	bdtopo
+Lake	Étang de Cessy	938172.2	6583995.1	501.4	0.309	bdtopo
+Lake	Étang de la Folie	874214.8	6637506.6	198.5	0.308	bdtopo
+Lake	Plan d'Eau des Teppes	873467.7	6583558.4	219.3	0.303	bdtopo
+Lake	Étang d'Auger	865095.2	6634531.0	194.5	0.301	bdtopo
+Ridge	Arpin	881885.3	6595614.4	458.7	0.300	bdtopo
+Peak	Bairiat	900509.6	6571684.1		0.300	bdtopo
+Cliff	Baumes Bourla	939813.1	6667678.0	445.6	0.300	bdtopo
+Cliff	Blanc Rocher	910320.0	6586291.8	773.3	0.300	bdtopo
+Peak	Champ Riond	893302.4	6571768.0		0.300	bdtopo
+Ridge	Champ Roland	881569.1	6646391.5	210.7	0.300	bdtopo
+Ridge	Champ de la Planche	858263.0	6640642.8		0.300	bdtopo
+Ridge	Champ de la Vigne	876521.6	6635962.1	191.3	0.300	bdtopo
+Ridge	Champ du Crêt	865749.0	6639339.8	187.5	0.300	bdtopo
+Ridge	Charaton	901694.1	6572671.1		0.300	bdtopo
+Peak	Chaussey	897309.7	6678975.3		0.300	bdtopo
+Cliff	Cirque de Vulvoz	915331.3	6584393.8	674.7	0.300	bdtopo
+Pass	Col de Landoz Neuve	948776.8	6625172.1	1242.8	0.300	bdtopo
+Pass	Col de Matafelon	896528.2	6576772.3	450.6	0.300	bdtopo
+Pass	Col de Saint-Sorlin	940351.0	6629860.9	1137.5	0.300	bdtopo
+Pass	Col de la Bréchette	896290.8	6577469.6	396.3	0.300	bdtopo
+Pass	Col de la Percée	907773.9	6621456.2	577.0	0.300	bdtopo
+Pass	Col de la Tendue	903020.2	6584695.0	441.8	0.300	bdtopo
+Pass	Col des Crozatons	913902.5	6599608.8	870.2	0.300	bdtopo
+Pass	Col des Salettes	922931.1	6580753.6	1333.6	0.300	bdtopo
+Pass	Col du Coda	921190.0	6658329.1	573.4	0.300	bdtopo
+Pass	Col du Lancier	942912.1	6633462.9	1072.3	0.300	bdtopo
+Pass	Col du Merle	921607.8	6578053.5	1345.3	0.300	bdtopo
+Pass	Collet de Chavannes	888177.7	6576788.9	522.1	0.300	bdtopo
+Pass	Collet de Châtel	908288.7	6579555.8	727.8	0.300	bdtopo
+Cliff	Corne de Saint-Thiébaud	918486.1	6656254.7	764.0	0.300	bdtopo
+Ridge	Crêt Défini	918051.1	6585529.9	985.0	0.300	bdtopo
+Peak	Crêt Guillaume	899073.1	6679056.1		0.300	bdtopo
+Peak	Crêt Menon	915215.8	6568490.5		0.300	bdtopo
+Ridge	Crêt Mézu	920934.0	6582657.5	1192.0	0.300	bdtopo
+Ridge	Crêt de Gruaud	933564.5	6652072.0	715.4	0.300	bdtopo
+Peak	Crêt de Million	912489.5	6566213.9		0.300	bdtopo
+Ridge	Crêt des Boulonchaux	926857.4	6668656.9	392.7	0.300	bdtopo
+Ridge	Crêt du Chainait	914295.1	6595176.3	795.6	0.300	bdtopo
+Ridge	Crêt du Chat	922225.2	6596626.9	875.8	0.300	bdtopo
+Ridge	Crêt du Feu	920930.9	6658316.0	540.1	0.300	bdtopo
+Ridge	Crête de Charmy	918627.9	6566042.2		0.300	bdtopo
+Ridge	Crêtet au Bourdé	935475.1	6657776.0	795.4	0.300	bdtopo
+Ridge	Côte Beauregard	922088.3	6679840.5		0.300	bdtopo
+Peak	Côte Noire	894528.6	6570985.1		0.300	bdtopo
+Ridge	Côte du Château	897756.9	6567950.9		0.300	bdtopo
+Peak	En Bozon	895580.9	6574266.3		0.300	bdtopo
+Ridge	En Chanversat	884200.1	6574462.0		0.300	bdtopo
+Cliff	Falaise du Rachet	925048.3	6619807.9	739.5	0.300	bdtopo
+Cliff	Grand-Roche	903234.9	6577106.2	596.5	0.300	bdtopo
+Ridge	Haute Crête	916299.7	6573237.3		0.300	bdtopo
+Ridge	Huard	882251.1	6647850.5	211.9	0.300	bdtopo
+Ridge	Lantessart	898347.8	6568812.1		0.300	bdtopo
+Cliff	Lapiaz de Besain	912788.1	6637757.4	566.9	0.300	bdtopo
+Peak	Molard Chantemerle	899108.7	6570974.7		0.300	bdtopo
+Peak	Mollard Banate	897744.7	6573517.3		0.300	bdtopo
+Peak	Mont Chalamont	894785.1	6572113.0		0.300	bdtopo
+Peak	Mont Ferroure	893081.8	6571914.8		0.300	bdtopo
+Peak	Mont Lie	900491.3	6569775.8		0.300	bdtopo
+Pass	Montée de Lect	908147.0	6593678.5	714.7	0.300	bdtopo
+Ridge	Pente de Fer	883341.1	6595373.1	564.2	0.300	bdtopo
+Ridge	Pied de Mule	900266.0	6574028.2		0.300	bdtopo
+Cliff	Pierre Enon	899342.4	6592215.6	481.7	0.300	bdtopo
+Cliff	Pierre Ronde	909821.0	6587696.9	398.5	0.300	bdtopo
+Cliff	Pierre au Prêtre	961521.8	6646287.4	1192.5	0.300	bdtopo
+Cliff	Pierre du Neyret	926872.8	6573332.1		0.300	bdtopo
+Cliff	Pierre du Paray	927117.3	6573879.5		0.300	bdtopo
+Cliff	Pierre à Martin	957104.6	6583483.5	683.9	0.300	bdtopo
+Cliff	Pierre à la Fille	916063.2	6594804.2	665.6	0.300	bdtopo
+Cliff	Reculée de Corveissiat	891249.9	6574343.4		0.300	bdtopo
+Cliff	Roche Bottine	939739.6	6672259.1	438.5	0.300	bdtopo
+Cliff	Roche Boulanger	905471.3	6566202.2		0.300	bdtopo
+Cliff	Roche Founièche	938919.9	6671577.4	393.7	0.300	bdtopo
+Cliff	Roche Franche	935911.3	6609545.5	1270.8	0.300	bdtopo
+Cliff	Roche Gauthier	924593.6	6676720.3		0.300	bdtopo
+Cliff	Roche Lahier	940494.9	6671466.2	477.9	0.300	bdtopo
+Cliff	Roche Maldru	913667.1	6648727.0	512.9	0.300	bdtopo
+Cliff	Roche Miaila	893450.5	6575179.9	546.6	0.300	bdtopo
+Cliff	Roche Trouée	924882.5	6681616.0		0.300	bdtopo
+Cliff	Roche d'Ully	938941.3	6671216.8	501.2	0.300	bdtopo
+Cliff	Roche de Chiriat	911451.1	6587893.8	500.2	0.300	bdtopo
+Cliff	Roche de Doret	884816.0	6593525.9	508.0	0.300	bdtopo
+Cliff	Roche de Ghana	897040.6	6582871.6	483.3	0.300	bdtopo
+Cliff	Roche de Lavenna	936022.6	6604900.6	1166.0	0.300	bdtopo
+Cliff	Roche des Nans	927579.5	6636894.5	821.5	0.300	bdtopo
+Cliff	Roche des Pins	938725.9	6672783.4	444.3	0.300	bdtopo
+Cliff	Roche du Châtelet	938243.3	6671047.9	442.6	0.300	bdtopo
+Cliff	Roche du Feu	914731.7	6647730.6	511.4	0.300	bdtopo
+Cliff	Roche du Taureau	932524.3	6668677.1	505.8	0.300	bdtopo
+Cliff	Roche à l'Aigle	918934.6	6588700.7	752.9	0.300	bdtopo
+Cliff	Roche à l'Âne	896422.4	6583726.2	457.6	0.300	bdtopo
+Cliff	Rocher Buffard	893577.5	6575414.6	540.8	0.300	bdtopo
+Cliff	Rocher de Chougeat	895857.4	6577138.6	487.9	0.300	bdtopo
+Cliff	Rocher de Rochanon	935283.3	6660055.6	742.1	0.300	bdtopo
+Cliff	Rocher de Sainte-Barbe	903485.9	6591698.9	428.0	0.300	bdtopo
+Cliff	Rocher de la Goulette	929357.8	6589593.2	1153.5	0.300	bdtopo
+Cliff	Rocher des Trois Colonnes	891989.6	6571784.3		0.300	bdtopo
+Cliff	Rocher du Chanet	942536.8	6672875.5	438.9	0.300	bdtopo
+Cliff	Rocher du Lac	936473.0	6604453.7	1059.7	0.300	bdtopo
+Cliff	Rocher du Tourbillon	939143.1	6675282.9		0.300	bdtopo
+Cliff	Rocherive	909852.6	6595621.1	757.0	0.300	bdtopo
+Cliff	Rochers de Tressus	926003.0	6595453.3	1224.9	0.300	bdtopo
+Cliff	Rochers des Trois Damettes	901324.3	6583065.2	597.2	0.300	bdtopo
+Cliff	Roches Graviers	926283.7	6629947.1	717.1	0.300	bdtopo
+Cliff	Roches de Conche	922006.7	6658963.3	423.2	0.300	bdtopo
+Cliff	Roches du Lac	908258.7	6573146.4		0.300	bdtopo
+Cliff	Roches du Péret	908971.5	6575408.4	990.8	0.300	bdtopo
+Peak	Rougelin	901065.3	6678906.1		0.300	bdtopo
+Peak	Sur Ban	894412.0	6571952.3		0.300	bdtopo
+Peak	Sur Chante-Merle	898752.1	6682291.4		0.300	bdtopo
+Peak	Sur Chantieu	892039.6	6570152.2		0.300	bdtopo
+Ridge	Sur Chaux	891586.1	6570171.1		0.300	bdtopo
+Peak	Sur Pire	897186.2	6569089.8		0.300	bdtopo
+Ridge	Sur le Bridoux	891886.7	6576327.4	465.3	0.300	bdtopo
+Ridge	Sur le Crêt	918421.5	6606296.7	907.6	0.300	bdtopo
+Ridge	Sur le Crêt	896200.5	6607481.8	557.1	0.300	bdtopo
+Ridge	Sur le Crêt	885809.7	6588101.8	530.8	0.300	bdtopo
+Peak	Sur le Crêt	900263.0	6570181.5		0.300	bdtopo
+Ridge	Sur le Gît	930289.3	6621900.0	822.3	0.300	bdtopo
+Ridge	Sur les Choux	881420.0	6594634.4	371.0	0.300	bdtopo
+Peak	Sur les Chênes	892772.9	6571891.4		0.300	bdtopo
+Peak	Terrand	894503.0	6570558.7		0.300	bdtopo
+Peak	Tré le Mont	891104.4	6570392.0		0.300	bdtopo
+Cliff	Vablière	890530.9	6583336.2	576.7	0.300	bdtopo
+Peak	Vers le Lac	907735.4	6572834.2		0.300	bdtopo
+Peak	Vierge de Chauffon	907244.8	6568754.8		0.300	bdtopo
+Peak	l'Isérable	895143.2	6573208.0		0.300	bdtopo
+Ridge	l'Écot d'Âne	903933.0	6675751.8		0.300	bdtopo
+Ridge	la Beugne	894179.3	6570329.7		0.300	bdtopo
+Ridge	la Boissière	894652.1	6569424.4		0.300	bdtopo
+Ridge	la Buillène	881766.7	6585507.7	317.8	0.300	bdtopo
+Peak	la Chaume	888958.3	6573080.2		0.300	bdtopo
+Peak	la Corray	894249.6	6573635.3		0.300	bdtopo
+Ridge	la Côte	896429.6	6672138.0	248.3	0.300	bdtopo
+Ridge	la Côte	902439.4	6651587.2	261.9	0.300	bdtopo
+Peak	la Côte	902509.2	6573337.6		0.300	bdtopo
+Ridge	la Côte	883185.4	6574864.3		0.300	bdtopo
+Peak	la Côte	905603.6	6571486.6		0.300	bdtopo
+Peak	la Gouttette	892306.7	6569611.4		0.300	bdtopo
+Ridge	la Grande Rèpe	881597.4	6643747.4	207.7	0.300	bdtopo
+Peak	la Motte	860450.4	6636340.4		0.300	bdtopo
+Ridge	la Peyrouse	884645.0	6575197.5	402.6	0.300	bdtopo
+Cliff	la Pierre à Fromage	921053.0	6565818.5		0.300	bdtopo
+Cliff	la Pierre-qui-tourne	952338.2	6642948.5	968.5	0.300	bdtopo
+Cliff	la Roche	909097.7	6586029.5	923.2	0.300	bdtopo
+Cliff	la Roche	902723.6	6577595.2	639.4	0.300	bdtopo
+Cliff	la Roche	937807.1	6623625.8	1019.3	0.300	bdtopo
+Cliff	la Roche Fendue	932552.3	6622607.3	967.8	0.300	bdtopo
+Cliff	la Roche Garod	894619.9	6581393.7	409.6	0.300	bdtopo
+Cliff	la Roche Grand Duc	893958.1	6576807.2	377.2	0.300	bdtopo
+Peak	la Roche d'Or	926712.3	6683613.8		0.300	bdtopo
+Cliff	la Roche de l'Aigle	894148.5	6576643.7	447.2	0.300	bdtopo
+Cliff	la Roche des Faux	884792.5	6578651.4	550.4	0.300	bdtopo
+Ridge	la Roche à l'Aigle	912097.8	6567834.9		0.300	bdtopo
+Cliff	la Rochette	896066.5	6583819.2	437.0	0.300	bdtopo
+Peak	la Rochette	905869.8	6571762.1		0.300	bdtopo
+Ridge	la Rochette	957646.9	6635520.2	1056.6	0.300	bdtopo
+Peak	la Rochotte	898183.3	6682150.4		0.300	bdtopo
+Ridge	la Sauge	881956.2	6592573.2	545.0	0.300	bdtopo
+Ridge	la Tille	894753.7	6572532.9		0.300	bdtopo
+Peak	la Vignotte	900725.1	6678976.9		0.300	bdtopo
+Ridge	la Vignotte	904552.2	6673620.1	239.8	0.300	bdtopo
+Peak	le Buison	893375.9	6569851.0		0.300	bdtopo
+Ridge	le Chevallet	882436.4	6584365.9	356.5	0.300	bdtopo
+Peak	le Chomard	907855.8	6573472.6		0.300	bdtopo
+Cliff	le Couillou	931626.7	6621641.3	1026.6	0.300	bdtopo
+Ridge	le Crêt	897760.5	6601218.5	556.0	0.300	bdtopo
+Ridge	le Crêt	925419.8	6663461.3	411.6	0.300	bdtopo
+Ridge	le Cuiard	929715.0	6622394.5	858.4	0.300	bdtopo
+Peak	le Grand Mont	892129.4	6573050.0		0.300	bdtopo
+Peak	le Groseillier	893565.7	6573110.6		0.300	bdtopo
+Ridge	le Mernou	924234.8	6642210.1	641.7	0.300	bdtopo
+Peak	le Mont	932909.2	6676370.8		0.300	bdtopo
+Ridge	le Néplerot	891947.9	6669672.4	225.1	0.300	bdtopo
+Peak	le Putu	894026.0	6574708.3		0.300	bdtopo
+Ridge	le Pâquier	881386.4	6646999.6	211.9	0.300	bdtopo
+Cliff	le Reculet	895189.1	6576815.6	460.5	0.300	bdtopo
+Cliff	le Rocheret	924032.7	6628118.0	600.1	0.300	bdtopo
+Cliff	le Saut Cousin	915456.3	6610415.9	687.5	0.300	bdtopo
+Ridge	le Tartre	880869.0	6650516.3	212.1	0.300	bdtopo
+Ridge	le Truchet	892240.9	6573471.7		0.300	bdtopo
+Peak	les Abeurous	904340.8	6572433.6		0.300	bdtopo
+Ridge	les Boisettes	888210.2	6575919.3	537.7	0.300	bdtopo
+Ridge	les Brulets	895336.9	6611870.7	550.4	0.300	bdtopo
+Ridge	les Bérias	885346.6	6609965.0	261.6	0.300	bdtopo
+Ridge	les Champs Bossus	880022.4	6639754.0	201.8	0.300	bdtopo
+Cliff	les Chandeliers	927345.3	6662060.8	436.1	0.300	bdtopo
+Ridge	les Clos	890233.3	6675546.5		0.300	bdtopo
+Ridge	les Colonnes	902552.0	6573552.0		0.300	bdtopo
+Ridge	les Crêts	929467.5	6617091.9	944.6	0.300	bdtopo
+Ridge	les Crêts	920734.4	6605575.4	895.0	0.300	bdtopo
+Ridge	les Crêts	901396.6	6603662.3	438.5	0.300	bdtopo
+Ridge	les Crêts	931585.5	6666293.0	547.6	0.300	bdtopo
+Ridge	les Crêts	934981.0	6645529.9	823.0	0.300	bdtopo
+Ridge	les Crêts	857511.4	6641320.7		0.300	bdtopo
+Ridge	les Dents de Léri	935494.7	6668995.2	499.9	0.300	bdtopo
+Ridge	les Fougerets	891126.9	6671003.4	226.8	0.300	bdtopo
+Peak	les Fourmis	896743.0	6679539.7		0.300	bdtopo
+Peak	les Genevrières	893690.5	6574033.8		0.300	bdtopo
+Ridge	les Grandes Arêtes	911392.7	6577984.5	965.9	0.300	bdtopo
+Peak	les Grands Défois	890939.9	6676229.1		0.300	bdtopo
+Cliff	les Grands Rebans	919280.3	6656813.4	800.2	0.300	bdtopo
+Ridge	les Grillières	883547.7	6575641.6	447.9	0.300	bdtopo
+Ridge	les Hautes Crêtes	923266.5	6581546.3	1337.9	0.300	bdtopo
+Peak	les Joupranges	889422.2	6675892.3		0.300	bdtopo
+Ridge	les Lavergines	899025.2	6573471.4		0.300	bdtopo
+Peak	les Ordières	905637.4	6570181.4		0.300	bdtopo
+Ridge	les Perchets	885876.7	6672956.0	215.4	0.300	bdtopo
+Cliff	les Pierres Plates	919643.6	6633400.9	545.7	0.300	bdtopo
+Ridge	les Pélarets	897080.2	6572696.7		0.300	bdtopo
+Ridge	les Quarts	895025.6	6573940.4		0.300	bdtopo
+Cliff	les Roches	885359.0	6594742.3	547.0	0.300	bdtopo
+Ridge	les Rouans	858895.8	6627368.8		0.300	bdtopo
+Ridge	les Toppes	892574.5	6672127.2	237.6	0.300	bdtopo
+Cliff	les Trois Pierres	963102.3	6644786.2	1090.1	0.300	bdtopo
+Ridge	les Viserons	880689.1	6643051.7	207.5	0.300	bdtopo
+Lake	Plan d'Eau de Mépillat	867764.6	6596680.6	203.5	0.274	bdtopo
+Lake	Étang de Crève-Cœur	884695.5	6612006.4	206.6	0.249	bdtopo
+Cliff	Cirque de Narderans	925639.0	6576285.2	1405.9	0.200	bdtopo
+Pass	Col de Chalam	920353.2	6576160.6	1502.0	0.200	bdtopo
+Pass	Col de Combe Blanche	936349.6	6593865.2	1381.6	0.200	bdtopo
+Pass	Col de Gigny	928552.5	6610429.7	1028.1	0.200	bdtopo
+Pass	Col de Nanchez	916526.2	6601234.6	963.7	0.200	bdtopo
+Pass	Col de Plain Champ	883661.6	6585150.9	442.8	0.200	bdtopo
+Pass	Col de Pointat	912888.6	6632037.7	615.7	0.200	bdtopo
+Pass	Col de Saint-Laurent	892255.9	6616284.3	431.6	0.200	bdtopo
+Pass	Col de Tournebize	909179.2	6626218.6	639.7	0.200	bdtopo
+Pass	Col de la Joux	918495.9	6608528.9	1027.0	0.200	bdtopo
+Pass	Col de la Tendue	923905.3	6591698.9	1130.8	0.200	bdtopo
+Pass	Col des Hôpitaux	957541.6	6636471.2	1047.2	0.200	bdtopo
+Pass	Col du Bulay	932485.1	6623438.1	1108.8	0.200	bdtopo
+Pass	Col du Nerbier	920433.8	6578707.1	1314.3	0.200	bdtopo
+Pass	Col du Renvers des Ruines	931778.7	6621677.4	1017.5	0.200	bdtopo
+Pass	Golet de Roche Taillée	909696.7	6577087.7	914.8	0.200	bdtopo
+Pass	Golet de la Vuivra	904550.9	6580043.6	536.0	0.200	bdtopo
+Cliff	Lapiaz de Loulle	920813.5	6627105.0	683.3	0.200	bdtopo
+Ridge	le Noir Mont	933544.9	6602854.9	1050.7	0.200	bdtopo
+Hamlet	Abbans-Dessous	917891.0	6674384.5	258.6	0.150	bdtopo
+Hamlet	Abbans-Dessus	918229.4	6672571.0	391.8	0.150	bdtopo
+Hamlet	Abergement-Saint-Jean	879765.6	6645986.3	212.8	0.150	bdtopo
+Hamlet	Abergement-la-Ronce	879525.8	6666028.8	188.9	0.150	bdtopo
+Hamlet	Abergement-le-Grand	904113.0	6649409.5	278.2	0.150	bdtopo
+Hamlet	Abergement-le-Petit	905113.9	6648129.8	281.1	0.150	bdtopo
+Hamlet	Abergement-lès-Thésy	923841.4	6650382.6	666.9	0.150	bdtopo
+Hamlet	Aiglepierre	914260.7	6654220.6	363.3	0.150	bdtopo
+Hamlet	Airans	923742.1	6566482.1		0.150	bdtopo
+Hamlet	Alaise	925761.5	6661433.0	453.8	0.150	bdtopo
+Hamlet	Alièze	897248.0	6613058.3	605.7	0.150	bdtopo
+Hamlet	Allemogne	929835.1	6575983.3	498.3	0.150	bdtopo
+Hamlet	Amancey	933130.5	6664268.1	585.6	0.150	bdtopo
+Hamlet	Amange	894236.9	6677145.5		0.150	bdtopo
+Hamlet	Amathay-Vésigneux	943022.7	6663048.4	672.2	0.150	bdtopo
+Hamlet	Amondans	930752.4	6667655.5	501.0	0.150	bdtopo
+Hamlet	Andelot lès Saint-Amour	885466.2	6594586.5	485.8	0.150	bdtopo
+Hamlet	Andelot-en-Montagne	923352.2	6643296.5	605.1	0.150	bdtopo
+Hamlet	Annoire	873148.5	6653329.5	184.5	0.150	bdtopo
+Hamlet	Antorpe	911521.3	6679653.3		0.150	bdtopo
+Hamlet	Arc	910406.1	6662617.2	232.1	0.150	bdtopo
+Hamlet	Arc-sous-Cicon	956639.0	6666859.1	803.5	0.150	bdtopo
+Hamlet	Arc-sous-Montenot	928428.2	6650147.1	651.5	0.150	bdtopo
+Hamlet	Archelange	890567.9	6674894.6	264.9	0.150	bdtopo
+Hamlet	Ardon	920345.8	6634454.6	582.0	0.150	bdtopo
+Hamlet	Aresches	921538.7	6648683.1	705.8	0.150	bdtopo
+Hamlet	Arguel	927228.5	6681747.3		0.150	bdtopo
+Hamlet	Aromas	891003.9	6579927.2	470.1	0.150	bdtopo
+Hamlet	Arsure-Arsurette	935313.9	6629275.2	920.9	0.150	bdtopo
+Hamlet	Arthenas	893718.5	6612614.8	493.3	0.150	bdtopo
+Hamlet	Arçon	957120.4	6655244.6	824.9	0.150	bdtopo
+Hamlet	Asnans	883331.7	6652437.2	199.0	0.150	bdtopo
+Hamlet	Asserans	925198.9	6566268.4		0.150	bdtopo
+Hamlet	Athose	950981.6	6669486.8	662.2	0.150	bdtopo
+Hamlet	Aubonne	952583.9	6664772.0	658.2	0.150	bdtopo
+Hamlet	Aubonne	952553.3	6583146.1	429.4	0.150	bdtopo
+Hamlet	Audelange	895891.5	6673762.7	214.6	0.150	bdtopo
+Hamlet	Augea	884701.1	6608957.6	265.1	0.150	bdtopo
+Hamlet	Augerans	896070.2	6660812.9	219.6	0.150	bdtopo
+Hamlet	Augisey	890938.6	6609033.1	484.5	0.150	bdtopo
+Hamlet	Aumont	900491.1	6648895.9	242.2	0.150	bdtopo
+Hamlet	Aumur	878253.2	6664699.4	188.5	0.150	bdtopo
+Hamlet	Authume	889641.1	6672724.3	256.9	0.150	bdtopo
+Hamlet	Authumes	875298.2	6645801.8	203.7	0.150	bdtopo
+Hamlet	Auxange	900777.0	6678265.9		0.150	bdtopo
+Hamlet	Aveney	924222.5	6681555.3		0.150	bdtopo
+Hamlet	Avignon-lès-Saint-Claude	918615.9	6591906.8	753.1	0.150	bdtopo
+Hamlet	Bachelard	954599.5	6584267.4	428.0	0.150	bdtopo
+Hamlet	Balaiseaux	887372.9	6654303.0	218.6	0.150	bdtopo
+Hamlet	Balanod	880735.4	6597863.7	247.0	0.150	bdtopo
+Hamlet	Bannans	946507.5	6648037.3	818.1	0.150	bdtopo
+Hamlet	Bans	896294.9	6656669.6	226.2	0.150	bdtopo
+Hamlet	Bantanges	861270.7	6614101.7		0.150	bdtopo
+Hamlet	Barretaine	906504.9	6639127.0	555.8	0.150	bdtopo
+Hamlet	Bartherans	922264.9	6664264.7	460.1	0.150	bdtopo
+Hamlet	Barésia-sur-l'Ain	907741.4	6609032.9	492.5	0.150	bdtopo
+Hamlet	Baume-les-Messieurs	902202.3	6626411.5	306.7	0.150	bdtopo
+Hamlet	Baverans	892436.1	6669873.6	215.8	0.150	bdtopo
+Hamlet	Beaupont	873921.1	6592549.2	207.9	0.150	bdtopo
+Hamlet	Beaurepaire-en-Bresse	883008.1	6621800.5	207.7	0.150	bdtopo
+Hamlet	Beauvernois	886107.0	6639901.8	214.3	0.150	bdtopo
+Hamlet	Beauvoisin	880197.2	6650024.1	211.3	0.150	bdtopo
+Hamlet	Beffia	895203.4	6605931.3	486.3	0.150	bdtopo
+Hamlet	Bellefontaine	934971.7	6611042.3	1034.8	0.150	bdtopo
+Hamlet	Bellevesvre	880312.8	6640497.7	190.4	0.150	bdtopo
+Hamlet	Belleydoux	913681.2	6576355.6	885.3	0.150	bdtopo
+Hamlet	Belmont	897185.6	6660691.6	220.9	0.150	bdtopo
+Hamlet	Bersaillin	898068.7	6643139.6	269.8	0.150	bdtopo
+Hamlet	Berthelange	910361.1	6681087.1		0.150	bdtopo
+Hamlet	Besain	913224.1	6635402.9	534.4	0.150	bdtopo
+Hamlet	Bians-les-Usiers	948520.0	6656555.5	735.5	0.150	bdtopo
+Hamlet	Biarne	886350.3	6674690.5	204.9	0.150	bdtopo
+Hamlet	Bief-des-Maisons	932117.7	6627419.2	937.1	0.150	bdtopo
+Hamlet	Bief-du-Fourg	937064.6	6639071.5	864.8	0.150	bdtopo
+Hamlet	Biefmorin	894723.3	6647706.4	223.2	0.150	bdtopo
+Hamlet	Billecul	932881.8	6632857.6	836.0	0.150	bdtopo
+Hamlet	Billey	884233.6	6674472.4	199.8	0.150	bdtopo
+Hamlet	Blois-sur-Seille	903814.0	6631114.0	319.1	0.150	bdtopo
+Hamlet	Blye	906783.2	6617070.2	472.0	0.150	bdtopo
+Hamlet	Blégny	920663.6	6651858.5	384.0	0.150	bdtopo
+Hamlet	Bois-de-Gand	890555.6	6639288.7	219.3	0.150	bdtopo
+Hamlet	Boissia	909284.1	6613827.9	485.3	0.150	bdtopo
+Hamlet	Bolandoz	936513.9	6662114.3	662.9	0.150	bdtopo
+Hamlet	Bonlieu	918400.6	6615175.7	771.0	0.150	bdtopo
+Hamlet	Bonnaisod	886585.9	6615365.6	205.6	0.150	bdtopo
+Hamlet	Bonnaud	885786.6	6616060.4	210.3	0.150	bdtopo
+Hamlet	Bonnefontaine	909713.0	6628956.6	580.8	0.150	bdtopo
+Hamlet	Bonnevaux	942781.4	6638991.5	852.8	0.150	bdtopo
+Hamlet	Bonnevaux-le-Prieuré	940180.5	6675346.7		0.150	bdtopo
+Hamlet	Bornay	895555.4	6615889.2	499.9	0.150	bdtopo
+Hamlet	Bosjean	878195.0	6631653.8	202.1	0.150	bdtopo
+Hamlet	Bouhans	875212.7	6632800.9	197.9	0.150	bdtopo
+Hamlet	Boujailles	934516.9	6647574.4	810.6	0.150	bdtopo
+Hamlet	Boujeons	945068.0	6633053.0	936.4	0.150	bdtopo
+Hamlet	Bourcia	885156.7	6586574.1	372.8	0.150	bdtopo
+Hamlet	Bourg-de-Sirod	925716.9	6629573.3	582.3	0.150	bdtopo
+Hamlet	Bousselange	871710.4	6656767.4	189.0	0.150	bdtopo
+Hamlet	Bouverans	944497.8	6644168.9	823.3	0.150	bdtopo
+Hamlet	Bracon	918875.3	6651893.2	367.0	0.150	bdtopo
+Hamlet	Brainans	899736.4	6644588.4	277.4	0.150	bdtopo
+Hamlet	Bretenières	893398.2	6649663.7	224.3	0.150	bdtopo
+Hamlet	Brevans	891262.0	6669312.7	214.3	0.150	bdtopo
+Hamlet	Briod	900669.9	6621071.8	533.4	0.150	bdtopo
+Hamlet	Broissia	886845.4	6587385.7	354.3	0.150	bdtopo
+Hamlet	Bruailles	870830.7	6613357.4	203.0	0.150	bdtopo
+Hamlet	Brères	917095.6	6666022.2	262.8	0.150	bdtopo
+Hamlet	Bréry	896737.6	6634619.1	264.7	0.150	bdtopo
+Hamlet	Buffard	914402.0	6663586.8	256.1	0.150	bdtopo
+Hamlet	Bugny	954771.5	6660382.8	857.6	0.150	bdtopo
+Hamlet	Bugny	962966.2	6650179.7	930.1	0.150	bdtopo
+Hamlet	Bulle	945374.9	6648708.8	828.0	0.150	bdtopo
+Hamlet	Busy	923216.6	6678422.7		0.150	bdtopo
+Hamlet	Buvilly	907161.9	6644371.9	375.5	0.150	bdtopo
+Hamlet	By	919442.6	6660936.7	574.1	0.150	bdtopo
+Hamlet	Byans-sur-Doubs	916372.1	6672418.1	284.7	0.150	bdtopo
+Hamlet	Bény	875827.2	6582660.2	234.3	0.150	bdtopo
+Hamlet	Cademène	929630.2	6671088.2	401.8	0.150	bdtopo
+Hamlet	Censeau	933584.6	6639571.3	841.6	0.150	bdtopo
+Hamlet	Cernans	922996.5	6652131.1	639.0	0.150	bdtopo
+Hamlet	Cerniébaud	936948.1	6630478.4	979.3	0.150	bdtopo
+Hamlet	Cernon	903645.4	6592510.1	513.1	0.150	bdtopo
+Hamlet	Cesancey	890928.2	6617033.9	269.2	0.150	bdtopo
+Hamlet	Cessey	921010.1	6671991.9	314.7	0.150	bdtopo
+Hamlet	Chaffois	948842.9	6651226.3	841.9	0.150	bdtopo
+Hamlet	Chamandre	868821.8	6591943.4	220.3	0.150	bdtopo
+Hamlet	Chamblay	905807.4	6658706.4	225.0	0.150	bdtopo
+Hamlet	Chambéria	896434.5	6599238.0	399.6	0.150	bdtopo
+Hamlet	Chamole	907787.6	6641195.2	555.1	0.150	bdtopo
+Hamlet	Champagnat	882345.9	6600920.6	292.8	0.150	bdtopo
+Hamlet	Champagne-sur-Loue	913552.9	6663675.1	252.4	0.150	bdtopo
+Hamlet	Champdivers	881111.2	6659293.8	191.4	0.150	bdtopo
+Hamlet	Champfromier	916971.4	6569905.6		0.150	bdtopo
+Hamlet	Champrougier	892214.5	6644475.2	216.5	0.150	bdtopo
+Hamlet	Chancia	903223.6	6586430.7	351.0	0.150	bdtopo
+Hamlet	Chantegrue	947329.7	6638575.6	881.7	0.150	bdtopo
+Hamlet	Chantrans	939176.3	6665264.0	642.1	0.150	bdtopo
+Hamlet	Chaon	954796.1	6642492.2	886.9	0.150	bdtopo
+Hamlet	Chapelle-Voland	881233.4	6636231.4	196.9	0.150	bdtopo
+Hamlet	Chapelle-d'Huin	940754.8	6652872.6	786.7	0.150	bdtopo
+Hamlet	Chapelle-des-Bois	938300.7	6615836.9	1082.9	0.150	bdtopo
+Hamlet	Chapois	925599.0	6641650.8	615.5	0.150	bdtopo
+Hamlet	Charbonnières les Sapins	943604.9	6676761.8		0.150	bdtopo
+Hamlet	Charbonny	929125.9	6635600.7	791.8	0.150	bdtopo
+Hamlet	Charchilla	908027.5	6599723.9	575.7	0.150	bdtopo
+Hamlet	Charcier	910337.0	6617540.5	519.3	0.150	bdtopo
+Hamlet	Charency	928475.9	6634292.7	762.2	0.150	bdtopo
+Hamlet	Charette	867235.3	6647939.8	190.8	0.150	bdtopo
+Hamlet	Charix	906969.7	6568318.2		0.150	bdtopo
+Hamlet	Charnay	923676.1	6673983.8	381.0	0.150	bdtopo
+Hamlet	Charnod	891576.7	6584437.6	504.5	0.150	bdtopo
+Hamlet	Charézier	908755.8	6615963.0	482.8	0.150	bdtopo
+Hamlet	Chasnans	951296.0	6670407.1	726.6	0.150	bdtopo
+Hamlet	Chassagne-Saint-Denis	936193.2	6669424.2	556.0	0.150	bdtopo
+Hamlet	Chassal	914117.6	6588069.7	356.3	0.150	bdtopo
+Hamlet	Chatelay	905162.4	6662237.7	228.9	0.150	bdtopo
+Hamlet	Chatonnay	895393.9	6594791.4	390.2	0.150	bdtopo
+Hamlet	Chaudron	953409.5	6640559.1	889.2	0.150	bdtopo
+Hamlet	Chaumergy	888769.4	6641307.4	214.2	0.150	bdtopo
+Hamlet	Chaussenans	908214.7	6640124.4	556.9	0.150	bdtopo
+Hamlet	Chaux des Prés	919751.4	6604746.9	880.7	0.150	bdtopo
+Hamlet	Chaux-Champagny	919886.3	6648052.6	568.9	0.150	bdtopo
+Hamlet	Chaux-Neuve	939588.3	6624493.7	993.6	0.150	bdtopo
+Hamlet	Chaux-des-Crotenay	926768.9	6621807.7	780.7	0.150	bdtopo
+Hamlet	Chavannes sur Suran	886915.9	6576777.9	315.5	0.150	bdtopo
+Hamlet	Chavéria	896949.9	6604083.7	493.5	0.150	bdtopo
+Hamlet	Chay	917324.2	6663342.4	266.4	0.150	bdtopo
+Hamlet	Chazelles	879849.0	6592034.9	259.5	0.150	bdtopo
+Hamlet	Chaînée-des-Coupis	885913.8	6650399.5	217.2	0.150	bdtopo
+Hamlet	Chemenot	892853.3	6643775.9	217.4	0.150	bdtopo
+Hamlet	Chemilla	896928.5	6587252.1	454.3	0.150	bdtopo
+Hamlet	Chemin	876051.4	6655995.8	185.7	0.150	bdtopo
+Hamlet	Chenecey-Buillon	924272.0	6675415.8		0.150	bdtopo
+Hamlet	Chens le Pont	950307.6	6583734.3	399.2	0.150	bdtopo
+Hamlet	Chevigny	887360.5	6678116.3		0.150	bdtopo
+Hamlet	Chevreaux	884379.0	6603804.3	434.4	0.150	bdtopo
+Hamlet	Chevrotaine	918178.3	6621367.7	652.5	0.150	bdtopo
+Hamlet	Chevry	916547.4	6589241.7	546.3	0.150	bdtopo
+Hamlet	Chevry dessous	934182.9	6580288.4	497.0	0.150	bdtopo
+Hamlet	Chevry dessus	933739.6	6580356.1	519.6	0.150	bdtopo
+Hamlet	Chille	896524.8	6624603.3	320.1	0.150	bdtopo
+Hamlet	Chilly	954930.3	6583323.2	443.7	0.150	bdtopo
+Hamlet	Chilly-le-Vignoble	890950.1	6620515.1	239.8	0.150	bdtopo
+Hamlet	Chilly-sur-Salins	918294.2	6647256.9	622.0	0.150	bdtopo
+Hamlet	Chissey-sur-Loue	906674.4	6661605.6	226.9	0.150	bdtopo
+Hamlet	Chisséria	897091.1	6589781.0	455.2	0.150	bdtopo
+Hamlet	Choudans	926862.6	6572271.1		0.150	bdtopo
+Hamlet	Choux	913056.2	6582005.4	832.5	0.150	bdtopo
+Hamlet	Chouzelot	919266.4	6671617.6	268.3	0.150	bdtopo
+Hamlet	Château-Chalon	900458.6	6631644.3	454.1	0.150	bdtopo
+Hamlet	Château-des-Prés	922338.2	6604192.4	954.3	0.150	bdtopo
+Hamlet	Châteauvieux-les-Fossés	942980.4	6667551.1	448.5	0.150	bdtopo
+Hamlet	Châtel-de-Joux	914113.2	6606777.3	750.7	0.150	bdtopo
+Hamlet	Châtelblanc	938063.0	6623892.2	1020.6	0.150	bdtopo
+Hamlet	Châtelneuf	922859.6	6623461.8	787.7	0.150	bdtopo
+Hamlet	Châtenois	893263.9	6674992.4	211.3	0.150	bdtopo
+Hamlet	Châtillon	908549.9	6621159.1	507.8	0.150	bdtopo
+Hamlet	Chézery	921019.8	6573095.3		0.150	bdtopo
+Hamlet	Chêne-Bernard	888841.8	6649735.5	218.4	0.150	bdtopo
+Hamlet	Chêne-Sec	886166.4	6642088.9	212.6	0.150	bdtopo
+Hamlet	Cinquétral	921756.1	6596296.2	856.6	0.150	bdtopo
+Hamlet	Cize	922346.0	6629624.7	522.6	0.150	bdtopo
+Hamlet	Clucy	920853.4	6653610.2	604.2	0.150	bdtopo
+Hamlet	Clux	866799.2	6653142.8	189.9	0.150	bdtopo
+Hamlet	Cléron	932220.9	6669613.0	335.1	0.150	bdtopo
+Hamlet	Cogna	911164.6	6612709.6	541.6	0.150	bdtopo
+Hamlet	Coiserette	917944.6	6586364.2	645.5	0.150	bdtopo
+Hamlet	Coisia	898540.2	6581593.5	334.7	0.150	bdtopo
+Hamlet	Colonne	895926.3	6645933.0	229.3	0.150	bdtopo
+Hamlet	Commenailles	887000.8	6636489.9	218.4	0.150	bdtopo
+Hamlet	Communailles en Montagne	936265.7	6637866.4	856.7	0.150	bdtopo
+Hamlet	Communal	916236.4	6569755.8		0.150	bdtopo
+Hamlet	Commune d'Andelot-Morval	886192.3	6594932.3	471.8	0.150	bdtopo
+Hamlet	Commune d'Apremont	904368.1	6570430.0		0.150	bdtopo
+Hamlet	Commune d'Asnans-Beauvoisin	882835.9	6651626.9	209.9	0.150	bdtopo
+Hamlet	Commune d'Échallon	910898.8	6572141.6		0.150	bdtopo
+Hamlet	Commune d'Éclans-Nenon	897299.7	6671814.8	244.9	0.150	bdtopo
+Hamlet	Commune d'Éternoz-Vallée-du-Lison	928128.8	6661040.5	497.6	0.150	bdtopo
+Hamlet	Commune de Bellecombe	923883.6	6583279.7	1259.9	0.150	bdtopo
+Hamlet	Commune de Brey-et-Maison-du-Bois	947036.0	6632586.1	981.6	0.150	bdtopo
+Hamlet	Commune de Charette-Varennes	866788.1	6648531.2	192.0	0.150	bdtopo
+Hamlet	Commune de Chézery-Forens	920650.3	6572637.8		0.150	bdtopo
+Hamlet	Commune de Clux-Villeneuve	865665.3	6652798.7	180.2	0.150	bdtopo
+Hamlet	Commune de Fourcatier-et-Maison-Neuve	952791.7	6634709.7	990.3	0.150	bdtopo
+Hamlet	Commune de Grande-Rivière Château	921040.0	6608107.7	901.5	0.150	bdtopo
+Hamlet	Commune de Granges-Narboz	953183.5	6647003.7	996.0	0.150	bdtopo
+Hamlet	Commune de Graye-et-Charnay	887798.4	6599915.1	375.4	0.150	bdtopo
+Hamlet	Commune de Hauteroche	905380.3	6625150.6	532.7	0.150	bdtopo
+Hamlet	Commune de La Chailleuse	893322.6	6612234.2	516.3	0.150	bdtopo
+Hamlet	Commune de Lac-des-Rouges-Truites	930103.2	6615648.8	941.0	0.150	bdtopo
+Hamlet	Commune de Maisons-du-Bois-Lièvremont	959406.7	6659058.6	915.1	0.150	bdtopo
+Hamlet	Commune de Montlainsia	891143.9	6589884.9	490.0	0.150	bdtopo
+Hamlet	Commune de Mournans-Charbonny	928267.4	6635555.6	808.9	0.150	bdtopo
+Hamlet	Commune de Nanchez	918625.6	6604674.5	945.9	0.150	bdtopo
+Hamlet	Commune de Nivigne et Suran	886753.3	6577305.6	319.6	0.150	bdtopo
+Hamlet	Commune de Remoray-Boujeons	946405.2	6633484.8	927.1	0.150	bdtopo
+Hamlet	Commune de Saint-Cyr-Montmalin	906952.6	6654115.7	292.0	0.150	bdtopo
+Hamlet	Commune de Saint-Hymetière-sur-Valouse	896748.8	6587053.4	454.5	0.150	bdtopo
+Hamlet	Commune de Scey-Maisières	933713.0	6672117.2	381.5	0.150	bdtopo
+Hamlet	Commune de Septmoncel les Molunes	924719.2	6589203.8	1028.4	0.150	bdtopo
+Hamlet	Commune de Thoirette-Coisia	895520.7	6578513.6	370.5	0.150	bdtopo
+Hamlet	Commune de Touillon-et-Loutelet	955615.5	6637380.2	992.6	0.150	bdtopo
+Hamlet	Commune de Val Suran	887898.9	6591348.8	351.3	0.150	bdtopo
+Hamlet	Commune de Val-d'Épy	884242.7	6590258.5	381.6	0.150	bdtopo
+Hamlet	Commune de Valzin en Petite Montagne	898358.3	6595581.9	408.0	0.150	bdtopo
+Hamlet	Commune de Vaux-et-Chantegrue	947368.2	6638977.3	891.4	0.150	bdtopo
+Hamlet	Commune de Villard-Saint-Sauveur	920987.9	6589514.7	498.7	0.150	bdtopo
+Hamlet	Commune de Vincent-Froideville	889018.9	6635851.8	206.0	0.150	bdtopo
+Hamlet	Commune de Vosbles-Valfin	893950.2	6585929.8	555.2	0.150	bdtopo
+Hamlet	Commune des Chalesmes	931225.2	6625575.0	911.5	0.150	bdtopo
+Hamlet	Commune des Essards-Taignevaux	884040.2	6648188.1	211.4	0.150	bdtopo
+Hamlet	Commune des Monts-Ronds	932832.7	6676698.6		0.150	bdtopo
+Hamlet	Commune des Trois-Châteaux	880417.3	6593875.2	288.2	0.150	bdtopo
+Hamlet	Commune des Villedieu	948062.5	6630186.1	955.1	0.150	bdtopo
+Hamlet	Commune du Val	920240.5	6666435.7	342.4	0.150	bdtopo
+Hamlet	Condal	875328.4	6598511.4	212.6	0.150	bdtopo
+Hamlet	Condamine	886528.3	6619614.8	222.9	0.150	bdtopo
+Hamlet	Condes	901832.2	6585298.1	323.4	0.150	bdtopo
+Hamlet	Conliège	898732.0	6620481.2	317.2	0.150	bdtopo
+Hamlet	Conte	929111.6	6631943.6	685.8	0.150	bdtopo
+Hamlet	Corcelles-Ferrières	912554.4	6684577.9		0.150	bdtopo
+Hamlet	Corcondray	913649.3	6684899.6		0.150	bdtopo
+Hamlet	Cormoz	871199.3	6596937.1	210.1	0.150	bdtopo
+Hamlet	Cornod	896041.9	6582564.7	336.6	0.150	bdtopo
+Hamlet	Corveissiat	890989.2	6574330.3		0.150	bdtopo
+Hamlet	Cosges	883348.7	6630289.5	197.3	0.150	bdtopo
+Hamlet	Coulans-sur-Lizon	929494.6	6662818.9	466.1	0.150	bdtopo
+Hamlet	Courbette	896421.3	6614019.4	537.6	0.150	bdtopo
+Hamlet	Courbouzon	893357.8	6620058.7	254.1	0.150	bdtopo
+Hamlet	Courcelles	924216.1	6670238.1	361.8	0.150	bdtopo
+Hamlet	Courlans	890892.1	6622624.0	240.6	0.150	bdtopo
+Hamlet	Courmangoux	882275.8	6583987.2	289.3	0.150	bdtopo
+Hamlet	Courtefontaine	912668.7	6673664.8	262.2	0.150	bdtopo
+Hamlet	Courvières	936819.5	6645657.1	823.4	0.150	bdtopo
+Hamlet	Coyrière	918646.0	6586427.8	699.6	0.150	bdtopo
+Hamlet	Coyron	907478.0	6604824.1	533.2	0.150	bdtopo
+Hamlet	Cramans	911149.9	6660802.9	233.6	0.150	bdtopo
+Hamlet	Crans	927028.5	6627004.1	708.5	0.150	bdtopo
+Hamlet	Crançot	903276.5	6624241.8	514.9	0.150	bdtopo
+Hamlet	Crenans	909862.0	6598888.0	652.7	0.150	bdtopo
+Hamlet	Cressia	890051.5	6606107.7	448.7	0.150	bdtopo
+Hamlet	Crevy	949626.7	6580777.6	424.2	0.150	bdtopo
+Hamlet	Crillat	914689.6	6612180.5	684.1	0.150	bdtopo
+Hamlet	Crissey	888725.7	6665944.4	208.5	0.150	bdtopo
+Hamlet	Crotenay	914805.9	6631736.6	507.9	0.150	bdtopo
+Hamlet	Crouzet-Migette	928915.4	6655067.1	628.3	0.150	bdtopo
+Hamlet	Cuisia	884039.8	6607126.5	283.2	0.150	bdtopo
+Hamlet	Cuisiat	883652.1	6580558.3	324.3	0.150	bdtopo
+Hamlet	Curciat-Dongalon	865739.5	6599472.6	215.1	0.150	bdtopo
+Hamlet	Cussey-sur-Lison	924295.6	6666431.4	325.0	0.150	bdtopo
+Hamlet	Cuttura	916000.6	6594017.3	601.3	0.150	bdtopo
+Hamlet	Cuvier	933860.3	6640825.5	826.3	0.150	bdtopo
+Hamlet	Cézia	897933.2	6587719.2	495.4	0.150	bdtopo
+Hamlet	Dampierre-en-Bresse	867621.8	6638714.7	192.7	0.150	bdtopo
+Hamlet	Darbonnay	898573.4	6638409.8	272.6	0.150	bdtopo
+Hamlet	Denezières	914876.6	6616169.6	631.8	0.150	bdtopo
+Hamlet	Desnes	888708.3	6632141.0	204.1	0.150	bdtopo
+Hamlet	Dessia	892201.3	6590276.3	620.0	0.150	bdtopo
+Hamlet	Devrouze	864754.9	6631397.9		0.150	bdtopo
+Hamlet	Diconne	862797.1	6632674.8		0.150	bdtopo
+Hamlet	Digna	883595.3	6604536.7	268.6	0.150	bdtopo
+Hamlet	Dommartin	951529.5	6652503.2	815.1	0.150	bdtopo
+Hamlet	Dommartin-lès-Cuiseaux	876177.2	6602651.2	209.3	0.150	bdtopo
+Hamlet	Dompierre-les-Tilleuls	942439.7	6646128.3	838.8	0.150	bdtopo
+Hamlet	Dompierre-sur-Mont	899687.4	6609911.2	518.3	0.150	bdtopo
+Hamlet	Domsure	876215.4	6593487.3	227.5	0.150	bdtopo
+Hamlet	Doucier	912331.5	6620968.7	512.2	0.150	bdtopo
+Hamlet	Doulaize	926389.1	6664022.0	396.6	0.150	bdtopo
+Hamlet	Dournon	925602.5	6652404.0	622.0	0.150	bdtopo
+Hamlet	Doye	930101.8	6634055.9	785.8	0.150	bdtopo
+Hamlet	Dramelay	894887.8	6592722.1	462.0	0.150	bdtopo
+Hamlet	Durnes	944903.7	6672678.8	596.6	0.150	bdtopo
+Hamlet	Déservillers	933278.1	6660392.7	697.6	0.150	bdtopo
+Hamlet	Enclave de la Commune d'Orgelet	904548.6	6599891.2	481.6	0.150	bdtopo
+Hamlet	Enclave de la Commune de Salins-les-Bains	924832.6	6657430.4	504.6	0.150	bdtopo
+Hamlet	Entre les Fourgs	960143.8	6634675.8	1072.9	0.150	bdtopo
+Hamlet	Entre-deux-Monts	927311.6	6620144.5	795.5	0.150	bdtopo
+Hamlet	Essavilly	935604.2	6635811.7	867.1	0.150	bdtopo
+Hamlet	Essert	954741.3	6589087.7	446.0	0.150	bdtopo
+Hamlet	Esserval-Combe	931770.0	6637871.4	751.6	0.150	bdtopo
+Hamlet	Esserval-Tartre	932178.9	6638879.0	842.9	0.150	bdtopo
+Hamlet	Essia	895115.2	6612678.4	479.6	0.150	bdtopo
+Hamlet	Falletans	894352.7	6669905.9	216.4	0.150	bdtopo
+Hamlet	Farges	924095.1	6567202.5		0.150	bdtopo
+Hamlet	Fay-en-Montagne	908093.9	6631623.2	529.7	0.150	bdtopo
+Hamlet	Feigères	925800.0	6571697.4		0.150	bdtopo
+Hamlet	Ferrières-les-Bois	912130.4	6682019.5		0.150	bdtopo
+Hamlet	Fertans	932410.8	6665803.3	541.7	0.150	bdtopo
+Hamlet	Flacey-en-Bresse	883237.9	6613632.9	214.0	0.150	bdtopo
+Hamlet	Flagey	937118.5	6664336.5	626.7	0.150	bdtopo
+Hamlet	Flagey-lès-Auxonne	881166.5	6674522.8	193.8	0.150	bdtopo
+Hamlet	Florentia	886345.4	6591262.1	445.8	0.150	bdtopo
+Hamlet	Foncenex	951312.2	6578427.8	449.5	0.150	bdtopo
+Hamlet	Foncine-le-Bas	931854.4	6619774.0	786.2	0.150	bdtopo
+Hamlet	Fontainebrux	884969.3	6625055.2	203.0	0.150	bdtopo
+Hamlet	Fontenu	915855.7	6622573.6	594.0	0.150	bdtopo
+Hamlet	Fonteny	920726.8	6646784.9	536.6	0.150	bdtopo
+Hamlet	Forens	920275.7	6572351.3		0.150	bdtopo
+Hamlet	Fort-du-Plasne	928584.0	6617424.8	881.8	0.150	bdtopo
+Hamlet	Foucherans	937620.1	6677757.7		0.150	bdtopo
+Hamlet	Foulenay	889135.9	6643255.6	219.9	0.150	bdtopo
+Hamlet	Fourcatier	952664.5	6634206.2	975.5	0.150	bdtopo
+Hamlet	Fourg	913151.2	6670158.5	267.0	0.150	bdtopo
+Hamlet	Francheville	890438.8	6640622.2	215.4	0.150	bdtopo
+Hamlet	Frangy-en-Bresse	877972.2	6628516.4	195.2	0.150	bdtopo
+Hamlet	Franxault	872777.1	6663897.2	183.0	0.150	bdtopo
+Hamlet	Fraroz	935957.7	6630628.0	955.7	0.150	bdtopo
+Hamlet	Fretterans	874175.3	6649197.7	183.2	0.150	bdtopo
+Hamlet	Froidefontaine	937156.3	6636522.0	856.6	0.150	bdtopo
+Hamlet	Froideville	889356.9	6637327.7	219.4	0.150	bdtopo
+Hamlet	Frontenard	864307.1	6648030.8		0.150	bdtopo
+Hamlet	Frontenaud	875635.2	6608685.1	207.5	0.150	bdtopo
+Hamlet	Frontenay	899446.2	6634879.2	342.5	0.150	bdtopo
+Hamlet	Frébuans	890140.1	6619848.4	234.9	0.150	bdtopo
+Hamlet	Fénières	928725.0	6573582.1		0.150	bdtopo
+Hamlet	Fétigny	899559.4	6596883.1	450.0	0.150	bdtopo
+Hamlet	Gatey	885279.1	6652908.4	209.7	0.150	bdtopo
+Hamlet	Gellin	947151.1	6630935.9	923.4	0.150	bdtopo
+Hamlet	Gendrey	903187.0	6681637.8		0.150	bdtopo
+Hamlet	Genod	894637.7	6586903.8	442.0	0.150	bdtopo
+Hamlet	Geraise	924120.2	6654932.5	656.1	0.150	bdtopo
+Hamlet	Germagnat	888392.0	6581844.4	339.7	0.150	bdtopo
+Hamlet	Germigney	903984.4	6661934.7	228.4	0.150	bdtopo
+Hamlet	Geruge	893527.6	6617348.7	437.8	0.150	bdtopo
+Hamlet	Gevingey	891529.0	6618447.2	269.1	0.150	bdtopo
+Hamlet	Gevresin	931172.8	6656321.0	669.6	0.150	bdtopo
+Hamlet	Gevry	885398.9	6662673.2	195.8	0.150	bdtopo
+Hamlet	Gigny	888912.4	6597519.1	381.8	0.150	bdtopo
+Hamlet	Gillois	930521.1	6630437.5	818.3	0.150	bdtopo
+Hamlet	Giron	913832.1	6573437.6		0.150	bdtopo
+Hamlet	Gizia	885427.3	6605938.8	247.8	0.150	bdtopo
+Hamlet	Goux	891065.8	6663126.4	208.6	0.150	bdtopo
+Hamlet	Goux les Usiers	949084.2	6657716.7	736.8	0.150	bdtopo
+Hamlet	Goux-sous-Landet	922609.4	6668604.7	429.5	0.150	bdtopo
+Hamlet	Grand Chalesme	932103.5	6625558.4	934.5	0.150	bdtopo
+Hamlet	Grande Belle Vavre	869683.1	6590692.8	224.0	0.150	bdtopo
+Hamlet	Grange-de-Vaivre	915828.3	6659715.8	257.0	0.150	bdtopo
+Hamlet	Granges	892450.4	6573995.5		0.150	bdtopo
+Hamlet	Granges Sainte-Marie	950531.8	6636480.8	872.9	0.150	bdtopo
+Hamlet	Granges l'Église	951910.9	6647388.0	835.4	0.150	bdtopo
+Hamlet	Granges sur Baume	902058.6	6627327.4	491.0	0.150	bdtopo
+Hamlet	Gredisans	890354.2	6675910.9		0.150	bdtopo
+Hamlet	Grilly	939433.9	6585839.2	510.8	0.150	bdtopo
+Hamlet	Grosbois-lès-Tichey	870063.7	6658729.1	189.3	0.150	bdtopo
+Hamlet	Grozon	905541.9	6646847.7	259.8	0.150	bdtopo
+Hamlet	Grusse	891276.1	6613801.9	244.3	0.150	bdtopo
+Hamlet	Guyans-Durnes	945878.3	6674220.1	596.8	0.150	bdtopo
+Hamlet	Géovreisset	901784.6	6576346.8	634.9	0.150	bdtopo
+Hamlet	Géovreissiat	896479.5	6568800.7		0.150	bdtopo
+Hamlet	Hautecour	911742.9	6611156.2	613.6	0.150	bdtopo
+Hamlet	Hautepierre le Châtelet	949738.6	6666178.7	801.8	0.150	bdtopo
+Hamlet	Houtaud	952133.5	6651348.2	812.0	0.150	bdtopo
+Hamlet	Huilly-sur-Seille	857115.5	6612369.6		0.150	bdtopo
+Hamlet	Ivory	917438.2	6649717.6	607.0	0.150	bdtopo
+Hamlet	Ivrey	919909.9	6658458.9	441.3	0.150	bdtopo
+Hamlet	Jeurre	908061.7	6588902.3	338.6	0.150	bdtopo
+Hamlet	Joudes	880891.6	6599512.4	286.6	0.150	bdtopo
+Hamlet	Jouhe	888654.8	6674255.4	231.4	0.150	bdtopo
+Hamlet	Jouvençon	857629.2	6610578.4		0.150	bdtopo
+Hamlet	Juif	865035.8	6622355.7	203.2	0.150	bdtopo
+Hamlet	L'Aubépin	882190.3	6596099.2	484.3	0.150	bdtopo
+Hamlet	L'Étoile	893577.1	6627118.6	270.6	0.150	bdtopo
+Hamlet	La Barre	903410.7	6675443.2		0.150	bdtopo
+Hamlet	La Boissière	894332.5	6594452.5	492.2	0.150	bdtopo
+Hamlet	La Bretenière	901553.8	6673232.1	222.8	0.150	bdtopo
+Hamlet	La Chapelle-Naude	867518.6	6612637.2	194.7	0.150	bdtopo
+Hamlet	La Chapelle-Saint-Sauveur	872971.6	6640702.2	206.2	0.150	bdtopo
+Hamlet	La Chapelle-Thècle	861833.0	6608359.3		0.150	bdtopo
+Hamlet	La Chapelle-sur-Furieuse	917092.5	6659068.8	274.6	0.150	bdtopo
+Hamlet	La Charme	894815.5	6641394.5	251.1	0.150	bdtopo
+Hamlet	La Chassagne	886840.3	6643453.7	206.7	0.150	bdtopo
+Hamlet	La Chaumusse	925105.4	6613748.2	880.3	0.150	bdtopo
+Hamlet	La Chaux	960516.7	6663638.4	881.1	0.150	bdtopo
+Hamlet	La Chaux	872358.2	6638844.2	209.2	0.150	bdtopo
+Hamlet	La Chaux-du-Dombief	921968.8	6615283.3	883.2	0.150	bdtopo
+Hamlet	La Chaux-en-Bresse	889069.6	6639160.8	221.9	0.150	bdtopo
+Hamlet	La Châtelaine	914626.6	6645310.3	562.0	0.150	bdtopo
+Hamlet	La Favière	931433.1	6632520.5	810.2	0.150	bdtopo
+Hamlet	La Ferté	902246.6	6652421.1	232.8	0.150	bdtopo
+Hamlet	La Frasnée	915263.2	6610162.4	558.7	0.150	bdtopo
+Hamlet	La Frette	856793.4	6617440.0		0.150	bdtopo
+Hamlet	La Latette	935828.8	6632581.4	872.6	0.150	bdtopo
+Hamlet	La Loye	894276.5	6661672.4	224.5	0.150	bdtopo
+Hamlet	La Marre	905913.2	6629653.1	524.7	0.150	bdtopo
+Hamlet	La Mouille	928717.5	6605130.9	922.1	0.150	bdtopo
+Hamlet	La Pesse	919168.8	6580082.6	1159.3	0.150	bdtopo
+Hamlet	La Planée	950060.2	6643012.7	949.1	0.150	bdtopo
+Hamlet	La Racineuse	864510.3	6639293.4		0.150	bdtopo
+Hamlet	La Rivière-Drugeon	945041.6	6645731.6	822.3	0.150	bdtopo
+Hamlet	La Rixouse	921441.0	6600580.9	736.5	0.150	bdtopo
+Hamlet	La Tour-du-Meix	903894.9	6606410.6	475.3	0.150	bdtopo
+Hamlet	La Vieille-Loye	900098.3	6663807.4	238.8	0.150	bdtopo
+Hamlet	Labergement du Navois	934072.4	6657549.1	751.8	0.150	bdtopo
+Hamlet	Ladoye-sur-Seille	904714.7	6632509.7	357.8	0.150	bdtopo
+Hamlet	Lains	891067.0	6590810.8	477.6	0.150	bdtopo
+Hamlet	Lajoux	928281.6	6590635.8	1178.0	0.150	bdtopo
+Hamlet	Lalleyriat	909569.7	6565281.3		0.150	bdtopo
+Hamlet	Lamoura	927671.5	6592569.0	1147.8	0.150	bdtopo
+Hamlet	Lanthes	867408.1	6657202.0	186.9	0.150	bdtopo
+Hamlet	Laperrière-sur-Saône	877535.3	6670425.0	197.3	0.150	bdtopo
+Hamlet	Largillay-Marsonnay	904885.1	6609620.1	482.3	0.150	bdtopo
+Hamlet	Larnaud	887699.2	6626356.8	222.0	0.150	bdtopo
+Hamlet	Larnod	924891.4	6680462.9		0.150	bdtopo
+Hamlet	Larrivoire	914408.3	6586469.7	716.6	0.150	bdtopo
+Hamlet	Lavancia-Epercy	906149.9	6584601.1	327.5	0.150	bdtopo
+Hamlet	Lavangeot	897717.2	6675660.2		0.150	bdtopo
+Hamlet	Lavans-Quingey	918211.1	6669372.7	265.5	0.150	bdtopo
+Hamlet	Lavans-Vuillafans	946070.9	6670208.9	624.2	0.150	bdtopo
+Hamlet	Lavans-lès-Dole	899116.1	6675952.5		0.150	bdtopo
+Hamlet	Lavans-sur-Valouse	896535.0	6584704.5	451.6	0.150	bdtopo
+Hamlet	Lavigny	898179.9	6627317.3	309.4	0.150	bdtopo
+Hamlet	Lays-sur-le-Doubs	870978.0	6649376.6	180.9	0.150	bdtopo
+Hamlet	Le Chateley	894476.2	6644907.3	227.6	0.150	bdtopo
+Hamlet	Le Crouzet	939618.4	6627390.9	1028.8	0.150	bdtopo
+Hamlet	Le Fay	878245.0	6621340.6	201.0	0.150	bdtopo
+Hamlet	Le Fied	907456.7	6633612.6	526.3	0.150	bdtopo
+Hamlet	Le Frasnois	921704.5	6619335.8	787.9	0.150	bdtopo
+Hamlet	Le Larderet	924737.2	6639290.8	662.3	0.150	bdtopo
+Hamlet	Le Latet	923788.1	6637994.5	601.1	0.150	bdtopo
+Hamlet	Le Louverot	896994.8	6628852.2	285.6	0.150	bdtopo
+Hamlet	Le Miroir	878762.7	6606531.5	215.2	0.150	bdtopo
+Hamlet	Le Pasquier	921357.7	6637061.1	591.7	0.150	bdtopo
+Hamlet	Le Petit-Mercey	907680.7	6680473.6		0.150	bdtopo
+Hamlet	Le Pin	896274.5	6626238.6	334.1	0.150	bdtopo
+Hamlet	Le Planois	877613.0	6634612.2	204.1	0.150	bdtopo
+Hamlet	Le Tartre	880393.6	6629532.0	208.5	0.150	bdtopo
+Hamlet	Le Vaudioux	923381.8	6625514.2	653.0	0.150	bdtopo
+Hamlet	Le Vernois	897960.4	6628978.3	286.7	0.150	bdtopo
+Hamlet	Le Villey	891080.1	6641374.9	209.4	0.150	bdtopo
+Hamlet	Lect	905585.7	6591195.0	529.1	0.150	bdtopo
+Hamlet	Lemuy	925880.5	6648369.9	630.9	0.150	bdtopo
+Hamlet	Lent	927372.0	6631403.0	743.1	0.150	bdtopo
+Hamlet	Les Alliés	962091.5	6655553.0	994.9	0.150	bdtopo
+Hamlet	Les Arsures	912303.4	6653510.6	306.1	0.150	bdtopo
+Hamlet	Les Bouchoux	916921.3	6581292.9	956.1	0.150	bdtopo
+Hamlet	Les Crozets	914405.2	6599457.5	826.1	0.150	bdtopo
+Hamlet	Les Deux-Fays	888923.7	6645548.1	213.3	0.150	bdtopo
+Hamlet	Les Grangettes	952294.5	6641669.3	898.3	0.150	bdtopo
+Hamlet	Les Hays	881719.2	6647429.6	212.3	0.150	bdtopo
+Hamlet	Les Hôpitaux-Neufs	957290.3	6636062.0	1007.6	0.150	bdtopo
+Hamlet	Les Hôpitaux-Vieux	957033.9	6637607.4	1026.9	0.150	bdtopo
+Hamlet	Les Moussières	922400.7	6584675.0	1143.7	0.150	bdtopo
+Hamlet	Les Nans	926881.5	6636517.0	668.2	0.150	bdtopo
+Hamlet	Les Piards	916885.9	6603263.2	917.6	0.150	bdtopo
+Hamlet	Les Planches-en-Montagne	930078.3	6621423.5	716.5	0.150	bdtopo
+Hamlet	Les Planches-près-Arbois	913689.9	6645825.9	327.9	0.150	bdtopo
+Hamlet	Les Pontets	942123.3	6629244.3	1010.9	0.150	bdtopo
+Hamlet	Les Repôts	884650.1	6623088.5	215.3	0.150	bdtopo
+Hamlet	Leschères	917012.9	6598539.1	755.7	0.150	bdtopo
+Hamlet	Lessard-en-Bresse	859920.4	6628890.6		0.150	bdtopo
+Hamlet	Liesle	913626.1	6666216.8	251.8	0.150	bdtopo
+Hamlet	Lizine	927173.2	6666036.1	406.5	0.150	bdtopo
+Hamlet	Lizon	914896.6	6590880.2	394.0	0.150	bdtopo
+Hamlet	Lièvremont	960329.3	6658486.8	832.4	0.150	bdtopo
+Hamlet	Lods	946247.7	6665619.9	403.6	0.150	bdtopo
+Hamlet	Logras	924951.9	6568655.5		0.150	bdtopo
+Hamlet	Loisia	888837.0	6601300.1	391.7	0.150	bdtopo
+Hamlet	Lombard	891304.1	6634653.8	251.3	0.150	bdtopo
+Hamlet	Lombard	916540.5	6668205.6	292.0	0.150	bdtopo
+Hamlet	Longcochon	934215.8	6635046.1	849.2	0.150	bdtopo
+Hamlet	Longepierre	868099.2	6650738.0	181.6	0.150	bdtopo
+Hamlet	Longeville	945059.0	6664045.4	665.5	0.150	bdtopo
+Hamlet	Longevilles Hautes	953959.1	6634575.1	935.6	0.150	bdtopo
+Hamlet	Longevilles-Mont-d'Or	952829.4	6633408.4	908.9	0.150	bdtopo
+Hamlet	Longwy-sur-le-Doubs	880229.3	6653573.9	187.2	0.150	bdtopo
+Hamlet	Loulle	920069.9	6627020.6	688.0	0.150	bdtopo
+Hamlet	Louvatange	905711.7	6680866.3		0.150	bdtopo
+Hamlet	Louvenne	889561.6	6594191.6	364.8	0.150	bdtopo
+Hamlet	Légna	899191.9	6595147.0	447.4	0.150	bdtopo
+Hamlet	Lélex	926151.1	6582169.4	882.2	0.150	bdtopo
+Hamlet	Lézat	925092.4	6603925.6	706.8	0.150	bdtopo
+Hamlet	Macornay	894329.9	6619420.7	273.4	0.150	bdtopo
+Hamlet	Maisières-Notre-Dame	934859.6	6672232.6	327.7	0.150	bdtopo
+Hamlet	Maisod	906275.3	6600896.6	528.3	0.150	bdtopo
+Hamlet	Maison Neuve	953370.9	6634780.2	950.5	0.150	bdtopo
+Hamlet	Maison du Bois	946460.5	6631682.8	977.3	0.150	bdtopo
+Hamlet	Maisons du Bois	960055.4	6657610.4	832.7	0.150	bdtopo
+Hamlet	Malange	897944.7	6678421.8		0.150	bdtopo
+Hamlet	Malans	929954.3	6665262.8	434.3	0.150	bdtopo
+Hamlet	Malbrans	933512.4	6673502.4	546.7	0.150	bdtopo
+Hamlet	Malbuisson	952034.6	6638526.8	883.6	0.150	bdtopo
+Hamlet	Mallerey	887236.0	6617408.8	202.2	0.150	bdtopo
+Hamlet	Malpas	950727.3	6641481.4	923.9	0.150	bdtopo
+Hamlet	Mantry	895192.7	6636238.1	290.0	0.150	bdtopo
+Hamlet	Marigna-sur-Valouse	894051.2	6597144.4	399.6	0.150	bdtopo
+Hamlet	Marigny	912910.7	6624018.1	521.2	0.150	bdtopo
+Hamlet	Marnoz	915427.6	6653706.0	331.4	0.150	bdtopo
+Hamlet	Marnézia	902201.5	6611660.6	525.9	0.150	bdtopo
+Hamlet	Martigna	907402.9	6591198.5	658.3	0.150	bdtopo
+Hamlet	Matafelon-Granges	896683.6	6576442.5	456.3	0.150	bdtopo
+Hamlet	Mathenay	903652.0	6651437.3	243.9	0.150	bdtopo
+Hamlet	Maynal	885496.5	6609584.5	274.8	0.150	bdtopo
+Hamlet	Menotey	889234.8	6676552.3		0.150	bdtopo
+Hamlet	Menthières	919653.1	6567958.7		0.150	bdtopo
+Hamlet	Menétru-le-Vignoble	900007.6	6633191.2	385.9	0.150	bdtopo
+Hamlet	Menétrux-en-Joux	916411.8	6617742.3	662.2	0.150	bdtopo
+Hamlet	Mercey-le-Grand	907303.4	6683199.9		0.150	bdtopo
+Hamlet	Merlia	899169.0	6603938.9	513.3	0.150	bdtopo
+Hamlet	Mesmay	916384.1	6666253.7	269.5	0.150	bdtopo
+Hamlet	Mesnay	912984.3	6648348.4	334.1	0.150	bdtopo
+Hamlet	Mesnois	905811.3	6614698.5	469.9	0.150	bdtopo
+Hamlet	Messia-sur-Sorne	892346.8	6621055.2	241.1	0.150	bdtopo
+Hamlet	Meussia	908979.5	6603430.3	584.1	0.150	bdtopo
+Hamlet	Mignovillard	938366.1	6637022.8	867.3	0.150	bdtopo
+Hamlet	Mijoux	930357.5	6589558.3	994.3	0.150	bdtopo
+Hamlet	Mirebel	908368.2	6625674.2	588.7	0.150	bdtopo
+Hamlet	Miribel	911022.4	6572002.0		0.150	bdtopo
+Hamlet	Mièges	931688.2	6635826.4	745.7	0.150	bdtopo
+Hamlet	Miéry	903864.9	6638107.7	384.9	0.150	bdtopo
+Hamlet	Moiron	895928.0	6618458.3	332.7	0.150	bdtopo
+Hamlet	Molain	913882.8	6639756.9	578.7	0.150	bdtopo
+Hamlet	Molamboz	904247.6	6652341.7	264.0	0.150	bdtopo
+Hamlet	Molay	883817.1	6660518.8	195.0	0.150	bdtopo
+Hamlet	Molinges	912522.5	6587785.9	365.2	0.150	bdtopo
+Hamlet	Molpré	933927.7	6636449.1	786.1	0.150	bdtopo
+Hamlet	Monay	897744.8	6640578.8	260.8	0.150	bdtopo
+Hamlet	Monnet-la-Ville	913525.0	6628199.6	501.6	0.150	bdtopo
+Hamlet	Monnetay	892822.3	6597766.2	592.4	0.150	bdtopo
+Hamlet	Monnetier	917464.7	6570794.9		0.150	bdtopo
+Hamlet	Monnières	886578.2	6670923.2	280.1	0.150	bdtopo
+Hamlet	Mont-lès-Seurre	861695.9	6651861.9		0.150	bdtopo
+Hamlet	Mont-sur-Monnet	916569.9	6627100.9	657.8	0.150	bdtopo
+Hamlet	Montagna-le-Reconduit	883146.6	6598144.1	364.1	0.150	bdtopo
+Hamlet	Montagna-le-Templier	888698.2	6586682.8	364.7	0.150	bdtopo
+Hamlet	Montagny-lès-Seurre	871059.0	6660736.0	192.7	0.150	bdtopo
+Hamlet	Montagny-près-Louhans	873304.2	6619778.0	193.0	0.150	bdtopo
+Hamlet	Montaigu	896144.2	6620906.4	421.2	0.150	bdtopo
+Hamlet	Montain	896988.0	6627599.9	347.0	0.150	bdtopo
+Hamlet	Montanges	916064.3	6566469.6		0.150	bdtopo
+Hamlet	Montbarrey	900506.3	6660972.7	216.2	0.150	bdtopo
+Hamlet	Montbenoît	963050.8	6660527.6	799.0	0.150	bdtopo
+Hamlet	Montcony	875379.5	6624981.3	201.1	0.150	bdtopo
+Hamlet	Montcusel	904423.0	6586961.5	620.9	0.150	bdtopo
+Hamlet	Monteplain	905160.6	6676407.3		0.150	bdtopo
+Hamlet	Montfleur	887434.7	6583971.5	360.6	0.150	bdtopo
+Hamlet	Montflovin	961750.6	6659847.9	847.7	0.150	bdtopo
+Hamlet	Montfort	920101.4	6666080.1	333.2	0.150	bdtopo
+Hamlet	Montgesoye	942045.1	6669501.2	340.1	0.150	bdtopo
+Hamlet	Montholier	901429.5	6647421.2	276.0	0.150	bdtopo
+Hamlet	Montigny-lès-Arsures	911730.4	6650960.3	354.6	0.150	bdtopo
+Hamlet	Montigny-sur-l'Ain	912784.0	6627091.5	493.1	0.150	bdtopo
+Hamlet	Montjay	876204.3	6636830.2	204.1	0.150	bdtopo
+Hamlet	Montmahoux	930483.7	6658061.4	736.2	0.150	bdtopo
+Hamlet	Montmalin	906729.3	6653876.8	289.3	0.150	bdtopo
+Hamlet	Montmarlon	925560.4	6645858.5	644.0	0.150	bdtopo
+Hamlet	Montperreux	954633.4	6641605.9	990.6	0.150	bdtopo
+Hamlet	Montret	861581.1	6621971.2		0.150	bdtopo
+Hamlet	Montrevel	890975.0	6594352.1	418.7	0.150	bdtopo
+Hamlet	Montrond	916220.4	6636697.6	592.6	0.150	bdtopo
+Hamlet	Montrond-le-Château	930719.3	6675971.2		0.150	bdtopo
+Hamlet	Mornay	894099.3	6569101.0		0.150	bdtopo
+Hamlet	Mornex	927661.3	6572886.7		0.150	bdtopo
+Hamlet	Mournans	927215.7	6634843.1	803.1	0.150	bdtopo
+Hamlet	Mouthier-Haute-Pierre	948707.0	6665056.4	424.5	0.150	bdtopo
+Hamlet	Mouthier-en-Bresse	882063.3	6642527.7	193.0	0.150	bdtopo
+Hamlet	Moutonne	896285.1	6606309.7	488.6	0.150	bdtopo
+Hamlet	Moutoux	924182.5	6636498.5	649.5	0.150	bdtopo
+Hamlet	Moëns	938191.8	6578480.2	467.6	0.150	bdtopo
+Hamlet	Myon	923401.7	6662424.6	336.0	0.150	bdtopo
+Hamlet	Ménetreuil	862006.5	6611439.6		0.150	bdtopo
+Hamlet	Mérey sous Montrond	932607.8	6677258.4		0.150	bdtopo
+Hamlet	Mérona	901887.8	6609487.3	635.5	0.150	bdtopo
+Hamlet	Nanc lès Saint-Amour	881020.8	6594105.3	311.3	0.150	bdtopo
+Hamlet	Nance	885636.8	6629656.2	209.1	0.150	bdtopo
+Hamlet	Nancuise	894589.4	6599475.8	373.6	0.150	bdtopo
+Hamlet	Nans-sous-Sainte-Anne	927953.9	6657233.6	365.2	0.150	bdtopo
+Hamlet	Nantey	884329.2	6592621.3	406.2	0.150	bdtopo
+Hamlet	Napt	892409.3	6570381.3		0.150	bdtopo
+Hamlet	Navilly	862889.6	6650195.8		0.150	bdtopo
+Hamlet	Naz dessous	933298.9	6581863.1	561.1	0.150	bdtopo
+Hamlet	Naz dessus	932898.5	6582676.4	607.4	0.150	bdtopo
+Hamlet	Nenon	896053.3	6672450.2	213.1	0.150	bdtopo
+Hamlet	Nernier	953661.5	6589858.8	388.5	0.150	bdtopo
+Hamlet	Neublans-Abergement	877227.2	6647741.1	212.1	0.150	bdtopo
+Hamlet	Neuvilley	897526.8	6647433.1	229.3	0.150	bdtopo
+Hamlet	Nevy-lès-Dole	891533.6	6658889.3	202.8	0.150	bdtopo
+Hamlet	Nevy-sur-Seille	900723.4	6630125.9	291.4	0.150	bdtopo
+Hamlet	Ney	920475.5	6630313.7	532.7	0.150	bdtopo
+Hamlet	Niermes	903985.3	6575192.5	574.0	0.150	bdtopo
+Hamlet	Nogna	902213.1	6614398.7	550.8	0.150	bdtopo
+Hamlet	Nozeroy	931993.1	6635163.7	776.8	0.150	bdtopo
+Hamlet	Onglières	929570.4	6637102.8	821.5	0.150	bdtopo
+Hamlet	Onoz	903597.5	6598578.4	588.5	0.150	bdtopo
+Hamlet	Orbagna	887494.7	6611942.7	233.1	0.150	bdtopo
+Hamlet	Orcières	923860.3	6599338.0	852.0	0.150	bdtopo
+Hamlet	Osselle	916613.0	6675281.7		0.150	bdtopo
+Hamlet	Ouhans	950189.1	6660579.7	636.3	0.150	bdtopo
+Hamlet	Ounans	902533.5	6658389.7	221.0	0.150	bdtopo
+Hamlet	Our	900879.7	6673356.9	237.9	0.150	bdtopo
+Hamlet	Oussières	897154.1	6648506.9	229.3	0.150	bdtopo
+Hamlet	Oye-et-Pallet	953977.4	6644597.3	857.6	0.150	bdtopo
+Hamlet	Pagnoz	914298.3	6655993.6	295.7	0.150	bdtopo
+Hamlet	Paisia	888302.8	6613764.2	217.4	0.150	bdtopo
+Hamlet	Palantine	923242.3	6669664.9	368.4	0.150	bdtopo
+Hamlet	Pannessières	898436.9	6625097.5	384.9	0.150	bdtopo
+Hamlet	Parcey	889017.7	6661008.0	197.7	0.150	bdtopo
+Hamlet	Paroy	918750.3	6664267.3	329.2	0.150	bdtopo
+Hamlet	Passenans	899545.2	6636394.1	315.6	0.150	bdtopo
+Hamlet	Patornay	906973.9	6613087.6	452.0	0.150	bdtopo
+Hamlet	Peseux	879815.4	6657371.1	189.0	0.150	bdtopo
+Hamlet	Pessans	918741.8	6667265.0	309.7	0.150	bdtopo
+Hamlet	Petite-Chaux	941930.7	6626383.1	982.9	0.150	bdtopo
+Hamlet	Picarreau	909536.9	6631894.8	547.9	0.150	bdtopo
+Hamlet	Pillemoine	922066.0	6626370.0	666.8	0.150	bdtopo
+Hamlet	Pimorin	891987.0	6603373.5	505.2	0.150	bdtopo
+Hamlet	Pirajoux	876691.6	6588193.6	228.0	0.150	bdtopo
+Hamlet	Plagne	910231.9	6569446.5		0.150	bdtopo
+Hamlet	Plainoiseau	895089.1	6628734.4	294.1	0.150	bdtopo
+Hamlet	Plaisia	901769.8	6606946.2	549.9	0.150	bdtopo
+Hamlet	Plasne	904743.7	6636794.4	584.1	0.150	bdtopo
+Hamlet	Pleure	886981.8	6649365.6	209.7	0.150	bdtopo
+Hamlet	Plumont	905527.0	6672833.9	253.2	0.150	bdtopo
+Hamlet	Plénise	930993.2	6638471.5	826.0	0.150	bdtopo
+Hamlet	Plénisette	930339.8	6637699.2	815.4	0.150	bdtopo
+Hamlet	Poids-de-Fiole	901076.9	6614269.2	539.2	0.150	bdtopo
+Hamlet	Pointvillers	920033.6	6666394.6	324.6	0.150	bdtopo
+Hamlet	Poisoux	882959.7	6588372.7	451.2	0.150	bdtopo
+Hamlet	Pont du Bourg	893106.3	6644966.2	220.8	0.150	bdtopo
+Hamlet	Pont-d'Héry	920768.9	6645299.4	596.5	0.150	bdtopo
+Hamlet	Pont-de-Poitte	906216.8	6612513.7	459.8	0.150	bdtopo
+Hamlet	Pont-du-Navoy	911940.0	6628347.4	482.7	0.150	bdtopo
+Hamlet	Ponthoux	915960.9	6592400.2	603.5	0.150	bdtopo
+Hamlet	Pontoux	860507.1	6649248.5		0.150	bdtopo
+Hamlet	Port-Lesney	914498.3	6659338.4	255.8	0.150	bdtopo
+Hamlet	Pouillat	886905.4	6583826.0	356.7	0.150	bdtopo
+Hamlet	Pouilley-Français	915323.0	6682237.1		0.150	bdtopo
+Hamlet	Pouilly	933689.3	6576983.2	453.9	0.150	bdtopo
+Hamlet	Pourlans	870238.5	6653267.1	193.8	0.150	bdtopo
+Hamlet	Pratz	912370.4	6589965.7	664.8	0.150	bdtopo
+Hamlet	Pressiat	883429.1	6583074.2	339.6	0.150	bdtopo
+Hamlet	Pretin	915847.6	6652362.5	364.2	0.150	bdtopo
+Hamlet	Prénovel	917750.3	6605286.1	898.3	0.150	bdtopo
+Hamlet	Présilly	898112.4	6609539.6	513.0	0.150	bdtopo
+Hamlet	Prévessin	937600.2	6577617.5	459.2	0.150	bdtopo
+Hamlet	Publy	902143.7	6618161.4	535.7	0.150	bdtopo
+Hamlet	Pugey	926402.8	6680371.2		0.150	bdtopo
+Hamlet	Pupillin	910039.5	6646165.9	457.6	0.150	bdtopo
+Hamlet	Quintigny	892452.7	6629026.0	239.7	0.150	bdtopo
+Hamlet	Rahon	887057.5	6657142.8	212.1	0.150	bdtopo
+Hamlet	Rainans	887980.6	6675765.6		0.150	bdtopo
+Hamlet	Rancenay	923262.0	6680614.4		0.150	bdtopo
+Hamlet	Ranchette	915669.5	6587813.9	662.4	0.150	bdtopo
+Hamlet	Ranchot	906237.5	6675803.6		0.150	bdtopo
+Hamlet	Rancy	859962.2	6612781.8		0.150	bdtopo
+Hamlet	Rans	906620.6	6674637.3	243.8	0.150	bdtopo
+Hamlet	Ratte	876036.8	6618733.7	199.8	0.150	bdtopo
+Hamlet	Ravilloles	915127.5	6595725.2	647.6	0.150	bdtopo
+Hamlet	Recanoz	891052.1	6637362.0	220.8	0.150	bdtopo
+Hamlet	Reculfoz	940610.3	6627940.4	1015.3	0.150	bdtopo
+Hamlet	Refranche	927911.2	6663705.2	429.1	0.150	bdtopo
+Hamlet	Reithouse	895871.5	6609805.6	501.1	0.150	bdtopo
+Hamlet	Relans	886667.0	6631987.9	217.5	0.150	bdtopo
+Hamlet	Remoray	947136.9	6634790.1	910.9	0.150	bdtopo
+Hamlet	Rennes-sur-Loue	916761.6	6660775.1	258.8	0.150	bdtopo
+Hamlet	Renédale	948923.9	6662987.9	737.9	0.150	bdtopo
+Hamlet	Reugney	939371.3	6661800.1	701.0	0.150	bdtopo
+Hamlet	Revigny	899255.8	6618312.6	355.3	0.150	bdtopo
+Hamlet	Rix	932966.9	6634063.5	781.8	0.150	bdtopo
+Hamlet	Rièremont	904806.5	6575808.8	585.0	0.150	bdtopo
+Hamlet	Rochefort-sur-Nenon	894086.8	6672926.9	208.1	0.150	bdtopo
+Hamlet	Rochejean	951293.8	6632450.0	922.6	0.150	bdtopo
+Hamlet	Rogna	911263.6	6584353.3	793.9	0.150	bdtopo
+Hamlet	Romain	906086.9	6682724.7		0.150	bdtopo
+Hamlet	Romange	896988.9	6676260.5		0.150	bdtopo
+Hamlet	Ronchaux	920010.8	6665302.3	322.4	0.150	bdtopo
+Hamlet	Rondefontaine	942953.1	6630810.4	1025.7	0.150	bdtopo
+Hamlet	Rosay	887857.7	6606440.2	447.9	0.150	bdtopo
+Hamlet	Roset-Fluans	913876.7	6677479.1		0.150	bdtopo
+Hamlet	Rosset	927268.5	6599712.5	1017.9	0.150	bdtopo
+Hamlet	Rotalier	889613.1	6612891.5	304.3	0.150	bdtopo
+Hamlet	Rothonay	894049.9	6605867.6	481.3	0.150	bdtopo
+Hamlet	Rouffange	904683.1	6683995.7		0.150	bdtopo
+Hamlet	Rouhe	924817.3	6668975.8	375.4	0.150	bdtopo
+Hamlet	Routelle	915879.4	6678218.3		0.150	bdtopo
+Hamlet	Ruffey-sur-Seille	890361.1	6629940.6	209.1	0.150	bdtopo
+Hamlet	Rurey	927983.2	6670564.7	383.0	0.150	bdtopo
+Hamlet	Rye	884997.5	6644045.0	210.6	0.150	bdtopo
+Hamlet	Saffloz	917785.5	6622791.1	653.3	0.150	bdtopo
+Hamlet	Saillenard	881305.4	6623983.1	203.1	0.150	bdtopo
+Hamlet	Saint-André-en-Bresse	859872.9	6619008.6		0.150	bdtopo
+Hamlet	Saint-Antoine	954543.0	6636104.0	957.3	0.150	bdtopo
+Hamlet	Saint-Baraing	884743.1	6656246.2	205.1	0.150	bdtopo
+Hamlet	Saint-Bonnet Gare	864593.2	6643071.5		0.150	bdtopo
+Hamlet	Saint-Bonnet-en-Bresse	865324.4	6641678.6	193.2	0.150	bdtopo
+Hamlet	Saint-Cyr	907570.6	6653757.1	292.8	0.150	bdtopo
+Hamlet	Saint-Didier	891609.9	6626169.0	261.3	0.150	bdtopo
+Hamlet	Saint-Didier-en-Bresse	859370.0	6641233.0		0.150	bdtopo
+Hamlet	Saint-François	881429.8	6669658.0	203.3	0.150	bdtopo
+Hamlet	Saint-Germain de Béard	896113.7	6569052.1		0.150	bdtopo
+Hamlet	Saint-Germain-de-Joux	911173.2	6567940.4		0.150	bdtopo
+Hamlet	Saint-Germain-en-Montagne	924222.1	6634989.9	627.0	0.150	bdtopo
+Hamlet	Saint-Germain-lès-Arlay	895370.5	6631758.7	249.4	0.150	bdtopo
+Hamlet	Saint-Gorgon-Main	952261.7	6663373.9	691.7	0.150	bdtopo
+Hamlet	Saint-Hymetière	896659.5	6587701.6	446.2	0.150	bdtopo
+Hamlet	Saint-Jean d'Étreux	881141.0	6592129.8	433.9	0.150	bdtopo
+Hamlet	Saint-Julien	888421.9	6591109.8	377.6	0.150	bdtopo
+Hamlet	Saint-Lamain	898537.2	6636128.4	291.8	0.150	bdtopo
+Hamlet	Saint-Laurent la Roche	892553.0	6614165.7	463.3	0.150	bdtopo
+Hamlet	Saint-Lothain	901581.9	6639405.7	299.0	0.150	bdtopo
+Hamlet	Saint-Loup	875442.4	6658611.4	184.7	0.150	bdtopo
+Hamlet	Saint-Martin-du-Mont	875449.3	6615245.7	199.0	0.150	bdtopo
+Hamlet	Saint-Maur	898126.2	6616070.2	595.9	0.150	bdtopo
+Hamlet	Saint-Maurice d'Échazeaux	891789.7	6576177.3	470.2	0.150	bdtopo
+Hamlet	Saint-Maurice-Crillat	916850.5	6611662.9	787.0	0.150	bdtopo
+Hamlet	Saint-Nizier-le-Bouchoux	865159.3	6597765.1	210.6	0.150	bdtopo
+Hamlet	Saint-Pierre	923982.7	6612521.5	906.5	0.150	bdtopo
+Hamlet	Saint-Point-Lac	951594.9	6640090.7	861.3	0.150	bdtopo
+Hamlet	Saint-Seine-en-Bâche	879757.3	6671589.5	198.2	0.150	bdtopo
+Hamlet	Saint-Symphorien-sur-Saône	874714.4	6669278.4	187.8	0.150	bdtopo
+Hamlet	Saint-Thiébaud	917792.6	6656370.4	550.2	0.150	bdtopo
+Hamlet	Saint-Vincent-en-Bresse	857593.2	6620677.5		0.150	bdtopo
+Hamlet	Saint-Étienne-en-Bresse	856940.4	6624840.1		0.150	bdtopo
+Hamlet	Sainte-Agnès	889225.6	6615169.9	223.8	0.150	bdtopo
+Hamlet	Sainte-Anne	926999.1	6654796.5	631.5	0.150	bdtopo
+Hamlet	Sainte-Colombe	948807.9	6647150.3	830.9	0.150	bdtopo
+Hamlet	Sainte-Croix-en-Bresse	871899.2	6610213.5	198.2	0.150	bdtopo
+Hamlet	Saizenay	921518.9	6655366.3	517.4	0.150	bdtopo
+Hamlet	Salans	911511.9	6677375.4		0.150	bdtopo
+Hamlet	Salavre	880302.2	6587646.6	246.5	0.150	bdtopo
+Hamlet	Samerey	879088.5	6668181.4	198.2	0.150	bdtopo
+Hamlet	Samognat	898662.8	6576167.7	440.9	0.150	bdtopo
+Hamlet	Samson	918527.7	6665400.1	307.6	0.150	bdtopo
+Hamlet	Santans	902036.1	6661430.0	229.9	0.150	bdtopo
+Hamlet	Sapois	924620.5	6631956.2	622.2	0.150	bdtopo
+Hamlet	Saraz	926586.8	6659460.2	510.5	0.150	bdtopo
+Hamlet	Sarrageois	945478.6	6629987.0	951.4	0.150	bdtopo
+Hamlet	Sarrogna	900426.2	6599736.5	525.8	0.150	bdtopo
+Hamlet	Saugeot	916454.3	6615108.6	673.3	0.150	bdtopo
+Hamlet	Saules	942398.2	6674108.1	567.0	0.150	bdtopo
+Hamlet	Savigna	897805.4	6596677.6	402.8	0.150	bdtopo
+Hamlet	Savigny-sur-Seille	861176.2	6615810.6		0.150	bdtopo
+Hamlet	Scey en Varais	933121.5	6671323.7	345.9	0.150	bdtopo
+Hamlet	Sellières	895256.7	6639706.3	221.5	0.150	bdtopo
+Hamlet	Senans	911696.8	6663491.4	247.0	0.150	bdtopo
+Hamlet	Senaud	882860.2	6591334.7	434.8	0.150	bdtopo
+Hamlet	Sens-sur-Seille	877334.8	6629884.6	199.7	0.150	bdtopo
+Hamlet	Septfontaines	941976.5	6658447.0	774.4	0.150	bdtopo
+Hamlet	Septmoncel	923975.9	6589847.2	952.4	0.150	bdtopo
+Hamlet	Sergenaux	887195.3	6645517.4	215.4	0.150	bdtopo
+Hamlet	Sergenon	886861.3	6647663.1	214.2	0.150	bdtopo
+Hamlet	Serley	869084.0	6633799.3	194.7	0.150	bdtopo
+Hamlet	Sermange	900516.7	6680390.1		0.150	bdtopo
+Hamlet	Serre-les-Moulières	898071.6	6681500.4		0.150	bdtopo
+Hamlet	Serrigny-en-Bresse	861369.3	6637379.1		0.150	bdtopo
+Hamlet	Silley-Amancey	938379.6	6663800.5	620.9	0.150	bdtopo
+Hamlet	Simandre-sur-Suran	886266.9	6572680.9		0.150	bdtopo
+Hamlet	Sirod	927813.0	6630159.9	613.5	0.150	bdtopo
+Hamlet	Sombacour	947569.4	6655516.8	744.2	0.150	bdtopo
+Hamlet	Songeson	915662.8	6620685.1	615.7	0.150	bdtopo
+Hamlet	Sonthonnax-la-Montagne	894477.7	6573390.6		0.150	bdtopo
+Hamlet	Soucia	910655.8	6608285.0	590.8	0.150	bdtopo
+Hamlet	Sous Étraz	955644.9	6585791.6	422.7	0.150	bdtopo
+Hamlet	Souvans	893832.2	6657957.2	219.1	0.150	bdtopo
+Hamlet	Supt	925361.2	6643195.5	658.2	0.150	bdtopo
+Hamlet	Syam	925278.9	6626409.4	559.9	0.150	bdtopo
+Hamlet	Séligney	893065.2	6651862.7	222.8	0.150	bdtopo
+Hamlet	Sénissiat	903578.2	6581882.0	485.9	0.150	bdtopo
+Hamlet	Sézéria	897914.7	6605035.2	494.9	0.150	bdtopo
+Hamlet	Tancua	928096.5	6606718.0	877.4	0.150	bdtopo
+Hamlet	Tassenières	891347.9	6650028.2	235.5	0.150	bdtopo
+Hamlet	Terrans	869374.1	6645009.9	190.6	0.150	bdtopo
+Hamlet	Thoirette	895110.4	6577728.6	332.0	0.150	bdtopo
+Hamlet	Thoiria	909662.4	6607429.4	569.3	0.150	bdtopo
+Hamlet	Thoissia	883902.7	6594260.2	463.9	0.150	bdtopo
+Hamlet	Thoraise	919826.4	6678836.9		0.150	bdtopo
+Hamlet	Thurey	862107.9	6629093.6		0.150	bdtopo
+Hamlet	Thésy	922396.5	6649925.2	690.2	0.150	bdtopo
+Hamlet	Tichey	873457.4	6659456.6	185.0	0.150	bdtopo
+Hamlet	Torpes	918768.8	6678148.7		0.150	bdtopo
+Hamlet	Torpes	878358.7	6640548.5	196.0	0.150	bdtopo
+Hamlet	Toulouse-le-Château	897132.5	6639211.1	284.5	0.150	bdtopo
+Hamlet	Tourmont	904351.8	6643616.1	266.6	0.150	bdtopo
+Hamlet	Toutenant	861128.2	6643820.0		0.150	bdtopo
+Hamlet	Treffay	928968.7	6629146.2	770.2	0.150	bdtopo
+Hamlet	Trenal	888657.1	6618679.5	217.1	0.150	bdtopo
+Hamlet	Tronchy	858240.1	6627365.6		0.150	bdtopo
+Hamlet	Trépot	938478.1	6678717.2		0.150	bdtopo
+Hamlet	Uxelles	913635.3	6615180.2	598.2	0.150	bdtopo
+Hamlet	Vadans	905566.6	6651724.5	261.8	0.150	bdtopo
+Hamlet	Valempoulières	918359.4	6640047.3	647.8	0.150	bdtopo
+Hamlet	Valfin-sur-Valouse	893493.8	6588624.8	385.9	0.150	bdtopo
+Hamlet	Vannoz	922505.3	6634463.3	594.1	0.150	bdtopo
+Hamlet	Varenne sur le Doubs	865822.1	6649250.2	193.8	0.150	bdtopo
+Hamlet	Varessia	894534.9	6609713.3	595.4	0.150	bdtopo
+Hamlet	Vaudrey	899190.3	6656281.6	220.7	0.150	bdtopo
+Hamlet	Vaux	947726.0	6639684.6	865.3	0.150	bdtopo
+Hamlet	Vaux-lès-Saint-Claude	910441.1	6587799.0	339.8	0.150	bdtopo
+Hamlet	Vaux-sur-Poligny	907573.5	6639789.6	402.9	0.150	bdtopo
+Hamlet	Velesmes-Essarts	917636.1	6680667.3		0.150	bdtopo
+Hamlet	Vercia	888114.4	6613011.5	231.3	0.150	bdtopo
+Hamlet	Verges	904980.5	6620498.4	513.3	0.150	bdtopo
+Hamlet	Verjon	880699.0	6585574.1	223.4	0.150	bdtopo
+Hamlet	Vernantois	897030.6	6617560.3	346.5	0.150	bdtopo
+Hamlet	Vernierfontaine	950085.6	6672784.6	725.7	0.150	bdtopo
+Hamlet	Vernoux	861902.9	6599969.5		0.150	bdtopo
+Hamlet	Verrières-de-Joux	962668.3	6649813.5	912.3	0.150	bdtopo
+Hamlet	Vers-en-Montagne	922217.9	6639188.6	601.3	0.150	bdtopo
+Hamlet	Vers-sous-Sellières	893221.1	6639177.7	219.7	0.150	bdtopo
+Hamlet	Vertamboz	909805.7	6614377.7	495.0	0.150	bdtopo
+Hamlet	Vesancy	937349.3	6587871.1	662.5	0.150	bdtopo
+Hamlet	Vescles	900913.9	6587800.3	541.5	0.150	bdtopo
+Hamlet	Vevy	902660.5	6621727.6	520.8	0.150	bdtopo
+Hamlet	Vigearde	904955.8	6682130.3		0.150	bdtopo
+Hamlet	Villangrette	873741.6	6657013.1	184.6	0.150	bdtopo
+Hamlet	Villard-sur-Bienne	922359.1	6601297.9	711.0	0.150	bdtopo
+Hamlet	Villards-d'Héria	910030.2	6594463.4	634.2	0.150	bdtopo
+Hamlet	Villars-Saint-Georges	914092.7	6673348.7	279.3	0.150	bdtopo
+Hamlet	Villechantria	887536.7	6588786.8	367.3	0.150	bdtopo
+Hamlet	Villedieu les Mouthe	947935.2	6630518.0	942.7	0.150	bdtopo
+Hamlet	Villegaudin	859952.0	6635114.4		0.150	bdtopo
+Hamlet	Villemotier	878458.6	6585577.6	244.0	0.150	bdtopo
+Hamlet	Villeneuve lès Charnod	890549.7	6584710.6	519.8	0.150	bdtopo
+Hamlet	Villeneuve-d'Amont	930563.2	6653341.3	670.4	0.150	bdtopo
+Hamlet	Villeneuve-d'Aval	908741.5	6655886.4	269.9	0.150	bdtopo
+Hamlet	Villeneuve-sous-Pymont	894907.9	6624379.0	287.8	0.150	bdtopo
+Hamlet	Villers sous Montrond	933879.6	6676234.9		0.150	bdtopo
+Hamlet	Villers-Buzon	915796.9	6684745.3		0.150	bdtopo
+Hamlet	Villers-Farlay	909192.7	6658944.4	246.1	0.150	bdtopo
+Hamlet	Villers-Robert	891427.1	6653321.5	212.7	0.150	bdtopo
+Hamlet	Villers-les-Bois	896210.4	6649167.2	224.6	0.150	bdtopo
+Hamlet	Villers-sous-Chalamont	931412.1	6649428.6	709.8	0.150	bdtopo
+Hamlet	Villerserine	901281.9	6643145.9	256.6	0.150	bdtopo
+Hamlet	Villette-lès-Arbois	909202.6	6650803.1	258.7	0.150	bdtopo
+Hamlet	Villette-lès-Dole	889480.3	6664015.1	213.9	0.150	bdtopo
+Hamlet	Villevieux	888050.2	6629176.1	202.2	0.150	bdtopo
+Hamlet	Vincelles	889570.3	6614246.7	226.1	0.150	bdtopo
+Hamlet	Vincelles	870936.4	6620052.8	187.6	0.150	bdtopo
+Hamlet	Vincent	889999.5	6634539.2	221.1	0.150	bdtopo
+Hamlet	Viry	910720.2	6581380.7	764.1	0.150	bdtopo
+Hamlet	Voires	946193.5	6671382.4	619.5	0.150	bdtopo
+Hamlet	Voiteur	899411.3	6631496.8	257.0	0.150	bdtopo
+Hamlet	Vorges-les-Pins	921930.8	6677372.0		0.150	bdtopo
+Hamlet	Vosbles	894133.5	6585341.7	531.6	0.150	bdtopo
+Hamlet	Vriange	895577.7	6678765.5		0.150	bdtopo
+Hamlet	Vuillafans	943907.4	6667779.0	346.8	0.150	bdtopo
+Hamlet	Vuillecin	952875.1	6653915.7	806.1	0.150	bdtopo
+Hamlet	Vulvoz	914530.3	6584661.5	579.0	0.150	bdtopo
+Hamlet	Véria	886005.9	6597578.1	431.6	0.150	bdtopo
+Hamlet	Vérissey	861878.2	6625618.3		0.150	bdtopo
+Hamlet	Vésenex	942179.9	6590477.0	502.1	0.150	bdtopo
+Hamlet	Yvoire	955911.4	6590627.0	408.0	0.150	bdtopo
+Hamlet	l'Abergement lès Malange	898904.1	6678468.3		0.150	bdtopo
+Hamlet	la Balme d'Épy	885556.4	6589579.6	415.4	0.150	bdtopo
+Hamlet	la Belle Étoile	921483.7	6683074.6		0.150	bdtopo
+Hamlet	la Bêcherie	855724.7	6617680.0		0.150	bdtopo
+Hamlet	la Chaux	955798.3	6655988.7	852.7	0.150	bdtopo
+Hamlet	la Cluse	956891.8	6647485.2	861.5	0.150	bdtopo
+Hamlet	la Ferrière	957900.5	6632461.2	842.1	0.150	bdtopo
+Hamlet	la Forge	903151.7	6576486.2	544.6	0.150	bdtopo
+Hamlet	la Forêt de Fontain	931033.1	6680652.5		0.150	bdtopo
+Hamlet	la Joux dessus	933943.1	6599949.3	1118.2	0.150	bdtopo
+Hamlet	la Marne	920796.5	6681026.7		0.150	bdtopo
+Hamlet	la Pallud	910944.1	6571614.9		0.150	bdtopo
+Hamlet	la Perrena	930116.3	6623567.4	840.4	0.150	bdtopo
+Hamlet	la Perrière	890582.3	6605993.9	508.8	0.150	bdtopo
+Hamlet	la Piotière	886605.9	6638444.4	217.6	0.150	bdtopo
+Hamlet	la Villeneuve	865153.3	6653262.0	190.0	0.150	bdtopo
+Hamlet	le Bois Chatton	938874.3	6581973.5	474.5	0.150	bdtopo
+Hamlet	le Bouchaud	897325.2	6642599.5	249.7	0.150	bdtopo
+Hamlet	le Bourg Neuf	955496.8	6583833.4	439.0	0.150	bdtopo
+Hamlet	le Brey	948222.6	6632483.0	905.9	0.150	bdtopo
+Hamlet	le Chanelet	886164.5	6606355.1	408.9	0.150	bdtopo
+Hamlet	le Coin d'Aval	927420.7	6617145.0	834.4	0.150	bdtopo
+Hamlet	le Frambourg	957234.5	6646533.4	859.1	0.150	bdtopo
+Hamlet	le Perron	884529.2	6614510.3	205.2	0.150	bdtopo
+Hamlet	le Pont de la Chaux	925037.8	6621522.3	709.6	0.150	bdtopo
+Hamlet	le Puits Salé	895401.4	6622762.4	255.0	0.150	bdtopo
+Hamlet	le Souillot	943320.8	6653623.4	835.1	0.150	bdtopo
+Hamlet	le Touillon	955618.5	6637913.6	1009.1	0.150	bdtopo
+Hamlet	le Viseney	898119.9	6643990.7	242.2	0.150	bdtopo
+Hamlet	les Bez	922336.9	6607660.2	903.3	0.150	bdtopo
+Hamlet	les Bouvets d'Amont	923180.3	6610835.6	890.7	0.150	bdtopo
+Hamlet	les Chauvins	923588.3	6609333.8	853.9	0.150	bdtopo
+Hamlet	les Clairons	925666.2	6679165.8		0.150	bdtopo
+Hamlet	les Essards	884117.8	6648594.0	211.3	0.150	bdtopo
+Hamlet	les Grandes Vernes	907936.3	6683309.5		0.150	bdtopo
+Hamlet	les Granges Mathieu	925242.4	6676001.4		0.150	bdtopo
+Hamlet	les Granges dessous	953175.2	6648105.9	829.6	0.150	bdtopo
+Hamlet	les Granges du Sapin	925799.2	6674708.9	394.4	0.150	bdtopo
+Hamlet	les Mesnils Pasteur	887217.9	6667054.0	244.8	0.150	bdtopo
+Hamlet	les Minerais	906843.5	6678246.8		0.150	bdtopo
+Hamlet	les Mogets	955128.3	6580766.2	506.8	0.150	bdtopo
+Hamlet	les Mouillés	926436.2	6604904.1	863.3	0.150	bdtopo
+Hamlet	les Ronchaux	914601.8	6603343.2	810.2	0.150	bdtopo
+Hamlet	les Échampés	958397.5	6632019.6	876.6	0.150	bdtopo
+Hamlet	Échay	923788.7	6664821.9	351.2	0.150	bdtopo
+Hamlet	Échevannes	945121.8	6668804.5	651.4	0.150	bdtopo
+Hamlet	Éclans	897475.0	6672581.6	218.6	0.150	bdtopo
+Hamlet	Écleux	907916.6	6659291.7	228.6	0.150	bdtopo
+Hamlet	Écrille	901678.4	6603892.4	398.2	0.150	bdtopo
+Hamlet	Épeugney	929366.6	6673146.7	466.1	0.150	bdtopo
+Hamlet	Épy	884322.9	6589858.0	379.9	0.150	bdtopo
+Hamlet	Équevillon	924061.6	6632816.6	616.2	0.150	bdtopo
+Hamlet	Éternoz	930070.5	6660851.4	511.2	0.150	bdtopo
+Hamlet	Étival	914049.9	6604706.1	810.8	0.150	bdtopo
+Hamlet	Étrepigney	903962.4	6673294.5	240.1	0.150	bdtopo
+Hamlet	Évans	909857.2	6679069.9		0.150	bdtopo
+Hamlet	Évillers	945067.5	6660462.0	731.2	0.150	bdtopo

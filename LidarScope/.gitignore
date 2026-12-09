@@ -20,3 +20,12 @@ __pycache__/
 # Données (volumineuses, jamais dans git)
 data/
 zones/
+# …sauf la zone d'essai livrée avec le projet Unity (Montigny-sur-l'Ain, ~68 Mo)
+!Unity/Assets/StreamingAssets/Zones/
+# Fichiers régénérés sur chaque PC par Unity ou par le menu LidarScope
+Unity/Assets/**/*.meta
+Unity/Assets/*.meta
+Unity/Assets/LidarScope/Scenes/
+Unity/Assets/LidarScope/Materials/
+Unity/Assets/LidarScope/Prefabs/
+Unity/Assets/TextMesh Pro/

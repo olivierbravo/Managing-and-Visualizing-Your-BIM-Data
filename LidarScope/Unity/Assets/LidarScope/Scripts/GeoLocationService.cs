@@ -13,9 +13,12 @@ namespace LidarScope.UnityApp
         [Header("Simulation (éditeur ou appareil sans GPS)")]
         public bool simulate;
         public bool simulateInEditor = true;
-        public double simLatitude = 46.3631;   // Crêt de la Neige (Jura)
-        public double simLongitude = 5.9381;
-        public float simHeadingDeg = 140f;
+        // Belvédère dégagé à 761 m, 3 km à l'ouest de Montigny-sur-l'Ain (Jura) : vue sur la
+        // Bresse, le lac de Chalain et le mont Rivel. Le village lui-même (46.7122, 5.7909) est
+        // au fond de la vallée : arbres et maisons y cachent presque tout le paysage.
+        public double simLatitude = 46.72223;
+        public double simLongitude = 5.75465;
+        public float simHeadingDeg = 90f;
 
         public bool HasFix { get; private set; }
         public double Latitude { get; private set; }
