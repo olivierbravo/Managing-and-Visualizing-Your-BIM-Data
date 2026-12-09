@@ -18,7 +18,13 @@ namespace LidarScope.UnityApp
         public TextMeshPro labelPrefab;
         public float displayRadius = 50f;      // m (virtuels)
         public float liftDeg = 4f;             // le texte flotte au-dessus du point visé
-        public Color peakColor = Color.white, villageColor = new Color(1f, 0.9f, 0.6f), lakeColor = new Color(0.6f, 0.85f, 1f);
+        [Tooltip("Texte sombre et liseré clair : lisible sur le ciel comme sur le relief.")]
+        public Color peakColor = new Color(0.08f, 0.12f, 0.20f), villageColor = new Color(0.40f, 0.16f, 0.04f), lakeColor = new Color(0.00f, 0.25f, 0.55f);
+        public Color haloColor = new Color(1f, 1f, 1f, 0.85f);
+        [Tooltip("Écart en azimut (degrés) sous lequel deux étiquettes voisines sont étagées.")]
+        public float stackBelowDeg = 12f;
+        public int stackRows = 4;
+        public float rowStepDeg = 2.6f;
 
         readonly List<TextMeshPro> _pool = new List<TextMeshPro>();
         readonly List<LineRenderer> _lines = new List<LineRenderer>();
@@ -36,7 +42,7 @@ namespace LidarScope.UnityApp
             for (int i = 0; i < sorted.Count; i++)
             {
                 var l = sorted[i];
-                row = (l.AzimuthDeg - lastAz) < 6 ? (row + 1) % 3 : 0;
+                row = (l.AzimuthDeg - lastAz) < stackBelowDeg ? (row + 1) % stackRows : 0;
                 lastAz = l.AzimuthDeg;
                 var t = Get(i);
                 var line = _lines[i];
@@ -45,7 +51,7 @@ namespace LidarScope.UnityApp
                 t.color = ColorFor(l.Place.Kind);
                 Vector3 eye = Vector3.up * session.eyeHeight; // les directions partent de l'œil
                 Vector3 target = eye + LandscapeSession.DirectionLocal(l.AzimuthDeg, l.ElevationDeg) * displayRadius;
-                Vector3 anchor = eye + LandscapeSession.DirectionLocal(l.AzimuthDeg, l.ElevationDeg + liftDeg + row * 2.2f) * displayRadius;
+                Vector3 anchor = eye + LandscapeSession.DirectionLocal(l.AzimuthDeg, l.ElevationDeg + liftDeg + row * rowStepDeg) * displayRadius;
                 t.transform.localPosition = anchor;
                 line.SetPosition(0, target);
                 line.SetPosition(1, anchor - Vector3.up * 0.6f);
@@ -67,6 +73,8 @@ namespace LidarScope.UnityApp
             {
                 var t = Instantiate(labelPrefab, session.geoRoot);
                 t.isOverlay = true; // toujours devant le relief, même proche
+                t.outlineWidth = 0.25f; // liseré (sur le matériau propre à l'instance)
+                t.outlineColor = haloColor;
                 var go = new GameObject("trait");
                 go.transform.SetParent(session.geoRoot, false);
                 var lr = go.AddComponent<LineRenderer>();
