@@ -88,14 +88,15 @@ téléchargement manuel ni rasterio :
 
 ```bash
 python -m pipeline.fetch_ign --lieu "Montigny-sur-l'Ain" --lidar-radius 1500 \
-    --vue 910350 6628350 --out zones --cache data/ign_cache
+    --vue 910280 6628240 --out zones --cache data/ign_cache
 ```
 
 `--lidar-radius` limite le 1 m aux abords des points de vue (sinon 190 Mo pour 10 × 10 km).
 La zone `zone_0910_6620` (Montigny-sur-l'Ain, 68 Mo) est livrée dans
 `Unity/Assets/StreamingAssets/Zones/` : le projet Unity l'ouvre sans serveur. La position
-simulée par défaut est un belvédère dégagé à 761 m, 3 km à l'ouest du village (environ
-500 toponymes visibles). Depuis le village, en fond de vallée, arbres et maisons masquent
+simulée par défaut est une butte dégagée à 767 m, 3 km à l'ouest du village : aucun arbre ni
+buisson plus haut que l'œil dans un rayon de 80 m, environ 700 toponymes visibles. Attention,
+le MNS LiDAR montre chaque buisson : un arbuste de 4 m à 9 m de l'œil masque 16° de ciel. Depuis le village, en fond de vallée, arbres et maisons masquent
 presque tout.
 
 ### À partir de fichiers téléchargés
