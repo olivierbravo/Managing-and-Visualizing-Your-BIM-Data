@@ -84,17 +84,15 @@ namespace LidarScope.EditorTools
         static TextMeshPro LabelPrefab()
         {
             string path = Root + "/Prefabs/Etiquette.prefab";
-            var existing = AssetDatabase.LoadAssetAtPath<TextMeshPro>(path);
-            if (existing != null) return existing;
+            AssetDatabase.DeleteAsset(path); // toujours régénéré : il suit les réglages ci-dessous
             EnsureFolder("Prefabs");
             var go = new GameObject("Etiquette");
             var tmp = go.AddComponent<TextMeshPro>();
             tmp.text = "Sommet";
-            tmp.fontSize = 18;
+            tmp.fontSize = 13;
+            tmp.fontStyle = FontStyles.Bold;
             tmp.alignment = TextAlignmentOptions.Bottom;
             tmp.textWrappingMode = TextWrappingModes.NoWrap;
-            tmp.outlineWidth = 0.2f;
-            tmp.outlineColor = new Color32(0, 0, 0, 200);
             tmp.rectTransform.sizeDelta = new Vector2(40, 6);
             var prefab = PrefabUtility.SaveAsPrefabAsset(go, path);
             Object.DestroyImmediate(go);

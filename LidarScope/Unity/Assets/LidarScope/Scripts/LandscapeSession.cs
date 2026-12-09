@@ -28,8 +28,8 @@ namespace LidarScope.UnityApp
         public float maxDistance = 60000;
         public float recomputeAfterMeters = 40;
         public float eyeHeight = 1.6f;
-        public int maxLabels = 25;
-        public float labelSeparationDeg = 2.5f;
+        public int maxLabels = 18;
+        public float labelSeparationDeg = 5f;
 
         [Header("Démo sans données")]
         [Tooltip("Sans zone téléchargée, affiche un relief de synthèse « façon Jura » vu depuis son point culminant.")]
