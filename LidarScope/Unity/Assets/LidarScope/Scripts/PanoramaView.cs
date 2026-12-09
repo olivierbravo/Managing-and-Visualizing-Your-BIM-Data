@@ -14,13 +14,16 @@ namespace LidarScope.UnityApp
         public bool useDeviceOrientation;
         public GeoLocationService location;
         public float minFov = 8, maxFov = 75;
+        [Tooltip("Cap de départ (degrés, 0 = nord).")]
+        public float startYaw = 120;
 
         float _yaw, _pitch;
 
         void Start()
         {
             cam.farClipPlane = session.maxDistance * 1.2f;
-            cam.nearClipPlane = 0.5f;
+            cam.nearClipPlane = 1f;
+            _yaw = startYaw;
             if (useDeviceOrientation) Input.gyro.enabled = true;
             session.geoRoot.position = Vector3.zero;
             session.geoRoot.rotation = Quaternion.identity;

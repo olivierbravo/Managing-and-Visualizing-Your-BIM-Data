@@ -66,6 +66,7 @@ namespace LidarScope.UnityApp
             while (_pool.Count <= i)
             {
                 var t = Instantiate(labelPrefab, session.geoRoot);
+                t.isOverlay = true; // toujours devant le relief, même proche
                 var go = new GameObject("trait");
                 go.transform.SetParent(session.geoRoot, false);
                 var lr = go.AddComponent<LineRenderer>();

@@ -168,10 +168,12 @@ transparent et ajoute un ombrage à la volée. L'overlay est drapé sur le MNT 5
    les paquets AR.
 3. Les scripts utilisent l'ancien système d'entrée (`Input`). S'il le faut, régler
    **Project Settings → Player → Active Input Handling** sur **Both**.
-4. Scène **Panorama** (étape 1) : `GeoLocationService`, `ZoneRepository`, `LandscapeSession`
-   et un objet vide `GeoRoot`. Y ajouter un objet avec `TerrainMeshBuilder` (matériau à
-   couleurs de sommets), `LabelPresenter` (préfabriqué TextMeshPro) et `PanoramaView` sur
-   la caméra.
+4. Scène **Panorama** (étape 1) : importer d'abord les ressources TextMeshPro
+   (**Window → TextMeshPro → Import TMP Essential Resources**), puis lancer le menu
+   **LidarScope → Créer la scène Panorama (étape 1)**. La scène est construite et câblée
+   automatiquement. Sans zone téléchargée, **Lecture ▶** affiche le relief de synthèse
+   « façon Jura » vu depuis son point culminant, avec les noms des sommets (mode démo,
+   option `demoIfNoZone` de `LandscapeSession`). Souris : glisser pour tourner, molette pour zoomer.
 5. Pour l'AR (étapes 2 et 3) : **Window → Package Manager → Unity Registry**, puis installer
    **AR Foundation**, **Google ARCore XR Plugin** et **Apple ARKit XR Plugin** dans la
    version proposée. Le symbole `LIDARSCOPE_AR` s'active alors tout seul et

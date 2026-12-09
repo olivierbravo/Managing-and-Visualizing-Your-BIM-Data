@@ -1,3 +1,4 @@
+using LidarScope.Synthetic;
 using LidarScope.Testing;
 using LidarScope.XRay;
 using Xunit;

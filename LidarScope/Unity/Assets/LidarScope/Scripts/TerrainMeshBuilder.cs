@@ -28,7 +28,7 @@ namespace LidarScope.UnityApp
         {
             ITerrainSampler t = session.Terrain;
             double ox = session.OriginX, oy = session.OriginY, gz = session.GroundZ;
-            float maxD = session.maxDistance;
+            float maxD = session.DemoMode ? 40000f : session.maxDistance; // la démo couvre ± 40 km autour du sommet
             float growth = Mathf.Pow(maxD / firstRing, 1f / (rings - 1));
 
             int na = azimuthSegments + 1;

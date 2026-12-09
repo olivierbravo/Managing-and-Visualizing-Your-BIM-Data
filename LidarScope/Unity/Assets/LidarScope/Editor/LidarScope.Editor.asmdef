@@ -1,0 +1,14 @@
+{
+  "name": "LidarScope.Editor",
+  "rootNamespace": "LidarScope.EditorTools",
+  "references": [
+    "LidarScope.Core",
+    "LidarScope.Unity",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "autoReferenced": false
+}

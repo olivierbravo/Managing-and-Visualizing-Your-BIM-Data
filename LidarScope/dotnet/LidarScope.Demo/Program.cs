@@ -8,6 +8,7 @@ using LidarScope.Alignment;
 using LidarScope.Horizon;
 using LidarScope.Labels;
 using LidarScope.Terrain;
+using LidarScope.Synthetic;
 using LidarScope.Testing;
 using LidarScope.XRay;
 
