@@ -37,7 +37,8 @@ def zone_id(x0, y0):
 
 
 def build(x0, y0, out_root, mnt_lidar=None, mns_lidar=None, rge5=None, rge25=None, names=None,
-          region_radius=50000, mid_margin=3000, xray_radius=12.0, xray_range=1.0, log=print):
+          region_radius=50000, mid_margin=3000, xray_radius=12.0, xray_range=1.0, tile_bbox=None, log=print):
+    """tile_bbox : (xmin, ymin, xmax, ymax) pour ne produire les dalles 1 m que dans cette emprise."""
     if x0 % ZONE or y0 % ZONE:
         raise ValueError("Le coin sud-ouest de la zone doit être un multiple de 10 km")
     zid = zone_id(x0, y0)
@@ -58,6 +59,8 @@ def build(x0, y0, out_root, mnt_lidar=None, mns_lidar=None, rge5=None, rge25=Non
         os.makedirs(os.path.join(out, d), exist_ok=True)
     for ty in range(y0, y0 + ZONE, TILE):
         for tx in range(x0, x0 + ZONE, TILE):
+            if tile_bbox and not (tile_bbox[0] <= tx < tile_bbox[2] and tile_bbox[1] <= ty < tile_bbox[3]):
+                continue
             name = f"{tx // 1000:04d}_{ty // 1000:04d}.ltile"
             if surface and surface.items:
                 s = surface.window(tx, ty, 1.0, TILE, TILE)

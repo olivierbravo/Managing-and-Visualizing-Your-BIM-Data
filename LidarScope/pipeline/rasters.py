@@ -2,7 +2,8 @@
 
 Formats :
   * .asc (ESRI ASCII Grid) : RGE ALTI 1 m / 5 m / 25 m, lu sans dépendance ;
-  * .tif (GeoTIFF) : LiDAR HD (MNT / MNS à 50 cm), via rasterio s'il est installé.
+  * .tif (GeoTIFF) : LiDAR HD (MNT / MNS à 50 cm), via rasterio s'il est installé ;
+  * .bil + .json : images WMS de la Géoplateforme IGN (float32, nord en haut), voir fetch_ign.py.
 Convention interne : tableau numpy, ligne 0 = SUD, origine = coin sud-ouest.
 """
 import os
@@ -74,8 +75,25 @@ def read_geotiff(path):
         return Raster(np.flipud(v).copy(), ox, oy, cell)
 
 
+def _bil_header(path):
+    import json
+    with open(os.path.splitext(path)[0] + ".json") as f:
+        return json.load(f)
+
+
+def read_bil(path):
+    h = _bil_header(path)
+    v = np.fromfile(path, dtype=h.get("dtype", "<f4")).astype(np.float64).reshape(h["rows"], h["cols"])
+    v[(v < -1000) | (v > 9000)] = np.nan  # valeurs « pas de donnée » du service
+    if h.get("order", "north_first") == "north_first":
+        v = np.flipud(v)
+    return Raster(v.copy(), h["origin_x"], h["origin_y"], h["cell"])
+
+
 def read_any(path):
     ext = os.path.splitext(path)[1].lower()
+    if ext == ".bil":
+        return read_bil(path)
     if ext == ".asc":
         return read_asc(path)
     if ext in (".tif", ".tiff"):
@@ -87,7 +105,7 @@ def list_rasters(folder):
     out = []
     for root, _, files in os.walk(folder):
         for f in sorted(files):
-            if f.lower().endswith((".asc", ".tif", ".tiff")):
+            if f.lower().endswith((".asc", ".tif", ".tiff", ".bil")):
                 out.append(os.path.join(root, f))
     return out
 
@@ -95,6 +113,10 @@ def list_rasters(folder):
 def read_bounds(path):
     """(xmin, ymin, xmax, ymax, cell) sans charger les données."""
     ext = os.path.splitext(path)[1].lower()
+    if ext == ".bil":
+        h = _bil_header(path)
+        return (h["origin_x"], h["origin_y"], h["origin_x"] + h["cols"] * h["cell"],
+                h["origin_y"] + h["rows"] * h["cell"], h["cell"])
     if ext == ".asc":
         header = {}
         with open(path) as f:
