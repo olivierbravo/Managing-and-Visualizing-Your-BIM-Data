@@ -13,11 +13,12 @@ namespace LidarScope.UnityApp
         [Header("Simulation (éditeur ou appareil sans GPS)")]
         public bool simulate;
         public bool simulateInEditor = true;
-        // Belvédère dégagé à 761 m, 3 km à l'ouest de Montigny-sur-l'Ain (Jura) : vue sur la
-        // Bresse, le lac de Chalain et le mont Rivel. Le village lui-même (46.7122, 5.7909) est
-        // au fond de la vallée : arbres et maisons y cachent presque tout le paysage.
-        public double simLatitude = 46.72223;
-        public double simLongitude = 5.75465;
+        // Butte dégagée à 767 m, 3 km à l'ouest de Montigny-sur-l'Ain (Jura) : rien de plus haut
+        // que l'œil dans un rayon de 80 m, environ 700 toponymes visibles (Revermont, Bresse,
+        // lac de Chalain, mont Rivel). Le village lui-même (46.7122, 5.7909) est au fond de la
+        // vallée : arbres et maisons y cachent presque tout le paysage.
+        public double simLatitude = 46.72126;
+        public double simLongitude = 5.75369;
         public float simHeadingDeg = 90f;
 
         public bool HasFix { get; private set; }
